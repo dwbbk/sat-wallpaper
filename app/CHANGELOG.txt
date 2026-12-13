@@ -1,0 +1,7 @@
+Satellite Wallpaper - zmiany
+
+1.0.1
+- Wydanie testowe aktualizatora (zmieniono tylko numer wersji i dodano ten plik).
+
+1.0.0
+- Pierwsze wydanie: instalator, aktualizator, wybor kontynentow i krajow.
