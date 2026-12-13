@@ -1,0 +1,427 @@
+-66.37327|-63.71899|AQ|22|Antarctic Peninsula||Półwysep Antarktyczny
+72.72790|-53.95720|GL|32|Glaciated area||Lodowiec
+77.49523|15.53664|NO|14|Svalbard||Svalbard
+78.92887|-81.30955|CA|32|Ellesmere Island||Wyspa Ellesmere’a
+-68.46451|-65.88310|AQ|14|Glaciated area||Lodowiec
+78.14365|17.05207|NO|22|Svalbard||Svalbard
+42.13673|80.05732|KG|14|Tian Shan||Tienszan
+-65.57947|-62.50716|AQ|32|Antarctic Peninsula||Półwysep Antarktyczny
+79.71693|16.26154|NO|32|Svalbard||Svalbard
+81.29461|56.64116|RU|22|Franz Josef Land||Ziemia Franciszka Józefa
+78.78178|-91.89046|CA|14|Glaciated area||Lodowiec
+-46.83141|-73.33520|CL|22|Patagonian Ice Field||Lądolód Patagoński
+80.57026|61.56861|RU|32|Franz Josef Land||Ziemia Franciszka Józefa
+41.93240|78.29322|KG|22|Tian Shan||Tienszan
+61.65528|7.73159|NO|14|Jotunheimen||Jotunheimen
+80.70118|51.44809|RU|14|Franz Josef Land||Ziemia Franciszka Józefa
+70.19421|-70.65499|CA|22|Baffin Island||Ziemia Baffina
+80.25434|46.91282|RU|32|Franz Josef Land||Ziemia Franciszka Józefa
+-65.54676|-63.68206|AQ|14|Antarctic Peninsula||Półwysep Antarktyczny
+80.83116|62.67998|RU|14|Franz Josef Land||Ziemia Franciszka Józefa
+38.80547|72.63613|TJ|22|Pamir Mountains||Pamir
+-64.23312|-59.95533|AQ|32|Antarctic Peninsula||Półwysep Antarktyczny
+80.32151|58.13381|RU|22|Franz Josef Land||Ziemia Franciszka Józefa
+61.82693|7.30064|NO|32|Jotunheimen||Jotunheimen
+79.37454|17.01739|NO|22|Svalbard||Svalbard
+79.73390|16.35744|NO|22|Svalbard||Svalbard
+76.19096|63.54091|RU|14|Novaya Zemlya||Nowa Ziemia
+78.08132|-80.01603|CA|14|Ellesmere Island||Wyspa Ellesmere’a
+80.87476|55.86487|RU|14|Franz Josef Land||Ziemia Franciszka Józefa
+-64.19084|-62.48361|AQ|14|Antarctic Peninsula||Półwysep Antarktyczny
+80.29709|-77.22888|CA|14|Ellesmere Island||Wyspa Ellesmere’a
+77.59319|16.25720|NO|14|Svalbard||Svalbard
+63.59368|-147.67078|US|32|Glaciated area||Lodowiec
+80.23700|58.38736|RU|32|Franz Josef Land||Ziemia Franciszka Józefa
+79.59519|-91.21451|CA|32|Glaciated area||Lodowiec
+60.64445|-139.84519|CA|22|Yukon ice fields||Lodowce Jukonu
+60.83854|-141.96551|US|32|Yukon ice fields||Lodowce Jukonu
+60.57089|-140.43788|CA|32|Yukon ice fields||Lodowce Jukonu
+80.69447|59.83310|RU|32|Franz Josef Land||Ziemia Franciszka Józefa
+-50.28530|-73.84127|CL|14|Patagonian Ice Field||Lądolód Patagoński
+80.29633|47.75092|RU|14|Franz Josef Land||Ziemia Franciszka Józefa
+-66.78866|-64.20675|AQ|32|Antarctic Peninsula||Półwysep Antarktyczny
+80.86693|64.83902|RU|32|Franz Josef Land||Ziemia Franciszka Józefa
+-46.66375|-73.69669|CL|32|Patagonian Ice Field||Lądolód Patagoński
+80.16823|48.82010|RU|22|Franz Josef Land||Ziemia Franciszka Józefa
+61.30298|-141.35870|US|22|Yukon ice fields||Lodowce Jukonu
+64.14292|-17.86834|IS|14|Iceland||Islandia
+60.09218|-139.49724|US|22|Alaska Range||Góry Alaska
+79.31209|-65.38780|GL|32|Ellesmere Island||Wyspa Ellesmere’a
+60.16592|-140.92304|US|32|Yukon ice fields||Lodowce Jukonu
+78.39072|-68.88498|GL|22|Ellesmere Island||Wyspa Ellesmere’a
+64.62498|-15.86276|IS|32|Iceland||Islandia
+60.38682|-139.82330|CA|32|Yukon ice fields||Lodowce Jukonu
+61.20830|-140.22585|CA|14|Yukon ice fields||Lodowce Jukonu
+36.49081|77.39859|CN|22|Karakoram||Karakorum
+-48.58478|-73.18615|CL|14|Patagonian Ice Field||Lądolód Patagoński
+60.68301|-140.05561|CA|22|Yukon ice fields||Lodowce Jukonu
+-76.67364|-117.93925|AQ|22|Glaciated area||Lodowiec
+-71.78444|167.29210|AQ|14|Glaciated area||Lodowiec
+60.55212|-140.01840|CA|32|Yukon ice fields||Lodowce Jukonu
+79.23728|-65.22354|GL|22|Ellesmere Island||Wyspa Ellesmere’a
+63.52777|-42.15807|GL|14|Glaciated area||Lodowiec
+61.25488|-141.25659|US|32|Yukon ice fields||Lodowce Jukonu
+71.07990|-28.67808|GL|32|Glaciated area||Lodowiec
+80.43487|49.74363|RU|32|Franz Josef Land||Ziemia Franciszka Józefa
+-67.36150|-66.95232|AQ|32|Glaciated area||Lodowiec
+36.07711|75.54681|PK|32|Karakoram||Karakorum
+82.86123|-32.83331|GL|14|Glaciated area||Lodowiec
+76.67311|66.28010|RU|32|Novaya Zemlya||Nowa Ziemia
+-64.22136|-59.19754|AQ|32|Antarctic Peninsula||Półwysep Antarktyczny
+79.31833|-78.97017|CA|32|Ellesmere Island||Wyspa Ellesmere’a
+80.24347|47.95454|RU|22|Franz Josef Land||Ziemia Franciszka Józefa
+64.24545|-16.40399|IS|22|Iceland||Islandia
+79.36372|17.35506|NO|22|Svalbard||Svalbard
+81.08623|61.28853|RU|22|Franz Josef Land||Ziemia Franciszka Józefa
+80.45256|-72.74517|CA|14|Ellesmere Island||Wyspa Ellesmere’a
+61.04704|-140.56756|CA|14|Yukon ice fields||Lodowce Jukonu
+80.63866|46.58984|RU|32|Franz Josef Land||Ziemia Franciszka Józefa
+81.00452|64.59489|RU|14|Franz Josef Land||Ziemia Franciszka Józefa
+-78.07216|161.65403|AQ|22|Glaciated area||Lodowiec
+34.31587|85.85525|CN|22|Tibetan Plateau||Wyżyna Tybetańska
+79.19268|14.36351|NO|32|Svalbard||Svalbard
+80.96937|-82.89550|CA|22|Ellesmere Island||Wyspa Ellesmere’a
+60.40043|-138.48681|CA|22|Yukon ice fields||Lodowce Jukonu
+78.79007|-75.02010|CA|22|Ellesmere Island||Wyspa Ellesmere’a
+-64.52815|-63.52919|AQ|32|Antarctic Peninsula||Półwysep Antarktyczny
+82.10668|-78.20788|CA|14|Glaciated area||Lodowiec
+80.40899|48.52790|RU|32|Franz Josef Land||Ziemia Franciszka Józefa
+61.46807|-141.16910|US|14|Yukon ice fields||Lodowce Jukonu
+64.69398|-16.10001|IS|32|Iceland||Islandia
+-79.78093|157.99390|AQ|22|Glaciated area||Lodowiec
+60.08226|-141.75686|US|22|Yukon ice fields||Lodowce Jukonu
+-43.55540|170.31081|NZ|22|Southern Alps||Alpy Południowe
+-50.15577|-73.95983|CL|22|Patagonian Ice Field||Lądolód Patagoński
+-64.00935|-60.54251|AQ|14|Antarctic Peninsula||Półwysep Antarktyczny
+78.62871|-89.64198|CA|22|Glaciated area||Lodowiec
+81.33496|56.54185|RU|32|Franz Josef Land||Ziemia Franciszka Józefa
+-73.23616|-60.13727|AQ|32|Antarctica||Antarktyda
+-65.24179|-63.74810|AQ|14|Antarctic Peninsula||Półwysep Antarktyczny
+41.02110|77.54906|KG|14|Tian Shan||Tienszan
+39.02592|71.45124|TJ|14|Pamir Mountains||Pamir
+80.85073|50.48882|RU|14|Franz Josef Land||Ziemia Franciszka Józefa
+-48.89703|-73.14880|CL|14|Patagonian Ice Field||Lądolód Patagoński
+-74.86542|-11.46115|AQ|14|Glaciated area||Lodowiec
+81.02567|61.48955|RU|22|Franz Josef Land||Ziemia Franciszka Józefa
+81.83790|-74.61508|CA|32|Ellesmere Island||Wyspa Ellesmere’a
+77.96625|21.93144|NO|14|Svalbard||Svalbard
+61.15717|-152.13501|US|22|Glaciated area||Lodowiec
+60.73484|-139.08368|CA|14|Yukon ice fields||Lodowce Jukonu
+60.53184|-140.93835|CA|22|Yukon ice fields||Lodowce Jukonu
+74.45490|57.72708|RU|14|Novaya Zemlya||Nowa Ziemia
+-50.86741|-73.50491|CL|32|Patagonian Ice Field||Lądolód Patagoński
+80.53275|48.42802|RU|14|Franz Josef Land||Ziemia Franciszka Józefa
+60.03579|-138.77405|CA|14|Yukon ice fields||Lodowce Jukonu
+64.23841|-16.06286|IS|14|Iceland||Islandia
+78.20467|16.33624|NO|32|Svalbard||Svalbard
+78.41660|13.13997|NO|32|Svalbard||Svalbard
+74.82512|58.99836|RU|22|Novaya Zemlya||Nowa Ziemia
+80.70561|57.06790|RU|22|Franz Josef Land||Ziemia Franciszka Józefa
+75.31133|60.87716|RU|14|Novaya Zemlya||Nowa Ziemia
+81.20385|57.77576|RU|14|Franz Josef Land||Ziemia Franciszka Józefa
+58.62667|-136.82809|US|22|Glaciated area||Lodowiec
+83.15283|-42.71387|GL|32|Glaciated area||Lodowiec
+81.38973|-78.86901|CA|14|Ellesmere Island||Wyspa Ellesmere’a
+-64.55811|-60.68304|AQ|22|Antarctic Peninsula||Półwysep Antarktyczny
+81.79949|-80.35626|CA|14|Ellesmere Island||Wyspa Ellesmere’a
+76.94349|-83.80086|CA|22|Glaciated area||Lodowiec
+-64.81638|-62.14313|AQ|32|Antarctic Peninsula||Półwysep Antarktyczny
+67.89026|-33.53195|GL|32|Glaciated area||Lodowiec
+-65.15715|-63.64174|AQ|14|Glaciated area||Lodowiec
+68.93604|-49.99183|GL|32|Greenland ice sheet||Lądolód grenlandzki
+61.20599|-140.86733|CA|32|Yukon ice fields||Lodowce Jukonu
+79.85937|-75.48893|CA|14|Glaciated area||Lodowiec
+77.61468|21.46719|NO|22|Svalbard||Svalbard
+64.36895|-15.76049|IS|32|Iceland||Islandia
+64.72598|-17.56879|IS|22|Iceland||Islandia
+71.32704|-72.48581|CA|32|Baffin Island||Ziemia Baffina
+62.70585|-151.79845|US|32|Glaciated area||Lodowiec
+75.83682|64.20211|RU|14|Novaya Zemlya||Nowa Ziemia
+60.28178|-141.21234|US|14|Yukon ice fields||Lodowce Jukonu
+64.76471|-16.91378|IS|32|Iceland||Islandia
+-72.99205|167.97737|AQ|22|Glaciated area||Lodowiec
+-65.94337|55.16222|AQ|22|Glaciated area||Lodowiec
+80.19743|56.28155|RU|22|Franz Josef Land||Ziemia Franciszka Józefa
+80.58046|45.90428|RU|22|Franz Josef Land||Ziemia Franciszka Józefa
+77.68178|15.52339|NO|32|Svalbard||Svalbard
+-46.59760|-73.69297|CL|22|Patagonian Ice Field||Lądolód Patagoński
+64.87518|-18.61193|IS|32|Iceland||Islandia
+79.51511|18.72679|NO|14|Svalbard||Svalbard
+76.16528|63.30710|RU|22|Novaya Zemlya||Nowa Ziemia
+64.30476|-15.78780|IS|22|Iceland||Islandia
+68.98482|-32.86734|GL|32|Glaciated area||Lodowiec
+-64.32712|-58.27026|AQ|32|Antarctic Peninsula||Półwysep Antarktyczny
+-75.89417|158.41769|AQ|22|Glaciated area||Lodowiec
+-84.98489|-0.68328|AQ|22|Glaciated area||Lodowiec
+67.33277|-33.81161|GL|14|Glaciated area||Lodowiec
+78.99770|17.25049|NO|32|Svalbard||Svalbard
+80.84713|-14.85769|GL|32|Glaciated area||Lodowiec
+-64.95804|-62.55159|AQ|14|Antarctic Peninsula||Półwysep Antarktyczny
+81.90298|-73.80940|CA|32|Ellesmere Island||Wyspa Ellesmere’a
+64.29887|-16.25869|IS|22|Iceland||Islandia
+80.04528|59.58208|RU|14|Franz Josef Land||Ziemia Franciszka Józefa
+-78.31988|162.93104|AQ|14|Glaciated area||Lodowiec
+80.23446|53.21109|RU|22|Franz Josef Land||Ziemia Franciszka Józefa
+77.44603|14.82650|NO|22|Svalbard||Svalbard
+79.38695|-78.28915|CA|32|Ellesmere Island||Wyspa Ellesmere’a
+-66.16602|-63.06629|AQ|22|Antarctic Peninsula||Półwysep Antarktyczny
+-72.06904|27.10459|AQ|32|Glaciated area||Lodowiec
+80.73366|50.28793|RU|14|Franz Josef Land||Ziemia Franciszka Józefa
+68.64673|-29.53367|GL|32|Glaciated area||Lodowiec
+79.63938|25.91319|NO|14|Svalbard||Svalbard
+-47.23218|-73.46161|CL|32|Patagonian Ice Field||Lądolód Patagoński
+79.51736|17.09983|NO|32|Svalbard||Svalbard
+77.61174|15.39897|NO|22|Svalbard||Svalbard
+-66.20194|-63.20547|AQ|32|Glaciated area||Lodowiec
+-48.42877|-73.53499|CL|32|Patagonian Ice Field||Lądolód Patagoński
+80.69651|-70.47117|CA|14|Ellesmere Island||Wyspa Ellesmere’a
+43.31486|42.51790|RU|22|Caucasus||Kaukaz
+81.43045|-79.18234|CA|14|Ellesmere Island||Wyspa Ellesmere’a
+76.61838|66.23806|RU|22|Novaya Zemlya||Nowa Ziemia
+75.86067|59.75619|RU|22|Glaciated area||Lodowiec
+-63.93956|-60.30814|AQ|14|Antarctic Peninsula||Półwysep Antarktyczny
+-64.07195|-59.18869|AQ|32|Antarctic Peninsula||Półwysep Antarktyczny
+77.59802|21.89841|NO|32|Svalbard||Svalbard
+78.33944|21.17934|NO|32|Svalbard||Svalbard
+80.92276|57.70246|RU|14|Franz Josef Land||Ziemia Franciszka Józefa
+80.25296|48.36210|RU|32|Franz Josef Land||Ziemia Franciszka Józefa
+35.87862|76.11901|PK|14|Karakoram||Karakorum
+-64.39386|-59.81673|AQ|22|Antarctic Peninsula||Półwysep Antarktyczny
+80.27489|53.27970|RU|14|Franz Josef Land||Ziemia Franciszka Józefa
+-48.92713|-73.27362|CL|22|Patagonian Ice Field||Lądolód Patagoński
+75.82700|59.64782|RU|22|Glaciated area||Lodowiec
+81.89172|-50.57647|GL|22|Glaciated area||Lodowiec
+-64.40125|-60.22128|AQ|14|Antarctic Peninsula||Półwysep Antarktyczny
+78.82660|20.57483|NO|32|Svalbard||Svalbard
+60.17317|-140.45008|US|14|Yukon ice fields||Lodowce Jukonu
+75.19647|57.86453|RU|14|Novaya Zemlya||Nowa Ziemia
+81.38713|58.98930|RU|14|Franz Josef Land||Ziemia Franciszka Józefa
+64.36169|-18.00678|IS|14|Iceland||Islandia
+73.58771|-28.53305|GL|22|Glaciated area||Lodowiec
+79.42584|-77.58530|CA|14|Ellesmere Island||Wyspa Ellesmere’a
+80.48715|60.61306|RU|14|Franz Josef Land||Ziemia Franciszka Józefa
+83.20505|-42.33651|GL|14|Glaciated area||Lodowiec
+60.70510|-140.16383|CA|14|Yukon ice fields||Lodowce Jukonu
+64.07249|-16.83341|IS|14|Iceland||Islandia
+76.87326|-83.77666|CA|14|Glaciated area||Lodowiec
+61.71033|7.91026|NO|22|Jotunheimen||Jotunheimen
+-65.04035|-62.10736|AQ|22|Antarctic Peninsula||Półwysep Antarktyczny
+78.49175|22.07835|NO|22|Svalbard||Svalbard
+60.54403|-141.84020|US|22|Alaska Range||Góry Alaska
+61.45300|-141.46080|US|14|Yukon ice fields||Lodowce Jukonu
+79.33396|22.67765|NO|14|Svalbard||Svalbard
+38.45507|73.40537|TJ|22|Pamir Mountains||Pamir
+42.34732|81.57187|CN|32|Tian Shan||Tienszan
+74.40894|55.98574|RU|22|Novaya Zemlya||Nowa Ziemia
+64.10247|-16.50660|IS|14|Iceland||Islandia
+79.05564|18.23612|NO|14|Svalbard||Svalbard
+-50.08752|-73.88237|CL|22|Patagonian Ice Field||Lądolód Patagoński
+60.46269|-139.96350|CA|32|Yukon ice fields||Lodowce Jukonu
+61.79037|7.71062|NO|32|Jotunheimen||Jotunheimen
+80.19976|-79.04739|CA|14|Glaciated area||Lodowiec
+-65.61457|-63.92630|AQ|14|Antarctic Peninsula||Półwysep Antarktyczny
+-64.67385|-61.75920|AQ|32|Antarctic Peninsula||Półwysep Antarktyczny
+-63.98714|-59.52179|AQ|32|Antarctic Peninsula||Półwysep Antarktyczny
+-85.01056|18.24474|AQ|32|Glaciated area||Lodowiec
+-64.59485|-63.10177|AQ|14|Antarctic Peninsula||Półwysep Antarktyczny
+80.53763|50.47260|RU|22|Franz Josef Land||Ziemia Franciszka Józefa
+77.90356|-70.53590|GL|14|Glaciated area||Lodowiec
+80.72830|56.79785|RU|32|Glaciated area||Lodowiec
+80.70362|61.92048|RU|14|Franz Josef Land||Ziemia Franciszka Józefa
+-64.81022|-61.74948|AQ|32|Antarctic Peninsula||Półwysep Antarktyczny
+79.31243|-79.22557|CA|32|Glaciated area||Lodowiec
+78.59987|-81.48596|CA|32|Ellesmere Island||Wyspa Ellesmere’a
+38.73420|71.94043|TJ|14|Pamir Mountains||Pamir
+64.63111|-16.79749|IS|32|Iceland||Islandia
+-66.83543|-64.46574|AQ|14|Antarctic Peninsula||Półwysep Antarktyczny
+80.16594|57.79021|RU|14|Franz Josef Land||Ziemia Franciszka Józefa
+60.35821|-141.39569|US|22|Yukon ice fields||Lodowce Jukonu
+81.74660|-83.91337|CA|22|Ellesmere Island||Wyspa Ellesmere’a
+75.21655|59.89635|RU|32|Novaya Zemlya||Nowa Ziemia
+-65.32693|-63.73491|AQ|32|Antarctic Peninsula||Półwysep Antarktyczny
+42.26469|80.89362|CN|22|Tian Shan||Tienszan
+80.29006|57.30130|RU|32|Franz Josef Land||Ziemia Franciszka Józefa
+71.76344|-75.48865|CA|22|Baffin Island||Ziemia Baffina
+37.86443|72.21599|TJ|22|Pamir Mountains||Pamir
+33.89342|89.24928|CN|14|Tibetan Plateau||Wyżyna Tybetańska
+79.18653|16.77221|NO|32|Svalbard||Svalbard
+71.92830|-76.72898|CA|32|Baffin Island||Ziemia Baffina
+60.12460|-139.21296|US|32|Yukon ice fields||Lodowce Jukonu
+-64.25836|-57.75320|AQ|32|Glaciated area||Lodowiec
+60.35957|-140.51221|CA|32|Alaska Range||Góry Alaska
+81.68907|-73.79594|CA|32|Ellesmere Island||Wyspa Ellesmere’a
+79.03441|16.91342|NO|14|Svalbard||Svalbard
+-49.11525|-73.81217|CL|32|Patagonian Ice Field||Lądolód Patagoński
+-66.17266|-63.75307|AQ|14|Antarctic Peninsula||Półwysep Antarktyczny
+70.06147|-74.38273|CA|22|Baffin Island||Ziemia Baffina
+69.80694|-68.92798|CA|14|Glaciated area||Lodowiec
+80.92707|63.97493|RU|32|Franz Josef Land||Ziemia Franciszka Józefa
+-78.08564|162.46578|AQ|32|Glaciated area||Lodowiec
+76.85726|67.50284|RU|32|Novaya Zemlya||Nowa Ziemia
+80.39339|57.73654|RU|32|Franz Josef Land||Ziemia Franciszka Józefa
+80.54841|50.25116|RU|22|Franz Josef Land||Ziemia Franciszka Józefa
+-84.98849|126.97145|AQ|32|Glaciated area||Lodowiec
+-48.95892|-73.67055|CL|14|Patagonian Ice Field||Lądolód Patagoński
+77.29105|16.37347|NO|14|Svalbard||Svalbard
+80.98913|57.45279|RU|22|Franz Josef Land||Ziemia Franciszka Józefa
+60.65767|-140.90934|CA|22|Yukon ice fields||Lodowce Jukonu
+80.76562|55.18919|RU|22|Franz Josef Land||Ziemia Franciszka Józefa
+35.29105|74.53149|PK|14|Karakoram||Karakorum
+78.54222|-77.25661|CA|22|Ellesmere Island||Wyspa Ellesmere’a
+80.21782|53.40038|RU|22|Franz Josef Land||Ziemia Franciszka Józefa
+80.30265|47.81016|RU|22|Franz Josef Land||Ziemia Franciszka Józefa
+-47.34381|-73.57094|CL|14|Patagonian Ice Field||Lądolód Patagoński
+-50.90376|-73.51452|CL|14|Patagonian Ice Field||Lądolód Patagoński
+80.54641|49.52995|RU|14|Franz Josef Land||Ziemia Franciszka Józefa
+79.40321|18.20759|NO|22|Svalbard||Svalbard
+-73.08935|68.59499|AQ|22|Glaciated area||Lodowiec
+35.69504|76.66003|PK|32|Karakoram||Karakorum
+61.71086|7.47077|NO|32|Jotunheimen||Jotunheimen
+-73.06921|162.82991|AQ|32|Glaciated area||Lodowiec
+-46.98460|-73.40109|CL|22|Patagonian Ice Field||Lądolód Patagoński
+-64.71476|-64.08432|AQ|22|Antarctic Peninsula||Półwysep Antarktyczny
+78.40088|17.24875|NO|22|Svalbard||Svalbard
+80.93054|60.92746|RU|14|Franz Josef Land||Ziemia Franciszka Józefa
+60.93820|-139.79738|CA|14|Alaska Range||Góry Alaska
+-73.41927|166.52151|AQ|22|Glaciated area||Lodowiec
+80.91393|56.39939|RU|32|Franz Josef Land||Ziemia Franciszka Józefa
+-77.29805|166.98947|AQ|22|Glaciated area||Lodowiec
+80.63150|45.69673|RU|32|Franz Josef Land||Ziemia Franciszka Józefa
+69.84647|-25.98813|GL|32|Glaciated area||Lodowiec
+80.07988|-73.17190|CA|22|Ellesmere Island||Wyspa Ellesmere’a
+80.56650|46.12738|RU|22|Glaciated area||Lodowiec
+62.95062|-43.24458|GL|32|Glaciated area||Lodowiec
+77.50739|16.59835|NO|14|Svalbard||Svalbard
+-50.39815|-73.26760|AR|32|Patagonian Ice Field||Lądolód Patagoński
+77.71223|23.78569|NO|32|Svalbard||Svalbard
+-50.83896|-73.22715|CL|14|Patagonian Ice Field||Lądolód Patagoński
+60.79550|-140.08609|CA|14|Yukon ice fields||Lodowce Jukonu
+77.04235|-70.84446|GL|32|Glaciated area||Lodowiec
+-84.82575|178.86800|AQ|32|Glaciated area||Lodowiec
+-64.55256|-63.28689|AQ|22|Antarctic Peninsula||Półwysep Antarktyczny
+60.71114|-145.12520|US|14|Alaska Range||Góry Alaska
+60.82857|-140.18177|CA|32|Yukon ice fields||Lodowce Jukonu
+71.67704|-75.34915|CA|14|Baffin Island||Ziemia Baffina
+-64.94041|-61.45048|AQ|32|Antarctic Peninsula||Półwysep Antarktyczny
+64.62373|-15.76327|IS|32|Iceland||Islandia
+81.76197|-82.79484|CA|14|Ellesmere Island||Wyspa Ellesmere’a
+77.51869|23.39818|NO|32|Svalbard||Svalbard
+80.15197|56.17520|RU|32|Franz Josef Land||Ziemia Franciszka Józefa
+61.17994|-140.67950|CA|14|Yukon ice fields||Lodowce Jukonu
+80.15792|48.52705|RU|14|Franz Josef Land||Ziemia Franciszka Józefa
+79.05705|19.53621|NO|14|Svalbard||Svalbard
+81.92577|-78.98597|CA|14|Glaciated area||Lodowiec
+-67.71095|49.64876|AQ|32|Glaciated area||Lodowiec
+34.39160|85.86293|CN|14|Tibetan Plateau||Wyżyna Tybetańska
+-49.10942|-73.04791|AR|14|Patagonian Ice Field||Lądolód Patagoński
+-64.55643|-61.28482|AQ|22|Antarctic Peninsula||Półwysep Antarktyczny
+-64.28581|-59.01687|AQ|22|Antarctic Peninsula||Półwysep Antarktyczny
+-46.81259|-73.82879|CL|22|Patagonian Ice Field||Lądolód Patagoński
+79.40512|24.61140|NO|32|Svalbard||Svalbard
+80.90829|64.49222|RU|22|Franz Josef Land||Ziemia Franciszka Józefa
+80.41953|57.57513|RU|32|Franz Josef Land||Ziemia Franciszka Józefa
+64.12433|-16.88760|IS|22|Iceland||Islandia
+-71.02967|-68.44252|AQ|32|Glaciated area||Lodowiec
+79.01147|-79.13926|CA|14|Ellesmere Island||Wyspa Ellesmere’a
+78.59263|12.52412|NO|22|Glaciated area||Lodowiec
+74.44214|57.37303|RU|22|Novaya Zemlya||Nowa Ziemia
+81.23123|-69.85248|CA|14|Ellesmere Island||Wyspa Ellesmere’a
+37.87269|72.06747|TJ|14|Pamir Mountains||Pamir
+78.48163|21.13454|NO|22|Svalbard||Svalbard
+61.00735|-139.91538|CA|32|Yukon ice fields||Lodowce Jukonu
+78.91821|14.04263|NO|32|Svalbard||Svalbard
+80.41834|49.79859|RU|22|Franz Josef Land||Ziemia Franciszka Józefa
+60.85543|-139.18290|CA|14|Yukon ice fields||Lodowce Jukonu
+60.33846|-138.74036|CA|32|Yukon ice fields||Lodowce Jukonu
+81.37466|-14.38891|GL|32|Glaciated area||Lodowiec
+38.80965|72.37325|TJ|14|Pamir Mountains||Pamir
+61.27119|-140.82036|CA|32|Yukon ice fields||Lodowce Jukonu
+-64.60001|-63.21583|AQ|14|Antarctic Peninsula||Półwysep Antarktyczny
+-49.04158|-73.57440|CL|22|Patagonian Ice Field||Lądolód Patagoński
+-84.99411|-95.84481|AQ|32|Glaciated area||Lodowiec
+60.67836|-140.24600|CA|32|Yukon ice fields||Lodowce Jukonu
+79.81133|-80.33144|CA|22|Ellesmere Island||Wyspa Ellesmere’a
+-47.22933|-73.51866|CL|14|Patagonian Ice Field||Lądolód Patagoński
+60.62841|-140.07430|CA|22|Yukon ice fields||Lodowce Jukonu
+60.19282|-141.56813|US|14|Yukon ice fields||Lodowce Jukonu
+80.79957|55.57832|RU|22|Franz Josef Land||Ziemia Franciszka Józefa
+60.21963|-142.21049|US|32|Alaska Range||Góry Alaska
+80.24679|47.40957|RU|32|Franz Josef Land||Ziemia Franciszka Józefa
+61.87117|7.39847|NO|32|Jotunheimen||Jotunheimen
+36.48426|77.54665|CN|32|Karakoram||Karakorum
+64.42519|-17.91624|IS|32|Iceland||Islandia
+-63.63926|-58.82290|AQ|14|Antarctic Peninsula||Półwysep Antarktyczny
+79.73412|21.87098|NO|32|Svalbard||Svalbard
+64.05855|-16.55531|IS|32|Iceland||Islandia
+61.62420|7.03346|NO|32|Jotunheimen||Jotunheimen
+79.49241|18.38563|NO|32|Glaciated area||Lodowiec
+64.89270|-18.54453|IS|14|Iceland||Islandia
+-64.06616|-59.09689|AQ|32|Antarctic Peninsula||Półwysep Antarktyczny
+42.10453|79.83009|KG|22|Tian Shan||Tienszan
+76.60724|66.33448|RU|14|Novaya Zemlya||Nowa Ziemia
+78.28716|-71.85708|GL|14|Ellesmere Island||Wyspa Ellesmere’a
+75.08386|57.07468|RU|22|Novaya Zemlya||Nowa Ziemia
+61.36632|-141.72312|US|22|Yukon ice fields||Lodowce Jukonu
+61.25327|-140.37099|CA|14|Yukon ice fields||Lodowce Jukonu
+35.97536|76.35617|CN|14|Karakoram||Karakorum
+81.29934|-83.71648|CA|14|Ellesmere Island||Wyspa Ellesmere’a
+73.01009|-54.63984|GL|32|Glaciated area||Lodowiec
+78.03722|16.54061|NO|22|Svalbard||Svalbard
+60.29645|-139.62583|US|22|Yukon ice fields||Lodowce Jukonu
+-64.78865|-63.75977|AQ|22|Antarctic Peninsula||Półwysep Antarktyczny
+80.20602|-73.63846|CA|32|Ellesmere Island||Wyspa Ellesmere’a
+35.29088|80.67177|CN|14|Glaciated area||Lodowiec
+36.30857|75.16112|PK|32|Karakoram||Karakorum
+72.16683|-53.02231|GL|32|Glaciated area||Lodowiec
+75.07267|56.69703|RU|14|Novaya Zemlya||Nowa Ziemia
+-70.69935|65.96999|AQ|14|Antarctica||Antarktyda
+-65.92285|-64.20252|AQ|14|Antarctic Peninsula||Półwysep Antarktyczny
+78.40652|17.44234|NO|14|Svalbard||Svalbard
+61.17451|-141.23407|US|14|Yukon ice fields||Lodowce Jukonu
+-65.05889|-63.72761|AQ|22|Antarctic Peninsula||Półwysep Antarktyczny
+60.55152|-140.39747|CA|32|Yukon ice fields||Lodowce Jukonu
+60.27471|-149.05145|US|22|Alaska Range||Góry Alaska
+77.69798|24.13793|NO|32|Svalbard||Svalbard
+60.53427|-138.70851|CA|32|Yukon ice fields||Lodowce Jukonu
+80.71067|63.19839|RU|32|Franz Josef Land||Ziemia Franciszka Józefa
+-66.83147|-64.42837|AQ|32|Antarctic Peninsula||Półwysep Antarktyczny
+79.37580|18.11571|NO|14|Svalbard||Svalbard
+80.77521|62.23943|RU|22|Franz Josef Land||Ziemia Franciszka Józefa
+-65.15873|-62.78805|AQ|32|Antarctic Peninsula||Półwysep Antarktyczny
+60.27640|-138.97348|CA|14|Yukon ice fields||Lodowce Jukonu
+81.05388|-83.42852|CA|32|Ellesmere Island||Wyspa Ellesmere’a
+79.91599|-79.93148|CA|32|Ellesmere Island||Wyspa Ellesmere’a
+81.02306|57.13888|RU|14|Franz Josef Land||Ziemia Franciszka Józefa
+80.47309|48.77879|RU|22|Franz Josef Land||Ziemia Franciszka Józefa
+80.87359|56.83786|RU|22|Franz Josef Land||Ziemia Franciszka Józefa
+-72.15405|167.26836|AQ|32|Glaciated area||Lodowiec
+64.90555|-18.70598|IS|32|Iceland||Islandia
+75.03561|57.53811|RU|14|Novaya Zemlya||Nowa Ziemia
+79.30370|-21.08249|GL|32|Glaciated area||Lodowiec
+-73.87907|-116.44367|AQ|22|Antarctica||Antarktyda
+81.28426|55.95634|RU|32|Franz Josef Land||Ziemia Franciszka Józefa
+80.94736|56.55519|RU|32|Franz Josef Land||Ziemia Franciszka Józefa
+-64.32544|-60.20131|AQ|32|Glaciated area||Lodowiec
+-64.88822|-61.20356|AQ|22|Antarctic Peninsula||Półwysep Antarktyczny
+60.50400|-142.29384|US|22|Alaska Range||Góry Alaska
+64.63310|-16.63330|IS|22|Iceland||Islandia
+80.21756|56.33699|RU|32|Franz Josef Land||Ziemia Franciszka Józefa
+60.10022|-139.19302|US|32|Yukon ice fields||Lodowce Jukonu
+-46.56184|-73.07559|CL|14|Patagonian Ice Field||Lądolód Patagoński
+-49.84987|-73.42303|AR|22|Patagonian Ice Field||Lądolód Patagoński
+79.85000|22.24583|NO|22|Svalbard||Svalbard
+61.58649|7.14574|NO|32|Jotunheimen||Jotunheimen
+81.77873|-44.90872|GL|32|Glaciated area||Lodowiec
+34.84738|75.84759|PK|22|Karakoram||Karakorum
+77.09146|16.00225|NO|32|Glaciated area||Lodowiec
+-84.94683|-148.28022|AQ|32|Glaciated area||Lodowiec
+-81.69716|160.94478|AQ|22|Glaciated area||Lodowiec
+61.47568|-141.47658|US|32|Yukon ice fields||Lodowce Jukonu
+-49.32599|-73.85877|CL|32|Patagonian Ice Field||Lądolód Patagoński
+60.81707|-139.21067|CA|32|Yukon ice fields||Lodowce Jukonu
+81.37206|56.84993|RU|22|Franz Josef Land||Ziemia Franciszka Józefa
+75.08048|59.50038|RU|22|Novaya Zemlya||Nowa Ziemia
+81.28291|-16.98564|GL|32|Glaciated area||Lodowiec
+-77.99568|162.04352|AQ|22|Antarctica||Antarktyda
+-69.06676|-66.28898|AQ|32|Glaciated area||Lodowiec
+-65.12486|-62.27919|AQ|32|Antarctic Peninsula||Półwysep Antarktyczny

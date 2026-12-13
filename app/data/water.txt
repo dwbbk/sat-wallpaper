@@ -1,0 +1,2264 @@
+34.86258|97.87540|CN|32.0|Ngoring||Ngoring Hu
+38.04606|90.97397|CN|20.4|Gas Hure Hu||Jezioro Gas
+45.92566|-80.80058|CA|50|Georgian Bay||Georgian Bay
+48.25631|-118.17299|US|14.2|Franklin D. Roosevelt||Jezioro Franklina D. Roosevelta
+-24.32713|130.04007|AU|27.9|Neale||Lake Neale
+46.06130|-65.96134|CA|17.3|Foshay Lake||Grand Lake
+31.00429|86.60701|CN|36.8|Tangra Yumco||Tangra Yumco
+60.19237|38.02210|RU|43.1|Beloe||Jezioro Białe
+57.82374|40.63509|RU|30.6|Kostroma||Zbiornik na rzece Kostroma
+35.02773|135.86977|JP|33.5|Biwa||Biwa
+42.68815|-77.35555|US|9.3|Canandaigua||Canandaigua
+48.33807|92.20160|MN|50|Khar-Us||Char Us nuur
+47.53817|-77.56538|CA|18.8|Dozois||Zbiornik Dozois
+23.89100|114.61414|CN|24.4|Xinfengjiang||Xinfengjiang Shuiku
+74.53858|107.03894|RU|20.9|Kungasalakh||Jezioro Kungasalakh
+51.25486|106.39747|RU|15.0|Gusinoe||Jezioro Gęsie
+35.84354|-113.63190|US|36.5|Mead||Mead
+43.38441|-78.48473|US|50|Ontario||Ontario
+-4.16683|-49.80487|BR|50|Tucuruí Dam||Zbiornik Tucuruí
+14.77134|35.94604|SD|12.3|Khashm el-Girba Dam||Zapora Chaszm al-Kirba
+39.96698|-119.60379|US|26.3|Pyramid||Pyramid
+41.99005|-111.29899|US|21.3|Bear||Jezioro Niedźwiedzie
+54.41303|19.53487|PL|24.2|Vistula Lagoon||Zalew Wiślany
+-30.21320|137.20540|AU|50|Torrens||Torrens
+30.82043|46.75950|IQ|39.3|Hammar||Jezioro Hammar
+-45.27731|-68.87801|AR|36.6|Colhué Huapí||Lago Colhué Huapí
+-26.20904|122.98132|AU|50|Carnegie||Lake Carnegie
+12.84021|103.93047|KH|50|Tonlé Sap||Tonle Sap
+22.18504|-97.83165|MX|12.0|Laguna de Pueblo Viejo||Laguna de Pueblo Viejo
+46.97613|17.94818|HU|30.4|Balaton||Balaton
+59.64307|65.75080|RU|17.7|Leushinsky Tuman||Jezioro Leushinskiy Tuman
+54.69277|71.77434|RU|12.3|Ebeyty Lake||Jezioro Ebejty
+29.48340|118.66754|CN|31.6|Qiandao Lake||Xinanjiang Shuiku
+50.31260|-94.82294|CA|16.7|Umfreville||Umfreville Lake
+12.24659|-86.42365|NI|42.0|Lake Managua||Lago de Managua
+62.15517|29.59013|FI|50|Saimaa||Saimaa
+55.35842|-114.94936|CA|44.9|Lesser Slave||Małe Jezioro Niewolnicze
+-30.62504|25.87409|ZA|23.3|Gariep Dam||Zapora Gariep
+63.44884|-101.36406|CA|50|Dubawnt||Dubawnt
+52.12337|-98.09856|CA|50|Winnipeg||Winnipeg
+49.67564|83.83903|KZ|50|Zaysan||Zajsan
+66.05904|17.93073|SE|27.9|Uddjaure||Uddjaure
+45.90393|58.95332|KZ|50|South Aral Sea||Południowa część Jeziora Aralskiego
+48.07733|-102.62832|US|50|Sakakawea||Lake Sakakawea
+10.25490|-67.69986|VE|23.7|Valencia||Valencia
+48.51535|43.56288|RU|50|Tsimlyansk||Zbiornik Cymlański
+56.17314|72.01987|RU|22.0|Ozero Tenis||Jezioro Tenis
+-22.12424|128.90505|AU|50|Mackay||Lake Mackay
+44.25769|-83.21850|US|50|Saginaw Bay||Zatoka Saginaw
+-9.78448|-41.95651|BR|50|Sobradinho||Zbiornik Sobradinho
+43.82733|-110.64366|US|14.7|Jackson||Jackson
+57.32454|102.44816|RU|46.8|Ust-Ilimsk||Zbiornik Ust-Ilimski
+49.80899|75.31609|KZ|16.4|Qarasor Lake||Qarasor Kli
+21.66305|83.95499|IN|35.1|Hirakud Dam||Zapora Hinakud
+42.51361|-104.92948|US|9|Glendo Reservoir||Zbiornik Glendo
+-0.14818|29.86272|UG|50|Edward||Jezioro Edwarda
+34.81217|-87.62655|US|22.2|Wheeler||Wheeler Lake
+-26.94862|28.34712|ZA|26.5|Vaal Dam||Zapora Vaal
+34.24873|-83.98234|US|21.1|Lanier||Jezioro Lake Sidney Lanier
+50.67533|45.72586|RU|50|Volgograd||Zbiornik Wołgogradzki
+48.02555|-106.36318|US|42.0|Fort Peck||Jezioro Fort Peck
+-29.36726|122.56882|AU|41.8|Carey||Lake Carey
+-43.84038|170.55857|NZ|12.1|Tekapo||Tekapo
+52.00315|105.32074|RU|50|Baikal||Bajkał
+37.15739|45.42670|IR|50|Urmia||Urmia
+47.47606|-77.09663|CA|21.7|Dozois||Zbiornik Dozois
+35.95746|116.10804|CN|15.1|Dongping||Jezioro Dongping
+64.41536|174.29524|RU|31.3|Krasnoye||Jezioro Czerwone
+64.10629|-94.87384|CA|50|Baker||Jezioro Baker
+51.56235|64.51210|KZ|15.2|Zharman Lake||Zharman Kli
+46.42260|75.23204|KZ|50|Balkhash||Bałchasz
+49.94237|-92.02487|CA|22.1|Minnitaki||Minnitaki Lake
+40.18202|-105.82780|US|9|Granby||Lake Granby
+58.26771|56.28173|RU|50|Kama||Zbiornik na rzece Kama
+74.25261|101.82400|RU|50|Taymyr||Tajmyr
+-48.80755|-71.13956|AR|24.4|Cardiel||Cardiel
+58.19645|-102.90097|CA|50|Wollaston||Wollaston
+69.23905|160.21907|RU|19.3|Nerpichye||Jezioro Nerpich'ye
+51.15373|-93.43125|CA|29.6|Trout||Trout Lake
+37.63445|89.43323|CN|32.2|Ayakum||Jezioro Ayakkum
+70.98067|146.40150|RU|12.2|Ozero Sagarychye||Jezioro Sagarychye
+62.99238|110.92492|RU|50|Vilyuy||Wilujski Zbiornik Wodny
+53.30818|48.81244|RU|50|Kuybyshev||Zbiornik Kujbyszewski
+52.84869|79.52999|RU|34.5|Kulundinskoe||Jezioro Kułundyńskie
+58.89272|66.78889|RU|11.0|Ozero Andreyevskoye||Jezioro Andrejewskoje
+64.26315|26.91737|FI|45.3|Oulujärvi||Oulujärvi
+29.91546|113.46411|CN|22.7|Hong||Hong Hu
+56.98893|-4.86598|GB|9|Loch Lochy||Loch Lochy
+54.81528|24.13240|LT|9|Kaunas||Zbiornik Kowieński
+41.71086|57.22770|TM|50|Sarygamysh||Jezioro Sarykamyskie
+-46.00145|167.09901|NZ|9|Poteriteri||Jezioro Poteriteri
+56.97650|43.36202|RU|44.5|Gorky||Zbiornik Gorki
+61.98889|11.77734|NO|9|Femund||Femunden
+45.33453|132.23583|CN|50|Khanka||Chanka
+54.46805|109.50465|RU|50|Baikal||Bajkał
+42.45518|-77.16224|US|10.6|Keuka||Keuka
+44.19074|-88.45308|US|29.1|Winnebago||Winnebago
+30.57625|81.41720|CN|26.0|Manasarovar||Mapam Yumco
+61.25329|79.32524|RU|14.4|Ozero Tormemtor||Jezioro Tormemtor
+48.93883|-91.57598|CA|19.6|Marmion||Marmion Lake
+64.10467|-107.86216|CA|37.5|Clinton-Colden||Jezioro Clinton-Colden
+-48.96199|-72.30951|AR|42.0|O'Higgins/San Martín||O'Higgins/San Martín
+40.51004|-2.70912|ES|9.5|Embalse de Entrepeñas||Zbiornik Entrepeas
+26.73340|-99.24899|MX|28.1|Falcon International||Jezioro Falcon
+51.35250|-96.43378|CA|50|Winnipeg||Winnipeg
+56.00047|52.79857|RU|39.9|Nizhnekamsk||Zbiornik Nizhnekamsk
+-44.83247|-71.97004|AR|11.5|Plata||Lago La Plata
+67.89973|91.91049|RU|22.5|Dyupkun||Jezioro Dyupkun
+68.35090|33.23722|RU|10.3|Kolozero||Jezioro Kolozero
+68.39354|89.48911|RU|42.1|Khantayskoye||Jezioro Chantajskie
+67.91700|71.75073|RU|20.8|Yarroto Pervoe||Jezioro Yarroto Pervoye
+-18.37520|-49.10680|BR|37.1|Itumbiara Dam||Zapora Itumbiara
+40.33168|115.69154|CN|9.3|Guanting Shuiku||Guanting Shuiku
+-3.60510|37.37516|TZ|17.1|Nyumba ya Mungu Reservoir||Jezioro Lembeni
+50.27883|64.12115|KZ|17.2|Saryqopa Lake||Sarykopa
+42.44733|-82.87346|US|44.1|Saint Clair||St. Clair
+57.29071|-4.45059|GB|9|Loch Ness||Loch Ness
+63.19499|34.18541|RU|38.2|Segozero||Segoziero
+59.05568|38.19136|RU|50|Rybinsk||Zbiornik Rybiński
+55.18568|112.88362|RU|13.6|Baunt||Baunt
+54.75689|160.03200|RU|19.8|Kronotskoe||Jezioro Kronockie
+33.40231|-115.81169|US|37.7|Salton Sea||Salton Sea
+-29.71060|121.40006|AU|27.3|Goongarrie||Lake Goongarrie
+-30.66330|137.89010|AU|50|Torrens||Torrens
+43.23768|-75.80538|US|18.3|Oneida||Oneida
+34.10929|-81.41071|US|15.9|Murray||Lake Murray
+41.54057|-82.96994|US|50|Erie||Erie
+17.82472|100.39279|TH|21.4|Sirikit Dam||Zapora Siri Kit
+36.96931|99.83365|CN|50|Qinghai||Kuku-nor
+42.84408|-76.75091|US|15.6|Cayuga||Cayuga
+59.14418|-105.24691|CA|31.7|Black||Crno jezero
+-30.60713|-62.75270|AR|50|Mar Chiquita||Mar Chiquita
+-49.44881|-72.88935|AR|42.7|Viedma||Viedma
+57.50857|-98.34551|CA|50|Southern Indian||Jezioro Indiańskie Południowe
+-29.34137|137.13387|AU|46.6|Eyre South||Jezioro Eyre Południowe
+67.29220|92.83811|RU|16.0|Ozero Agata||Jezioro Agata
+57.57176|70.42424|RU|17.1|Ozero Bolshoy Uvat||Jezioro Bolszoje Uvat
+-18.76445|-49.99776|BR|43.1|São Simão Dam||Zbiornik São Simão
+57.21754|-75.23644|CA|36.0|Minto||Lac Minto
+44.76525|-111.13429|US|9.8|Hebgen||Hebgen Lake
+43.30542|-78.92713|US|50|Ontario||Ontario
+-2.24126|-54.33316|BR|18.9|Grande||Lago Grande
+63.11714|-117.40424|CA|50|Martre||Lac la Martre
+34.09113|118.26756|CN|13.3|Luoma||Jeziora Luoma
+-8.71566|26.32893|CD|29.3|Upemba||Upemba
+31.43279|76.49388|IN|19.1|Gobind Sagar||Zbiornik Gobind Sagar
+-0.76481|18.09281|CD|35.3|Tumba||Tumba
+34.27041|43.15201|IQ|50|Tharthar||Jezioro Tharthar
+45.21459|-100.26186|US|50|Oahe||Lake Oahe
+45.46062|10.65165|IT|24.5|Garda||Garda
+36.82703|-87.94424|US|22.0|Barkley||Lake Barkley
+30.31210|32.32954|EG|19.6|Great Bitter||Wielkie Jezioro Gorzkie
+2.70423|36.68906|KE|50|Turkana||Jezioro Rudolfa
+31.60743|119.85942|CN|18.2|Ge||Jezioro Ge
+59.34116|13.82873|SE|50|Vänern||Wener
+69.57221|68.93971|RU|14.9|Ozero Yambuto||Jezioro Yambuto
+42.51176|76.58910|KG|50|Issyk-Kul||Issyk-kul
+58.21360|27.46836|EE|37.4|Pihkva||Jezioro Pskowskie
+-21.47019|-49.51152|BR|49.3|Bariri||Bariri
+62.95131|110.81207|RU|50|Vilyuy||Wilujski Zbiornik Wodny
+7.10210|-62.96262|VE|46.0|Guri||Zbiornik Guri
+50.05433|-71.22389|CA|17.7|Péribonca||Jezioro Péribonca
+74.76074|105.16010|RU|50|Taymyr||Tajmyr
+45.46331|-83.87329|US|50|Huron||Huron
+42.88063|-79.44742|CA|50|Erie||Erie
+-44.31093|169.42470|NZ|15.4|Hāwea||Hawea
+46.34111|78.43046|KZ|50|Balkhash||Bałchasz
+68.70244|30.75828|RU|31.5|Paduskoye More||Paduskoye More
+30.08532|114.14552|CN|21.4|Futou Lake||Jezioro Huangtang
+43.18447|-111.05781|US|10.6|Palisades Reservoir||Zbiornik Palisades
+52.85647|74.16553|KZ|11.8|Žalauly Lake||Žalauly Kli
+10.39740|4.37362|NG|45.8|Kainji||Kainji
+54.85880|112.21401|RU|9.7|Ozero Oron||Jezioro Kipylyushi
+52.72230|-90.58852|CA|24.8|North Caribou||North Caribou Lake
+65.77592|32.11049|RU|41.8|Topozero||Topoziero
+34.42628|72.83872|PK|26.1|Tarbela Dam||Zapora Tarbela
+53.31332|77.42549|KZ|11.8|Ulken Azhbolat Lake||Jezioro Iken Zhbolat Lake
+29.63984|-100.92805|US|20.6|Amistad||Zbiornik Amistad
+-13.12199|-66.00032|BO|21.9|Huatunas||Laguna Huaitunas
+5.92805|37.72751|ET|23.8|Chamo||Czamo
+52.36532|81.14805|RU|12.9|Chernokurinskoe||Jezioro Gorkoye
+71.66769|143.15620|RU|16.1|Soluntakh||Jezioro Soluntakh
+47.37231|-76.72992|CA|36.4|Cabonga||Zbiornik Cabonga
+45.61316|-96.85751|US|10.3|Traverse||Lake Traverse
+-2.58303|31.99236|TZ|50|Nyanza||Jezioro Wiktorii
+43.39573|-108.19193|US|12.7|Boysen||Zbiornik Boysen
+41.27010|-101.72694|US|13.6|McConaughy||Lake McConaughy
+52.35560|77.78232|KZ|9|Ozero Maraldy||Jezioro Maraldy
+40.37494|70.29878|TJ|27.4|Kayrakkum||Zbiornik Kajrakkumski
+-8.28272|30.56118|ZM|50|Tanganyika||Tanganika
+44.35415|-73.36442|US|46.0|Champlain||Champlain
+48.65175|-79.47648|CA|41.6|Abitibi||Abitibi
+46.51253|75.94373|KZ|50|Balkhash||Bałchasz
+69.43123|155.66587|RU|9.6|Ozero Krugovatoye||Jezioro Krugovatoye
+-44.62476|169.01002|NZ|17.4|Wānaka||Wanaka
+31.61844|82.93477|CN|29.7|Ang Laren||Ngangla Ringeo
+43.42038|-118.88210|US|26.6|Malheur||Malheur Lake
+23.48370|32.59281|EG|50|Nasser||Jezioro Nasera
+66.65195|27.69361|FI|20.4|Kemijärvi||Kemijärvi
+18.39187|-101.89159|MX|37.5|El Infiernillo Dam||Zapora Infiernillo
+53.34090|-64.79737|CA|19.4|Ossokmanuan||Jezioro Ossokmanuan
+42.01651|-106.69288|US|15.1|Seminoe Reservoir||Zbiornik Seminoe
+-9.52523|28.33642|CD|50|Mweru||Mweru
+46.71195|-75.82754|CA|23.5|Baskatong||Zbiornik Baskatong
+-41.22725|175.27113|NZ|10.7|Wairarapa||Wairarapa
+62.83297|-110.45164|CA|50|McLeod Bay||McLeod Bay
+63.89171|33.15966|RU|18.1|Ondozero||Ondozero
+43.86037|-77.15766|CA|50|Ontario||Ontario
+11.08896|41.75498|ET|24.0|Abbe||Jezioro Abie
+51.88488|-70.42338|CA|25.8|Plétipi||Jezioro Plétipi
+34.59212|-82.88634|US|19.5|Hartwell||Jezioro Hartwell
+44.32084|-76.25890|CA|50|Ontario||Ontario
+41.78077|-120.47638|US|26.0|Goose||Goose Lake
+56.22425|-95.98655|CA|26.7|Split||Jezioro Split
+45.98222|-84.71197|US|50|Huron||Huron
+45.96827|-82.29435|CA|50|North Channel||North Channel
+59.17263|13.12693|SE|50|Vänern||Wener
+-8.63840|31.19666|ZM|50|Tanganyika||Tanganika
+64.78453|-71.90078|CA|50|Amadjuak||Amadjuak
+49.33303|-94.58240|CA|50|Woods||Jezioro Leśne
+55.22505|-97.26272|CA|29.0|Sipiwesk Lake||Jezioro Sipiwesk
+60.63432|64.96036|RU|12.9|Ozero Syrkovoye||Jezioro Syrkovoye
+63.87376|65.97076|RU|10.1|Ozero Bolshoy Kazymskiy Sor||Jezioro Bolszoje Kazymskiy Sor
+69.48614|88.10049|RU|38.1|Pyasino||Piasino
+46.64301|-87.46852|US|50|Superior||Jezioro Górne
+33.13698|119.23735|CN|37.9|Gaoyou||Gaoyou Hu
+40.86694|-122.84247|US|13.0|Trinity||Trinity Lake
+57.88017|68.57319|RU|9.1|Ozero Bolshoy Shishkarym||Jezioro Bolszoje Shishkarym
+54.15234|-7.48654|GB|9.3|Upper Erne||Upper Lough Erne
+-24.60931|130.71445|AU|42.5|Amadeus||Amadeus
+22.60429|32.36917|EG|50|Nasser||Jezioro Nasera
+64.99657|31.56759|RU|32.3|Ozero Srednye Kuyto||Lake Srednye Kuyto
+56.33967|-74.72901|CA|47.7|Wiyâshâkimî||à l'Eau Claire
+55.28263|-104.92585|CA|49.4|Ronge||Lac la Ronge
+15.12044|75.96234|IN|25.4|Tungabhadra Reservoir||Tungabhadra
+53.42234|73.88990|KZ|17.5|Qyzylqaq Lake||Qyzylqaq Kli
+53.64844|103.75272|RU|50|Bratsk||Zbiornik Bracki
+-3.57338|35.86951|TZ|27.4|Manyara||Jezioro Manyara
+47.66501|93.35816|MN|39.8|Khar||Char nuur
+55.05356|78.54292|RU|20.0|Sartlan||Jezioro Sartlan
+29.30838|116.00387|CN|50|Poyang||Poyang Hu
+-35.97941|146.00883|AU|11.2|Mulwala||Mulwala
+68.01597|71.11174|RU|17.7|Yarroto Vtoroe||Jezioro Yarroto Vtoroye
+58.11900|31.41602|RU|38.9|Ilmen||Ilmień
+51.43226|87.72603|RU|19.8|Teletskoe||Jezioro Teleckie
+-11.23466|29.58046|ZM|50|Bangweulu||Bangweulu
+28.66233|-81.68782|US|13.9|Apopka||Lake Apopka
+60.22265|-154.28557|US|23.5|Clark||Lake Clark
+-50.26967|-72.75967|AR|49.6|Argentino||Argentino
+36.69992|-78.71595|US|21.9|Kerr||Zbiornik John H. Kerr
+-38.69230|175.93843|NZ|32.0|Taupō||Taupo
+33.19947|118.25960|CN|50|Hongze Lake||Hongze Hu
+62.34751|65.90368|RU|14.9|Ozero Vandmtor||Jezioro Vandmtor
+33.90617|78.55829|IN|22.5|Pangong Tso||Banggong Co
+50.04269|69.25180|KZ|10.3|Qiyakty Lake||Qiyakty Kli
+35.81579|38.36201|SY|33.8|Assad||Al-Asad
+50.88286|-88.30838|CA|28.3|Ogoki||Zbiornik Ogoki
+41.85032|-87.60449|US|50|Michigan||Michigan
+50.18705|-98.40000|CA|50|Manitoba||Manitoba
+42.95455|-112.62650|US|18.5|American Falls Reservoir||Zbiornik American Falls
+-16.38730|-68.74134|BO|50|Titicaca||Titicaca
+6.44723|-6.98528|CI|41.1|Buyo||Buyo
+28.77068|112.32262|CN|36.2|Dongting||Dongting Hu
+46.42013|6.65470|FR|30.0|Geneva||Jezioro Genewskie
+26.15507|-98.94635|MX|18.2|Presa Marte R. Gomez||Zapora Marte R. Gomez
+49.33439|-56.95192|CA|28.7|Grand Lake||Grand Lake
+-5.01719|29.11612|CD|50|Tanganyika||Tanganika
+39.65683|-121.47763|US|13.5|Oroville||Oroville
+63.05524|30.80242|FI|21.5|Koitere||Koitere
+46.37881|60.23431|KZ|50|North Aral Sea||Jezioro Północnoaralskie
+60.85931|-115.71204|CA|50|Great Slave||Wielkie Jezioro Niewolnicze
+52.99581|-8.28357|IE|15.2|Derg||Derg
+65.77186|18.13003|SE|20.5|Storavan||Jezioro Storavan
+65.71214|13.94838|NO|19.9|Røssvatnet||Røssvatnet
+58.27024|-75.07653|CA|26.5|Lac Chavigny||Lac Chavigny
+45.29894|132.09127|CN|50|Khanka||Chanka
+36.76372|-88.13442|US|28.9|Kentucky||Jezioro Kentucky
+62.27786|34.33352|RU|50|Onega||Onega
+42.37045|-121.90942|US|22.6|Upper Klamath||Upper Klamath Lake
+44.92954|-85.98333|US|50|Michigan||Michigan
+55.58007|-123.44537|CA|50|Williston||Williston Lake
+-23.25227|122.73227|AU|45.8|Kumpupintil||Jezioro Disappointment
+51.08621|-90.43014|CA|33.1|St. Joseph||Lake Saint Joseph
+55.57186|80.20941|RU|27.3|Ubinskoye||Jezioro Ubinskoje
+51.45475|99.50109|MN|12.3|Dood Tsagaan||Dood Cagaan nuur
+26.69094|-108.51121|MX|11.6|Presa Miguel Hidalgo||Zapora Miguel Hidalgo
+35.25266|79.75604|CN|16.3|Aksai Chin||Alesayqin Ha
+1.34855|33.10294|UG|50|Kyoga||Kioga
+-9.93190|-42.54277|BR|50|Sobradinho||Zbiornik Sobradinho
+-1.20901|33.90042|TZ|50|Nyanza||Jezioro Wiktorii
+37.78778|38.67339|TR|33.2|Atatürk Dam||Zapora Atatürka
+3.95700|36.18262|KE|50|Turkana||Jezioro Rudolfa
+53.60529|-103.61595|CA|22.3|Tobin||Tobin Lake
+69.34584|28.54820|FI|50|Inari||Inari
+11.73723|37.30304|ET|50|Tana||Jezioro Tana
+48.50320|-86.24794|CA|50|Superior||Jezioro Górne
+73.08839|100.99146|RU|16.1|Kokora||Jezioro Kokora
+28.93423|90.78869|CN|33.7|Yamdrok||Yamzho Yumco
+35.39548|-103.49126|US|9|Ute Lake||Zbiornik Ute
+69.43870|156.08257|RU|10.5|Ozero Bolshoy Oler||Jezioro Bolszoje Olr
+44.71758|-76.23261|CA|17.0|Big Rideau||Jezioro Big Rideau
+38.48636|38.53678|TR|22.7|Karakaya Dam Lake||Saksak Dagi
+61.76341|25.28469|FI|50|Päijänne||Päijänne
+-38.72852|177.06807|NZ|9.4|Waikaremoana||Lake Waikaremoana
+-44.12677|170.14035|NZ|16.6|Pukaki||Pukaki
+59.58991|66.31450|RU|9.7|Ozero Tuman||Jezioro Tuman
+51.78934|-99.70600|CA|50|Winnipegosis||Winnipegosis
+43.59220|-71.24476|US|18.4|Winnipesaukee||Winnipesaukee
+60.72368|30.49578|RU|50|Ladoga||Ładoga
+52.56266|111.47377|RU|12.7|Ozero Bolshoye Yeravnoye||Jezioro Bolszoje Yeravnoye
+70.12325|158.52475|RU|17.7|Bolshoe Morskoe||Jezioro Bolszoje Morskie
+64.77830|-95.59593|CA|29.7|Tehek||Jezioro Tehek
+63.91387|-152.15108|US|10.6|Lake Minchumina||Lake Minchumina
+6.59805|38.01970|ET|43.7|Abaya||Jezioro Małgorzaty
+43.24562|-119.01003|US|16.6|Harney||Jezioro Harney
+58.45403|-112.25367|CA|49.9|Claire||Jezioro Claire
+-22.19123|128.83127|AU|50|Mackay||Lake Mackay
+-42.80466|146.32241|AU|23.5|Gordon||Jezioro Gordon
+49.23023|99.24013|MN|17.5|Sangiin Dalai||Sangijn Dalaj nuur
+-2.19512|36.10443|TZ|30.7|Natron||Natron
+-32.94843|-53.39053|UY|50|Lagoa Mirim||Lagoa Mirim
+67.76253|87.34995|RU|50|Khantayskoye||Jezioro Chantajskie
+-12.80888|-65.62324|BO|23.1|Laguna Rogaguado||Laguna Ragaguado
+54.45810|82.20330|RU|42.8|Novosibirsk||Zbiornik Nowosybirski
+42.54629|11.91945|IT|13.6|Bracciano||Bracciano
+46.36934|-93.58893|US|28.8|Mille Lacs||Mille Lacs Lake
+58.69911|-110.41559|CA|50|Athabasca||Athabaska
+62.71600|28.04779|FI|50|Saimaa||Saimaa
+59.84994|11.21319|NO|12.7|Øyeren||Øyeren
+42.66843|-113.40913|US|9|Walcott||Lake Walcott
+52.36782|-118.69234|CA|23.8|Kinbasket||Kinbasket Lake
+16.21453|-92.90855|MX|38.3|Angostura Dam||Zapora Angostura
+35.83287|92.63560|CN|21.5|Hoh Sai Hu||Hoh Sai Hu
+-38.07620|176.21826|NZ|11.7|Rotorua/Te Rotorua nui ā Kahumatamomoe||Rotorua
+62.33487|35.54468|RU|50|Onega||Onega
+52.70942|64.93863|KZ|27.8|Kushmurun||Kusmuryn
+47.45444|-94.31359|US|19.0|Winnibigoshish||Lake Winnibigoshish
+54.48018|128.35756|RU|50|Zeya||Zbiornik Zeya
+16.26129|79.21835|IN|24.6|Nagarjuna Sagar Dam||Zapora Nagarjuna Sagar
+32.58609|43.65428|IQ|49.2|Milh||Jezioro Razazah
+53.41836|14.66441|PL|9.2|Dąbie||Dąbie
+24.43734|75.60068|IN|24.9|Gandhi Sagar Dam||Zapora Gandhi Sagar
+-22.24227|-52.57677|BR|41.5|Engineer Sérgio Motta Dam||Zbiornik Porto Primavera
+50.22381|-117.86281|CA|22.2|Arrow Lakes||Upper Arrow Lake
+65.98366|65.25195|RU|17.5|Ozero Shuryshkarskiy Sor||Jezioro Shuryshkarskiy Sor
+9.83918|-67.09634|VE|13.7|Camatague||Camatague
+69.15628|93.94753|RU|15.2|Ayan||Jezioro Ajan
+55.52975|109.87649|RU|50|Baikal||Bajkał
+53.35787|-76.71258|CA|33.4|Sakami||Jezioro Sakami
+48.93259|93.37647|MN|15.3|Airag||Ajrag nuur
+44.60778|-79.38341|CA|35.2|Simcoe||Simcoe
+45.98011|-82.35686|CA|50|North Channel||North Channel
+67.00192|94.85885|RU|12.8|Ozero Tembenchi||Jezioro Tembenchi
+60.75267|69.10025|RU|17.1|Ozero Ergipskiy Sor||Jezioro Ergipskiy Sor
+-16.30058|-68.60163|BO|50|Titicaca||Titicaca
+42.11441|86.87150|CN|41.2|Bosten||Bosten Hu
+-41.06416|-72.94498|CL|38.0|Llanquihue||Llanquihue
+48.89774|-90.38893|CA|22.5|Mille Lacs||Mille Lacs Lake
+18.09714|-96.40212|MX|25.0|Miguel Alemán||Zapora Miguel Alemán
+38.78524|42.83206|TR|50|Van||Wan
+-1.51853|-56.14790|BR|32.3|Lagoa do Erepecur||Lago de Erepecu
+-11.01494|27.06879|CD|22.1|Lake Tshangalele||Jezioro Rentenue
+69.31515|146.78751|RU|16.2|Ozhogino||Ożogino
+64.54447|78.95496|RU|11.1|Ozero Chaselskoye||Jezioro Chaselskoye
+47.68290|9.31993|DE|27.9|Constance||Jezioro Bodeńskie
+61.30751|-117.68213|CA|50|Great Slave||Wielkie Jezioro Niewolnicze
+49.37370|-118.00615|CA|17.1|Arrow Lakes||Upper Arrow Lake
+47.73149|-114.15953|US|27.7|Flathead||Flathead
+53.49856|107.54726|RU|50|Baikal||Bajkał
+-13.31439|34.79436|MZ|50|Malawi||Niasa
+60.45202|-118.02311|CA|32.0|Tathlina||Jezrioro Tathlina
+-19.93572|-50.22176|BR|40.7|Água Vermelha||Zbiornik Agua Vermetha
+69.44374|90.74362|RU|35.0|Lama||Łama
+24.13595|-97.74777|MX|50|Laguna Madre||Laguna Madre
+63.84636|-121.41835|CA|25.6|Keller||Keller Lake
+50.08598|91.01543|MN|19.5|Üüreg||Üüreg nuur
+57.29150|37.76315|RU|13.1|Uglich||Zbiornik Uglicki
+62.78061|-115.94038|CA|50|Great Slave||Wielkie Jezioro Niewolnicze
+67.28933|18.97441|SE|21.2|Stora Lulevatten||Jezioro Stora Lulevatten
+45.72989|34.87038|RU|50|Syvash||Sywasz
+9.18982|-79.84715|PA|27.2|Gatun||Gatún
+71.05981|147.01190|RU|13.6|Ozero Omukkyuyel||Jezioro Bakul
+60.30314|-132.97607|CA|25.6|Teslin||Teslin Lake
+43.78465|78.01647|KZ|39.8|Kapchagay||Zbiornik Kapszagajski
+54.71420|-6.47329|GB|25.6|Neagh||Neagh
+68.28321|35.20672|RU|26.2|Serebryansk||Zbiornik Serebryanski
+68.85018|89.84760|RU|31.2|Keta||Keta
+47.42461|34.29690|UA|50|Kakhovka||Zbiornik Kachowski
+54.29630|-63.24500|CA|50|Smallwood||Zbiornik Smallwood
+55.93651|-108.23298|CA|50|Churchill||Jezioro Churchill
+23.97665|-98.78583|MX|20.7|Vicente Guerrero Dam||Zapora Vicente Guerrero
+64.02150|-108.18734|CA|42.6|Aylmer||Jezioro Aylmer
+49.85686|-88.09976|CA|50|Nipigon||Nipigon
+41.96149|57.07823|UZ|50|Sarygamysh||Jezioro Sarykamyskie
+55.79074|67.67735|RU|19.9|Ozero Chernoye||Jezioro Chërnoye
+35.01638|97.26258|CN|30.4|Gyaring||Gyaring Co
+11.02919|-84.89749|NI|50|Nicaragua||Nikaragua
+-32.79096|-56.67423|UY|50|Rincón del Bonete||Artificial de Rincón del Bonete
+27.30649|-81.29499|US|13.5|Istokpoga||Jezioro Istokpoga
+50.95729|-73.44728|CA|50|Mistassini||Mistassini
+56.09086|71.60030|RU|10.7|Ik||Jezioro Ik
+-31.95050|121.77832|AU|38.6|Cowan||Lake Cowan
+40.51979|124.99678|CN|16.7|Supung Lake||Zbiornik Supung
+61.39784|-112.92789|CA|50|Great Slave||Wielkie Jezioro Niewolnicze
+30.89019|90.76586|CN|50|Namtso||Nam Co
+7.24155|81.46630|LK|12.7|Senanayaka Samudra||Senanayake Samudra
+-23.22555|-49.00144|BR|33.7|Barra Bonita||Barra Bonita
+31.62007|-93.78431|US|37.1|Toledo Bend||Zbiornik Toledo Bend
+60.86571|10.93068|NO|25.7|Mjøsa||Mjøsa
+64.10552|11.59013|NO|14.5|Snåsavatnet||Snåsavatnet
+-6.81921|29.61445|CD|50|Tanganyika||Tanganika
+-25.41742|-54.64424|PY|50|Itaipu||Zbiornik Itaipu
+-0.33011|116.30451|ID|19.1|Kenohan Jempang||Kenohan Jempang
+-9.46437|28.46221|CD|50|Mweru||Mweru
+51.44751|64.53238|KZ|15.4|Iken Aqsuat Lake||Iken Aqsuat Kli
+42.27957|19.38847|AL|25.3|Skadar||Jezioro Szkoderskie
+54.10677|-8.07248|IE|9|Allen||Lough Allen
+48.84666|97.47299|MN|18.1|Telmen||Telmen nuur
+52.88029|-70.83467|CA|33.3|Naococane||Jezioro Naococane
+66.41304|-117.90686|CA|50|Great Bear||Wielkie Jezioro Niedźwiedzie
+31.31461|35.52927|JO|33.3|Dead Sea||Morze Martwe
+46.67381|80.83278|KZ|35.6|Sasykkol||Sasykköl
+4.70984|-54.94749|SR|50|Brokopondo||Zbiornik Brokopondo
+46.84626|-89.60455|US|50|Superior||Jezioro Górne
+11.63063|34.34680|SD|30.7|Roseires Reservoir||Zbiornik Roseires
+18.52858|-71.79832|DO|22.0|Enriquillo||Enriquillo
+35.07351|81.22393|CN|20.8|Guozha||Gouzha
+-21.30488|24.78388|BW|11.4|Lake Xau||Xau
+70.87492|-106.27007|CA|23.6|Zeta Lake||Zeta Lake
+6.52973|12.68972|CM|26.5|Mbakaou||Zbiornik Mbakaou
+52.74133|5.60183|NL|50|IJsselmeer||IJsselmeer
+41.20945|68.19741|KZ|31.5|Chardara Reservoir||Shardara Bgeni
+11.64239|42.42722|DJ|9|Assal||Asal
+2.63638|98.92201|ID|44.1|Toba||Toba
+-17.13228|27.54846|ZM|50|Kariba||Kariba
+32.92851|-107.30325|US|9.2|Caballo||Zbiornik Caballo
+52.53021|-76.09597|CA|17.0|Low||Lac Low
+46.57778|76.27656|KZ|50|Balkhash||Bałchasz
+59.72906|67.20865|RU|10.2|Yakhtur||Jezioro Yakh-Tur
+13.66929|75.62323|IN|14.3|Bhadra Reservoir||Zbiornik Bhadra
+-2.35640|33.59767|TZ|50|Nyanza||Jezioro Wiktorii
+46.42587|-84.55428|US|50|Superior||Jezioro Górne
+-32.89048|-53.15013|BR|50|Lagoa Mirim||Lagoa Mirim
+50.13565|68.63285|KZ|9.9|Kere||Kerey Kli
+58.68175|27.76394|RU|50|Peipus||Pejpus
+44.35250|-110.19424|US|23.6|Yellowstone||Yellowstone
+11.30751|-85.68106|NI|50|Nicaragua||Nikaragua
+72.94865|109.47337|RU|12.1|Kieng-Kyuel||Jezioro Kiyeng-Kyuyel
+44.52632|-80.26104|CA|50|Georgian Bay||Georgian Bay
+-45.45361|167.40461|NZ|14.8|Manapouri||Manapouri
+53.06801|68.24168|KZ|10.1|Imantau||Imantau Kli
+48.21822|-120.54464|US|17.4|Chelan||Chelan
+62.15272|24.38652|FI|42.3|Pyhäjärvi||Pyhäjärvi
+-44.85836|168.39115|NZ|23.2|Wakatipu||Wakatipu
+15.52291|-89.28266|GT|35.2|Izabal||Izabal
+67.56781|16.82889|SE|22.3|Virihaure||Virihaure
+60.44763|30.84323|RU|50|Ladoga||Ładoga
+13.04445|14.70498|TD|46.8|Chad||Czad
+46.25110|-83.55107|CA|50|Huron||Huron
+39.41355|-5.03557|ES|12.2|Embalse de Cala||Zbiornik Cala
+49.69693|-94.79301|CA|50|Woods||Jezioro Leśne
+40.83109|-122.25528|US|15.1|Shasta||Jezioro Shasta
+-31.08833|139.84434|AU|50|Frome||Frome
+57.42676|72.11917|RU|9|Ozero Artevo||Jezioro Artevo
+-12.20459|34.70769|MZ|50|Malawi||Niasa
+6.72706|-0.35512|GH|50|Volta||Wolta
+35.39565|-104.29518|US|12.4|Conchas||Jezioro Conchas
+62.24602|-105.84622|CA|33.1|Lynx||Lynx Lake
+50.18777|68.42813|KZ|11.1|Qypshaq Lake||Qypshaq Kli
+35.65150|91.23699|CN|22.5|Hoh Xil Hu||Jezioro Hoh Xil
+-3.46374|35.32650|TZ|42.7|Eyasi||Eyasi
+-45.14245|167.58506|NZ|24.1|Te Anau||Te Anau
+50.04665|-90.78120|CA|17.0|Sturgeon||Sturgeon Lake
+63.46232|29.29766|FI|44.2|Pielinen||Pielinen
+22.20355|-98.11400|MX|11.7|Laguna de Chila||Laguna Chil
+9.04625|-67.42925|VE|17.7|Guárico||Zbiornik Guárico
+42.48883|78.04911|KG|50|Issyk-Kul||Issyk-kul
+53.82713|-77.08492|CA|50|Robert-Bourassa Reservoir||Zbiornik La Grande 2
+30.11995|116.43635|CN|19.0|Poyang Lake||Jezioro Po
+61.58133|30.57063|RU|50|Ladoga||Ładoga
+11.39741|41.57697|ET|9|Lake Abbe||Lake Adobed
+41.04929|-109.52904|US|16.0|Flaming Gorge||Zbiornik Płonącego Wąwozu
+14.58804|99.16812|TH|29.3|Srinakarin Dam||Zapora Chaonen
+48.57029|-74.51733|CA|50|Gouin||Zbiornik Gouin
+37.99210|30.79165|TR|27.9|Eğirdir||Eğridir
+12.03030|37.00491|ET|50|Tana||Jezioro Tana
+17.35237|98.87339|TH|14.5|Bhumphol K. K. Nam||Bhumphol K. K. Nam
+52.91694|111.90960|RU|9|Ozero Isinginskoye||Jezioro Isinginskoye
+48.87074|117.57126|CN|50|Hulun||Hulun Nur
+31.20173|35.50392|JO|18.3|Dead Sea||Morze Martwe
+-10.12421|34.53134|TZ|50|Malawi||Niasa
+50.42031|69.99716|KZ|13.3|Ozero Shalkar||Jezioro Shalkar
+-30.07963|117.45973|AU|46.7|Moore||Lake Moore
+66.43082|-117.57520|CA|50|Great Bear||Wielkie Jezioro Niedźwiedzie
+48.67104|85.70934|KZ|27.9|Markakol||Markaköl
+60.43359|-121.40695|CA|29.4|Trout||Trout Lake
+46.40848|-84.11722|CA|18.5|St. Marys River||St. Marys
+50.98579|61.49894|KZ|10.7|Aike||Yke Lake
+55.59139|89.61402|RU|9.9|Ozero Beloye||Jezioro Beloje
+46.31197|59.62413|KZ|25.2|Barsakelmes||Jezioro Barsakelmes
+67.11725|-126.22347|CA|26.5|Colville||Colville Lake
+73.93970|92.02022|RU|12.8|Ozero Ayaturku||Jezioro Ajaturku
+-7.71415|31.78363|TZ|50|Rukwa||Rukwa
+31.41112|120.26073|CN|50|Tai||Tai Hu
+50.59138|92.77762|MN|50|Uvs||Uws-nur
+48.94121|-93.33184|CA|44.4|Rainy||Rainy
+70.49932|159.00737|RU|14.1|Ilirgytgkin||Jezioro Ilirgytgyn
+45.69134|123.84288|CN|10.8|Yueliang Lake||Yueliang Pao
+53.63809|-68.68908|CA|31.1|Bermen||Jezioro Bermen
+30.61608|81.18083|CN|21.5|Rakshastal||La'nga Co
+60.95842|14.63257|SE|23.4|Siljan||Siljan
+45.52150|-69.58384|US|24.1|Moosehead Lake||Jezioro Moosehead
+32.71868|-104.31850|US|9.7|Brantley||Jezioro Brantley
+44.28043|-87.54336|US|50|Michigan||Michigan
+30.90217|86.99513|CN|27.0|Ngangzi Co||Ngangzi Co
+50.88674|30.43706|UA|33.1|Kyiv||Zbiornik Kijowski
+47.18204|-94.58835|US|26.1|Leech||Leech Lake
+-18.44005|-45.29784|BR|47.9|Três Marias Dam||Zbiornik Três Marias
+46.29991|-80.37666|CA|39.2|Nipissing||Nipissing
+-45.29121|-69.31519|AR|25.4|Musters||Lago Musters
+-43.32444|171.54409|NZ|9|Coleridge||Coleridge
+64.41692|-98.97827|CA|50|Aberdeen||Jezioro k. Aberdeen
+66.20260|-69.53642|CA|50|Nettilling||Nettilling
+63.06127|-142.73087|US|10.5|Tetlin Lake||Tetlin Lake
+-44.52349|170.15808|NZ|10.0|Benmore||Lake Benmore
+65.65698|-110.76761|CA|49.7|Contwoyto||Jezioro Contwoyto
+61.53486|30.54886|RU|50|Ladoga||Ładoga
+42.95677|-76.42140|US|9|Skaneateles||Skaneateles
+63.24063|34.85955|RU|47.6|Vygozero||Wygoziero
+-46.88395|-72.80498|CL|50|General Carrera/Buenos Aires||Buenos Aires/General Carrera
+-28.82810|137.35922|AU|50|Eyre North||Jezioro Eyre Północne
+51.83057|-117.80212|CA|15.0|Kinbasket||Kinbasket Lake
+66.01159|-122.33816|CA|50|Great Bear||Wielkie Jezioro Niedźwiedzie
+51.34347|-96.39181|CA|50|Winnipeg||Winnipeg
+68.05655|26.64071|FI|23.6|Porttipahta||Zbiornik Porttipahta
+47.89367|117.86651|MN|32.0|Buir||Bujr nuur
+-44.86752|-71.59567|AR|10.6|Fontana||Lago Fontana
+-40.88318|-72.31127|CL|18.9|Rupanco||Rupanco
+28.62095|90.24168|CN|20.9|Puma Yumco||Puma Yumco
+60.90269|22.29477|FI|16.5|Pyhäjärvi||Pyhäjärvi
+56.94698|13.77316|SE|19.8|Bolmen||Bolmen
+40.44123|-2.71381|ES|11.5|Buendía||Zbiornik Buendía
+37.03482|-119.65264|US|9|Millerton||Millerton Lake
+40.87599|46.76559|AZ|30.9|Mingachevir||Zbiornik Mingeczaurski
+50.60375|69.50689|KZ|49.1|Tengiz||Tengyz
+27.90164|-109.90947|MX|16.7|Álvaro Obregón Dam||Zapora Alvaro Obregon
+54.84938|-94.06840|CA|43.2|Gods||Jezioro God’s Lake
+44.15171|-65.08410|CA|16.9|Rossignol||Lake Rossignol
+-4.00685|-49.70859|BR|50|Tucuruí Dam||Zbiornik Tucuruí
+-8.51524|30.50124|ZM|50|Tanganyika||Tanganika
+51.34933|-96.65093|CA|50|Winnipeg||Winnipeg
+-46.01087|167.29462|NZ|10.6|Hauroko||Hauroko
+12.44585|76.55920|IN|9|Krishna Raja Sagara||Krishna Raja Sagar
+66.61019|88.45511|RU|12.4|Munduyskoye Ozero||Jezioro Mundujskoje
+62.27896|11.93536|NO|18.7|Femund||Femunden
+33.21814|-107.19965|US|9.9|Elephant Butte||Zbiornik Elephant Butte
+50.37163|-69.19858|CA|39.1|Outardes-4 Reservoir||Zbiornik Outardes 4
+31.79159|89.27074|CN|50|Siling||Jezioro Siling
+-28.04097|137.42027|AU|50|Eyre North||Jezioro Eyre Północne
+54.38970|-63.37196|CA|50|Smallwood||Zbiornik Smallwood
+-1.30511|29.89842|UG|9.7|Bunyonyi||Lake Bunyonyi
+44.33252|-76.16965|CA|50|Ontario||Ontario
+69.27980|90.04219|RU|18.0|Glubokoe||Głubokoje
+31.57517|117.30335|CN|36.6|Chao||Chaohu
+-45.89968|167.41323|NZ|9|Monowai||Lake Monowai
+55.53559|-107.79276|CA|30.8|Île-à-la-Crosse||Lac Île-à-la-Crosse
+60.05851|10.17267|NO|15.1|Tyrifjorden||Tyrifjorden
+38.21766|45.42456|IR|50|Urmia||Urmia
+61.89530|-109.69574|CA|39.9|Nonacho||Nonacho Lake
+54.53294|128.23412|RU|50|Zeya||Zbiornik Zeya
+52.60283|48.34473|RU|46.0|Saratov||Zbiornik Saratowski
+64.84157|-121.39499|CA|50|Great Bear||Wielkie Jezioro Niedźwiedzie
+31.82745|-85.16443|US|17.9|Walter F. George||Zbiornik Walter F. George
+65.72835|33.64041|RU|27.0|Engozero||Engozero
+53.35729|12.69511|DE|13.4|Müritz||Müritz
+46.17145|8.84001|CH|18.7|Como||Como
+59.26967|15.31512|SE|29.3|Hjälmaren||Hjälmar
+45.33360|-85.28762|US|50|Michigan||Michigan
+-17.53868|48.51209|MG|18.0|Alaotra||Alaotra
+28.95625|-109.61151|MX|25.1|Novillo||Lake Novillo
+-17.42223|-61.33228|BO|16.8|Concepción||Lago Concepción
+56.55736|36.16599|RU|24.5|Ivankovo||Zbiornik Iwankowski
+-32.12353|136.06450|AU|50|Gairdner||Gairdner
+39.35403|-5.02733|ES|9|García Sola||Zbiornik García Sola
+-31.79515|135.92324|AU|50|Gairdner||Gairdner
+37.06600|88.50101|CN|24.3|Aqqikkol Hu||Jezioro Aqqikkol
+15.47909|-4.25459|ML|23.6|Débo||Débo
+32.63019|111.17476|CN|36.2|Danjiangkou Shuiku||Danjiangkou Shuiku
+43.93699|-90.02836|US|16.9|Petenwell||Petenwell Lake
+42.55713|-79.23424|US|50|Erie||Erie
+66.18978|-113.48660|CA|42.6|Napaktulik||Napaktulik
+45.91210|59.06572|KZ|50|South Aral Sea||Południowa część Jeziora Aralskiego
+11.09575|-85.20498|NI|50|Nicaragua||Nikaragua
+33.37960|-80.07844|US|18.5|Moultrie||Lake Moultrie
+33.98124|81.46855|CN|22.9|Lumajangdong||Lumajangdong Co
+62.33877|27.99519|FI|50|Saimaa||Saimaa
+61.66371|67.05673|RU|13.1|Ozero Bolshoy Sor||Jezioro Bolszoje Sor
+2.26187|31.36041|UG|50|Albert||Jezioro Alberta
+46.32417|81.39085|KZ|50|Alakol||Ała-kol
+20.29707|-102.75589|MX|41.8|Chapala||Chapala
+27.86180|-81.20635|US|16.3|Kissimmee||Jezioro Kissimmee
+-18.24342|-67.03515|BO|50|Poopó||Poopó
+49.51244|90.42306|MN|22.2|Achit||Aczit nuur
+50.90452|69.16498|KZ|10.6|Kozha-Kul' Lake||Qozhakl
+49.17376|93.77974|MN|47.8|Khyargas Nuur||Chjargas nuur
+55.49048|101.94518|RU|50|Bratsk||Zbiornik Bracki
+70.10851|70.43592|RU|17.2|Ozero Neyto||Jezioro Neyto
+42.25910|-106.88718|US|13.4|Pathfinder||Pathfinder
+65.78970|66.18711|RU|9.7|Ozero Pitlyarskiy Sor||Jezioro Pitlyarskiy Sor
+57.94322|-101.98658|CA|50|Reindeer||Jezioro Reniferowe
+40.62018|-118.31903|US|9|Rye Patch||Zbiornik Rye Patch
+42.26166|76.73586|KG|50|Issyk-Kul||Issyk-kul
+33.90387|-96.56922|US|25.7|Texoma||Lake Texoma
+49.50528|115.64080|MN|11.6|Khukh Lake||Hh Nuur
+60.54839|-99.47036|CA|50|Nueltin||Nueltin
+59.73635|39.30233|RU|27.0|Kubenskoe||Jezioro Kubieńskie
+43.10018|-98.68639|US|25.1|Francis Case||Lake Francis Case
+50.35386|-95.95719|CA|14.5|Lac du Bonnet||Lac du Bonnet
+33.57141|-86.22884|US|10.8|Logan Martin||Logan Martin Lake
+53.36259|72.96328|KZ|33.1|Siletiteniz||Siletitengiz Kli
+-15.32249|-69.87720|PE|50|Titicaca||Titicaca
+39.08693|-120.14890|US|28.7|Tahoe||Tahoe
+18.47076|102.68522|LA|29.6|Nam Ngum Dam||Zbiornik Nam Ngum
+-27.01768|123.32507|AU|34.7|Wells||Lake Wells
+61.40513|-138.71417|CA|23.2|Kluane||Jezioro Kluane
+68.63468|-119.56702|CA|29.3|Bluenose||Jezioro Bluenose Lake
+47.99774|43.08420|RU|50|Tsimlyansk||Zbiornik Cymlański
+50.53502|-92.05949|CA|50|Seul||Seul
+61.51765|30.32775|RU|50|Ladoga||Ładoga
+55.12150|77.95104|RU|11.9|Tandovo||Jezioro Tandovo
+67.69231|-131.66905|CA|13.6|Travaillant Lake||Jezioro Travaillant
+57.80292|-101.94101|CA|50|Reindeer||Jezioro Reniferowe
+-8.65275|29.74794|ZM|22.5|Mweru Wantipa||Mweru Wantipa
+62.29169|-146.56391|US|14.6|Louise||Louise
+67.46431|171.96178|RU|14.5|Elgygytgyn||Elgygytgyn
+50.85659|-106.98741|CA|31.1|Diefenbaker||Lake Diefenbaker
+43.74338|126.83940|CN|17.3|Songhua||Jezioro Songhua
+-45.00213|169.23936|NZ|9|Dunstan||Lake Dunstan
+72.26079|99.25797|RU|30.4|Labaz||Jezioro Labaz
+37.06848|-79.61370|US|16.1|Smith Mountain||Smith Mountain Lake
+31.18395|88.17270|CN|28.8|Geren Cuo||Jezioro Gyaring
+65.05612|17.19312|SE|19.9|Storuman||Storuman
+29.92550|116.25710|CN|25.0|Longgan||Jezioro Long
+66.59769|94.07116|RU|20.9|Vivi||Wiwi
+49.55198|-70.80927|CA|39.2|Pipmuacan||Zbiornik Pipmuacan
+4.53780|36.04709|ET|50|Turkana||Jezioro Rudolfa
+59.43401|-154.58654|US|50|Iliamna||Iliamna
+56.18678|45.99042|RU|45.4|Cheboksary||Zbiornik Czeboksary
+60.42308|-102.04740|CA|49.6|Kasba||Jezioro Kasba
+66.63430|-69.76465|CA|50|Nettilling||Nettilling
+46.45816|61.27850|KZ|50|North Aral Sea||Jezioro Północnoaralskie
+45.25238|-81.34215|CA|50|Huron||Huron
+61.00017|35.15058|RU|50|Onega||Onega
+64.11600|80.70367|RU|13.7|Ozero Chertovo||Jezioro Chrtovo
+63.41467|-101.38550|CA|50|Dubawnt||Dubawnt
+51.47901|100.38377|MN|50|Khövsgöl Nuur||Chubsuguł
+30.24352|116.71292|CN|15.7|Wuchang||Jezioro Wuchang
+-27.81281|25.84013|ZA|27.0|Bloemhof Dam||Tama Bloemhof Dam
+59.99663|-104.37895|CA|33.7|Selwyn||Selwyn Lake
+36.55368|100.69681|CN|50|Qinghai||Kuku-nor
+65.16894|-112.48585|CA|40.3|Point||Point Lake
+-10.30114|-42.11616|BR|50|Sobradinho||Zbiornik Sobradinho
+32.95940|-86.52311|US|9.2|Mitchell Lake||Jezioro Mitchell
+29.20936|-81.61282|US|18.8|George||Lake George
+33.31807|43.58275|IQ|25.6|Habbaniyah||Jezioro al-Habbaniyya
+67.96176|27.33562|FI|30.2|Lokka||Lokan tekojärvi
+38.86683|39.02036|TR|35.2|Keban Dam||Zapora Keban
+53.85488|-94.49183|CA|43.7|Island||Island Lake
+66.09170|-99.11252|CA|48.1|Garry||Garry
+41.00795|-111.97396|US|50|Great Salt||Wielkie Jezioro Słone
+61.32028|26.20622|FI|50|Päijänne||Päijänne
+35.59282|92.01580|CN|20.8|Huiten Nur||Jezioro Zhuonai
+54.52060|-69.84020|CA|23.1|Caniapiscau||Zbiornik Caniapiscau
+74.24370|107.21619|RU|23.5|Portnyagino||Jezioro Portnyagino
+59.13185|11.88705|SE|21.5|Lake Foxen||Foxen
+48.14947|-94.54232|US|28.4|Red||Upper Red Lake
+52.38897|75.84005|KZ|12.9|Shreksor Lake||Shreksor Kli
+38.88682|33.19416|TR|50|Tuz||Tuz
+59.45364|-108.50102|CA|50|Athabasca||Athabaska
+45.46861|117.35434|CN|20.0|Ulgain Gobi||Ulgain Gobi
+62.64193|-106.76399|CA|26.1|Whitefish Lake||Whitefish Lake
+8.39033|38.99962|ET|16.7|Koka||Zbiornik Koka
+-1.91993|29.29666|RW|50|Kivu||Kiwu
+-33.90082|149.06382|AU|9|Wyangala Dam||Zbiornik Wyangala
+58.77963|-111.15928|CA|50|Athabasca||Athabaska
+45.30412|124.18344|CN|18.9|Chagan||Qagan Nur
+60.53608|63.87827|RU|12.9|Ozero Tursuntskiy Tuman||Jezioro Tursuntskiy Tuman
+53.38667|6.20317|NL|9|Lauwersmeer||Lauwersmeer
+43.22745|116.50032|CN|20.3|Dalai Nur||Dalai Nur
+4.59764|36.93067|ET|35.8|Chew Bahir||Chew Bahir
+59.94205|-106.32458|CA|34.6|Scott||Scott Lake
+70.53731|-153.21699|US|38.3|Teshekpuk||Teshekpuk Lake
+8.10532|-0.77375|GH|50|Volta||Wolta
+39.27324|-5.16607|ES|9|Orellana||Zbiornik Orellana
+41.86993|72.97547|KG|32.1|Toktogul||Zbiornik Toktogul
+-32.62471|149.15138|AU|19.5|Burrendong||Zbiornik Burrendong
+53.26336|77.96828|RU|13.4|Ozero Bolshoye Topolnoye||Jezioro Bolszoje Topolnoje
+51.83626|-68.43577|CA|50|Manicouagan||Manicouagan
+57.38675|-106.26454|CA|50|Cree||Cree
+38.74193|117.32967|CN|9|Beidagang||Baidagang Shuiku
+-0.90420|10.09411|GA|25.5|Onangué||Lac Onangué
+35.64351|-101.67475|US|13.2|Meredith||Lake Meredith
+-0.32655|34.51477|KE|50|Nyanza||Jezioro Wiktorii
+35.47151|-114.66794|US|11.7|Mohave||Lake Mohave
+35.20568|92.27906|CN|18.7|Elsen Nur||Elsen Nur
+56.60054|14.85743|SE|16.4|Åsnen||Åsnen
+51.99907|112.55410|RU|9|Ozero Irgen||Jezioro Irgen
+51.64326|105.53548|RU|50|Baikal||Bajkał
+-23.37863|-49.78591|BR|35.2|Chavantes Dam||Zbiornik Itarare
+44.51905|-80.22722|CA|50|Georgian Bay||Georgian Bay
+54.11270|-69.56692|CA|36.6|Caniapiscau||Zbiornik Caniapiscau
+46.37178|-111.50257|US|15.4|Canyon Ferry||Canyon Ferry Lake
+55.34963|113.48682|RU|9|Busani||Busani
+34.70609|117.13411|CN|23.8|Nansi||Jezioro Weishan
+61.16277|76.66677|RU|9.8|Ozero Samotlor||Jezioro Samotlor
+46.06572|-69.40856|US|16.8|Chesuncook||Chesuncook Lake
+52.83759|111.84842|RU|9|Ozero Bolshaya Kharga||Jezioro Bolszoje Kharga
+67.56015|34.29786|RU|22.6|Umbozero||Umboziero
+-41.11612|-71.22813|AR|30.6|Nahuel Huapi||Nahuel Huapí
+44.72857|-83.29083|US|50|Huron||Huron
+46.98882|-78.98042|CA|26.6|Kipawa||Jezioro Kipawa
+60.78549|-103.93202|CA|46.4|Wholdaia||Wholdaia Lake
+67.34025|92.20052|RU|11.4|Ozero Severnoye||Jezioro Severnoye
+62.67875|11.59876|NO|9.1|Aursund||Aursund
+61.19215|-117.21338|CA|50|Great Slave||Wielkie Jezioro Niewolnicze
+50.00788|-88.19364|CA|50|Nipigon||Nipigon
+-6.82737|141.39959|PG|26.4|Murray||Lake Murray
+53.85750|70.57451|KZ|12.7|Qalybek Lake||Qalybek Kli
+59.73837|17.56655|SE|50|Mälaren||Melar
+-40.13462|-72.47900|CL|27.1|Ranco||Ranco
+59.31413|-73.53529|CA|30.4|Payne||Lake Payne
+-41.85213|172.82683|NZ|9|Rotoiti||Lake Rotoiti
+54.10261|69.98446|KZ|21.2|Shaghalalytengiz Lake||Shaghalalytengiz Kli
+40.38545|45.49135|AM|48.3|Sevan||Sewan
+68.91656|90.62815|RU|10.0|Ozero Sobach'ye||Jezioro Sobachye
+66.46638|-117.46834|CA|50|Great Bear||Wielkie Jezioro Niedźwiedzie
+49.56463|32.68069|UA|50|Kremenchuk||Zbiornik Kremieńczucki
+41.38568|-112.26038|US|50|Great Salt||Wielkie Jezioro Słone
+13.99414|121.03693|PH|14.3|Taal||Jezioro Taal
+32.89533|35.58617|IL|16.5|Sea of Galilee||Jezioro Tyberiadzkie
+6.98027|-5.35353|CI|50|Kossou||Kossou
+53.64661|11.44179|DE|9.8|Schweriner||Schweriner
+-30.15323|24.86699|ZA|16.7|Vanderkloof Dam||Zapora Vanderkloof
+58.13876|26.05024|EE|21.5|Võrtsjärv||Võrtsjärv
+47.47029|-94.55383|US|10.7|Cass||Cass Lake
+34.44754|-114.29520|US|11.5|Havasu||Jezioro Havasu
+43.00853|-79.04065|CA|50|Erie||Erie
+65.21718|-118.87651|CA|39.6|Hottah||Jezioro Hottah Lake
+-1.90860|18.28344|CD|50|Mai-Ndombe||Mai-Ndombe
+44.93650|-81.12673|CA|50|Georgian Bay||Georgian Bay
+1.80531|32.67721|UG|31.3|Kwania||Jezioro Kwania
+53.77258|-90.36788|CA|33.8|Big Trout||Big Trout
+44.75695|83.00868|CN|31.9|Lake Ebinur||Jezioro Ebinur
+52.77222|79.72878|RU|17.3|Kuchukskoe||Jezioro Kuchukskoye
+11.60117|41.62582|ET|10.6|Gummare||Lake Gemeri
+61.07208|35.00367|RU|50|Onega||Onega
+38.92899|43.63290|TR|50|Van||Wan
+53.95309|-63.45016|CA|50|Smallwood||Zbiornik Smallwood
+67.76780|17.18295|SE|20.7|Akkajaure||Akkajaure
+55.10101|-73.16313|CA|47.0|Bienville||Lake Bienville
+30.10327|116.24152|CN|22.6|Daguan Lake||Jezioro Daguan
+-0.86536|37.58428|KE|18.6|Masinga Dam||Zbiornik Masinga
+53.89480|73.01079|KZ|18.6|Ozero Teke||Teke
+-41.81796|172.62594|NZ|9|Lake Rotoroa||Lake Rotoroa
+52.20003|112.84332|RU|13.1|Arakhley||Jezioro Arakhley
+-28.43393|-57.03224|AR|22.9|Iberá||Laguna Iberá
+56.95267|54.24350|RU|43.4|Votkinsk||Zbiornik Votkinsk
+48.95702|-87.95951|CA|50|Superior||Jezioro Górne
+18.58932|-71.99779|DO|14.7|Étang Saumâtre||Étang Saumâtre
+58.62540|14.91489|SE|50|Vättern||Wetter
+54.07709|71.28146|KZ|12.0|Kishi Qaraoy Lake||Kishi Qaraoy Kli
+69.65719|70.18787|RU|12.3|Ozero Yasaveyto||Jezioro Yasaveyto
+66.43272|32.37254|RU|48.5|Kovdozero||Jezioro Kovdozero
+-21.28565|-45.88605|BR|50|Lagoa dos Bois||Zbiornik Furnas
+-22.53194|-51.29915|BR|48.0|Capivara Dam||Zbiornik Iepe
+-11.38353|34.27901|MW|50|Malawi||Niasa
+37.33072|-110.84733|US|37.7|Powell||Powell
+31.43446|118.78875|CN|23.0|Shijiu||Jezioro Shijiu
+11.84763|77.83212|IN|16.3|Stanley||Zbiornik Stanley
+17.15007|-93.81902|MX|21.8|Nezahualcóyotl reservoir||Zapora Nezahualcyotl
+71.95489|88.80360|RU|11.3|Ozero Purinskoye Vtoroye||Jezioro Purinskoye
+27.54374|-105.65209|MX|12.3|La Boquilla Dam||Zapora Boquilla
+30.20259|114.47641|CN|27.6|Liangzi||Jezioro Liangzi
+67.97067|20.34699|SE|28.2|Torneträsk||Torneträsk
+22.98378|92.03919|BD|29.6|Kaptai||Jezioro Kaptai
+51.59923|-98.74626|CA|50|Manitoba||Manitoba
+16.78477|102.47338|TH|18.8|Ubol Ratana||Zbiornik Ubolratna
+40.37979|-111.85724|US|23.0|Utah||Utah
+49.45077|83.71401|KZ|50|Zaysan||Zajsan
+62.67911|-97.62043|CA|50|Yathkyed||Yathkyed
+-15.67185|32.24896|MZ|50|Cahora Bassa||Cahora Bassa
+45.22755|-87.52627|US|50|Michigan||Michigan
+7.38727|0.07868|GH|50|Volta||Wolta
+40.87926|67.34054|UZ|50|Aydar||Ajdar-kul
+66.81530|18.81817|SE|20.9|Randijaure||Randijaure
+49.31905|-87.05758|CA|16.3|Long Lake||Long Lake
+70.09804|70.95827|RU|15.8|Ozero Yambuto||Jezioro Yambuto
+36.49336|-77.90763|US|17.2|Gaston||Lake Gaston
+-44.28798|169.88946|NZ|9.8|Ōhau||Ohau
+45.97077|74.23042|KZ|50|Balkhash||Bałchasz
+54.36073|91.49273|RU|50|Krasnoyarsk||Zbiornik Krasnojarski
+41.47718|-82.18655|US|50|Erie||Erie
+42.89282|-76.52443|US|9|Owasco||Owasco
+50.54507|92.50433|MN|50|Uvs||Uws-nur
+-28.19184|-57.02021|AR|17.7|Iberá||Laguna Iberá
+44.61602|-80.58454|CA|50|Georgian Bay||Georgian Bay
+-42.84397|146.09057|AU|22.3|Pedder||Jezioro Pedder
+43.80668|-70.53203|US|13.7|Sebago||Sebago Lake
+72.62629|141.89923|RU|20.5|Bustakh||Jezioro Bustakh
+-39.46217|-69.13778|AR|37.2|Ezequiel Ramos Mexía||Zbiornik Ezequiel Ramos Mexia
+62.83666|29.49739|FI|24.5|Rikkavesi||Rikkavesi
+-20.02265|-50.88487|BR|50|Engineer Souza Dias Dam||Zbiornik Jupia
+53.32004|48.74350|RU|50|Kuybyshev||Zbiornik Kujbyszewski
+-29.43668|120.98016|AU|33.3|Ballard||Lake Ballard
+-28.11951|137.70108|AU|50|Eyre North||Jezioro Eyre Północne
+37.64314|31.58913|TR|33.2|Beyşehir||Beyşehir
+-0.08974|34.67682|KE|50|Nyanza||Jezioro Wiktorii
+-16.72992|28.53740|ZW|50|Kariba||Kariba
+14.49408|121.29377|PH|39.3|Bay||Bay
+62.54678|65.17009|RU|13.6|Ozero Untor||Jezioro Untor
+53.48742|-100.63714|CA|50|Cedar||Cedar
+48.43735|-72.02716|CA|42.1|Saint-Jean||Saint-Jean
+66.31184|31.12969|RU|43.0|Pyaozero||Piaoziero
+33.97462|-82.59758|US|22.5|Strom Thurmond||J. Strom Thurmond
+69.09590|91.39612|RU|15.1|Ozero Sobach'ye||Jezioro Sobachye
+48.08209|-95.05174|US|32.9|Red||Upper Red Lake
+57.33194|-102.90700|CA|50|Reindeer||Jezioro Reniferowe
+32.04183|-103.98280|US|9.2|Red Bluff||Red Bluff Lake
+-11.98050|34.08864|MW|50|Malawi||Niasa
+-16.38872|128.89462|AU|50|Argyle||Lake Argyle
+63.25438|13.98193|SE|29.3|Storsjön||Stor
+18.91218|-98.19439|MX|9.8|Valsequillo Lake||Zapora Manuel vila Camacho
+54.58429|20.13071|RU|26.0|Vistula Lagoon||Zalew Wiślany
+42.72323|-76.95709|US|16.5|Seneca||Seneca
+70.09922|-107.75454|CA|20.8|Washburn Lake||Washburn Lake
+-36.13661|147.03864|AU|17.4|Hume||Jezioro Hume
+59.19788|38.45852|RU|50|Rybinsk||Zbiornik Rybiński
+54.72646|76.79817|RU|50|Chany||Czany
+53.55183|-7.89568|IE|13.7|Ree||Ree
+30.80195|-84.81509|US|15.5|Seminole||Lake Seminole
+54.86885|112.40805|RU|9|Ozero Kapyluchikan||Jezioro Kipylyushi
+68.06081|33.29285|RU|32.7|Imandra||Imandra
+-31.12600|135.32475|AU|46.3|Everard||Lake Everard
+60.22399|68.34265|RU|9|Ozero Enetor||Jezioro Enetor
+48.13483|-116.36980|US|24.5|Pend Oreille||Pend Oreille
+26.93308|-80.61539|US|50|Okeechobee||Okeechobee
+41.01751|108.88698|CN|18.2|Ulansuhai Nur||Ulansuhai Nur
+72.04245|149.32504|RU|23.0|Mogotoyevo||Jezioro Mogotoyevo
+53.83478|-97.90232|CA|50|Winnipeg||Winnipeg
+61.21881|28.10888|FI|50|Saimaa||Saimaa
+-29.28192|119.18210|AU|50|Barlee||Barlee
+52.56731|65.58854|KZ|12.6|Kajbagar||Koybaghar Kli
+45.75512|-67.81760|US|17.2|Chiputneticook Lakes||Jeziora Chiputneticook
+69.48851|160.34076|RU|18.2|Chukochye||Jezioro Chukochye
+65.09999|-70.89458|CA|50|Amadjuak||Amadjuak
+61.30243|-137.09069|CA|17.1|Aishihik||Jezioro Aishihik
+1.45017|30.90698|UG|50|Albert||Jezioro Alberta
+46.45659|-84.49120|US|50|Whitefish Bay||Whitefish Bay
+33.52243|-80.20333|US|19.9|Marion||Lake Marion
+53.60642|-76.00513|CA|50|La Grande 3||Zbiornik La Grande 3
+52.29452|-99.80947|CA|50|Winnipegosis||Winnipegosis
+53.03847|-93.19568|CA|27.3|Sandy||Sandy Lake
+-22.73192|-48.14148|BR|25.1|Barra Bonita Reservoir||Tiete
+66.38827|17.02318|SE|16.8|Hornavan||Hornavan
+38.01843|46.08652|IR|9|Talkeh||
+44.69024|-92.70232|US|9|Mississippi||
+36.49327|42.88267|IQ|9|Tigris||
+50.00340|4.70236|FR|9|Maas||
+53.89232|-7.98465|IE|9|Shannon||
+28.52143|110.43478|CN|9|Yuan||
+56.07235|-92.43448|CA|9|Gods||Jezioro God’s Lake
+48.15972|7.60527|FR|9|Rhein||
+-15.80293|17.56273|AO|9|Cubango||
+69.02981|-158.33800|US|9|Colville||Colville Lake
+7.07155|39.20607|ET|9|Shebele||
+-13.96394|-62.79669|BO|9|San Martin||
+-33.84146|-59.00834|AR|9|Paraná||
+-50.19087|-70.83757|AR|9|Santa Cruz||
+60.56399|69.77787|RU|9|Irtysh||
+61.08976|68.59078|RU|9|Ob||
+54.61902|-112.59900|CA|9|Beaver||
+60.51311|77.73773|RU|9|Ob||
+53.88410|-73.50845|CA|9|La Grande||
+-11.44292|28.35914|CD|9|Luapula||
+29.96871|81.79065|NP|9|Ghäghara||
+47.61757|8.19220|DE|9|Rhein||
+-12.53440|-66.93316|BO|9|Beni||
+60.66696|-123.55815|CA|9|Liard||
+21.01782|83.82203|IN|9|Mahäna Nadï||
+9.39695|-67.04131|VE|9|Guárico||Zbiornik Guárico
+13.84989|99.86308|TH|9|Mae Klong||
+34.13454|-82.67547|US|9|Savannah||
+52.43079|-63.23360|CA|9|Natashquan||
+53.30660|112.57763|RU|9|Vitim||
+2.93914|13.72607|CM|9|Dja||
+51.23654|58.64983|RU|9|Ural||
+64.01657|-20.23560|IS|9|Thjórsá||
+3.71085|-76.41873|CO|9|Cauca||
+70.08618|-151.43274|US|9|Colville||Colville Lake
+35.69858|-114.67676|US|9|Colorado||
+60.59189|12.00471|NO|9|Glma||
+63.53275|167.93912|RU|9|Penzhina||
+48.35182|134.96612|RU|9|Wusuli||
+-4.71683|141.17619|PG|9|Sepik||
+12.07163|3.19922|BJ|9|Niger||
+17.68504|75.37067|IN|9|Bhima||
+5.46172|6.50569|NG|9|Niger||
+-1.17668|31.16542|TZ|9|Kagera||
+53.01410|-105.66540|CA|9|South Saskatchewan||
+-16.48979|-62.90111|BO|9|San Miguel||
+66.27260|170.16795|RU|9|Anadyr’||
+55.24952|-97.02966|CA|9|Nelson||
+70.50223|120.52282|RU|9|Olenëk||
+41.76668|-93.73267|US|9|Des Moines||
+49.00294|-91.08173|CA|9|Rainy||Rainy
+40.96021|107.73557|CN|9|Wujia||
+51.02668|115.62185|RU|9|Onon||
+10.78404|6.11210|NG|9|Mariga||
+58.49831|16.20697|SE|9|Motala strm||
+-32.30384|142.61498|AU|9|Darling||
+51.26779|41.77651|RU|9|Khopr||
+39.81642|-2.57764|ES|9|Zncara||
+-0.41668|24.28403|CD|9|Lomami||
+-17.52930|23.18233|AO|9|Cuando||
+15.14472|-12.77432|MR|9|Sénégal||
+-10.01452|-74.06845|PE|9|Ucayali||
+66.53974|129.28191|RU|9|Bytantay||
+42.46028|-73.78939|US|9|Hudson||
+43.28628|-80.35683|CA|9|Grand||
+-9.78863|-50.20560|BR|9|Araguaia||
+-15.88556|29.08456|ZM|9|Zambezi||
+6.85099|-5.50559|CI|9|Bandama||
+34.21375|-99.07690|US|9|Red||Upper Red Lake
+45.06628|-95.94749|US|9|Minnesota||
+50.37811|80.95044|KZ|9|Ertis||
+63.36163|132.70396|RU|9|Aldan||
+-1.69830|-46.22049|BR|9|Gurupi||
+59.65026|121.47908|RU|9|Olëkma||
+36.33313|47.91413|IR|9|Qezel Owzan||
+63.32335|64.54045|RU|9|Severnaya Sos’va||
+-27.19511|-54.01208|AR|9|Uruguay||
+31.65642|98.56614|CN|9|Yangtze||
+-40.35443|-70.08194|AR|9|Limay||
+-18.74146|-46.54704|BR|9|Paranaíba||
+52.53575|86.62718|RU|9|Biya||
+8.70502|6.32596|NG|9|Niger||
+30.51346|63.42910|AF|9|Helmand||
+5.26951|-70.75565|CO|9|Meta||
+31.18993|73.71292|PK|9|Ravi||
+-14.77537|132.92767|AU|9|Roper||
+42.21849|68.24918|KZ|9|Syr  Darya||
+37.23456|-79.77447|US|9|Roanoke||
+-17.18937|31.75677|ZW|9|Mazoe||
+-20.83635|-51.62805|BR|9|Paraná||
+-7.81002|-72.66038|BR|9|Juruá||
+-2.32716|-70.71479|CO|9|Putumayo||
+29.23244|108.17974|CN|9|Wu||
+49.39610|101.88272|MN|9|Selenga||
+30.81380|64.10137|AF|9|Helmand||
+-19.88976|-42.58127|BR|9|Doce||
+71.75933|101.01517|RU|9|Kheta||
+-6.20131|-73.17922|PE|9|Javari||
+23.86569|89.46518|BD|9|Ganges||
+30.96428|-82.46255|US|9|Suwannee||
+45.48467|-120.39917|US|9|John Day||
+0.68402|-69.14962|CO|9|Uaupés||
+24.40201|93.14492|IN|9|Balak||
+-12.85234|-73.62052|PE|9|Ucayali||
+58.94201|53.20599|RU|9|Kama||Zbiornik na rzece Kama
+-29.97045|146.86865|AU|9|Darling||
+63.76530|82.61106|RU|9|Taz||
+-0.41340|-64.57709|BR|9|Negro||
+-44.32824|170.22065|NZ|9|Tekapo||Tekapo
+10.82533|78.83742|IN|9|Cauvery||
+64.82320|125.34770|RU|9|Lena||
+40.84846|-91.07495|US|9|Mississippi||
+40.95154|87.66230|CN|9|Konqi||
+-7.00857|15.25834|AO|9|Inkisi||
+24.05325|67.75813|PK|9|Indus||
+39.40876|68.57354|TJ|9|Zarafshon||
+-9.49990|-58.28601|BR|9|Tapajós||
+42.56608|-82.59485|US|9|St. Clair||
+61.97118|57.96662|RU|9|Pechora||
+38.00359|108.94665|CN|9|Dali||
+-16.45834|39.03945|MZ|9|Ligonha||
+22.90192|113.05524|CN|9|Xi||
+16.16282|77.92697|IN|9|Krishna||
+35.35740|-94.77762|US|9|Arkansas||
+69.82847|83.67960|RU|9|Yenisey||
+61.89260|149.63544|RU|9|Kolyma||
+65.20370|19.31239|SE|9|Skelleftelven||
+-38.70300|-66.55651|AR|9|Colorado||
+-5.43230|31.04240|TZ|9|Ugalla||
+38.78587|41.08831|TR|9|Murat||
+-39.45667|-63.05358|AR|9|Colorado||
+-8.83514|-67.71716|BR|9|Purús||
+15.24520|-91.63387|GT|9|Cuilco||
+52.45235|16.97116|PL|9|Warta||
+47.76215|17.76052|SK|9|Danube||
+51.03404|19.30716|PL|9|Warta||
+-18.48721|-62.99404|BO|9|Grande||Lago Grande
+63.48726|65.22015|RU|9|Malaya Ob||
+49.87527|-97.11667|CA|9|Assiniboine||
+50.71439|21.82694|PL|9|Vistula||
+-4.95466|-75.53659|PE|9|Marañón||
+32.90859|-8.04446|MA|9|Oum Er Rbia||
+34.63616|110.02854|CN|9|Wei||
+34.96738|113.45313|CN|9|Yellow||
+-13.30820|-63.46879|BO|9|San Martin||
+-19.67138|44.74726|MG|9|Tsiribihina||
+37.81696|-80.94097|US|9|New||
+66.66855|168.31399|RU|9|Bol’shoy Anyuy||
+63.46649|-138.09267|CA|9|Stewart||
+66.03611|24.78358|FI|9|Kemijoki||
+63.62011|-135.71977|CA|9|Stewart||
+67.42195|86.60906|RU|9|Yenisey||
+16.32965|121.70408|PH|9|Cagayan||
+25.45338|81.17925|IN|9|Yamuna||
+16.50077|95.83770|MM|9|Irrawaddy Delta||
+-5.01135|30.94214|TZ|9|Gombe||
+31.83059|86.52223|CN|9|Bogcang||
+9.74898|-7.59447|CI|9|Baoulé||
+56.33267|133.91931|RU|9|Uchur||
+68.47409|160.73930|RU|9|Bol’shoy Anyuy||
+37.43660|87.23212|CN|9|Qarqan||
+26.79498|87.09561|NP|9|Sapt||
+64.72242|153.67064|RU|9|Kolyma||
+33.74722|47.38436|IR|9|Karkheh||
+36.81849|139.02382|JP|9|Tone||
+66.96966|-151.46479|US|9|Koyukuk||
+41.25332|107.45202|CN|9|Wujia||
+32.95273|115.79761|CN|9|Ying||
+44.26747|76.75081|KZ|9|Ile||
+41.05665|108.74643|CN|9|Wujia||
+38.69213|-96.11922|US|9|Marais des Cygnes||
+45.93545|122.25735|CN|9|Tao’er||
+35.84287|-80.39763|US|9|Great Pee Dee||
+27.46440|117.38710|CN|9|Min||
+-18.17396|21.75009|NA|9|Okavango||
+-39.92022|175.27847|NZ|9|Whangaehu||
+15.33922|103.45474|TH|9|Mun||
+12.63559|-3.36383|BF|9|Black Volta||
+51.65081|61.60969|KZ|9|Tobol||
+7.69534|41.68507|ET|9|Shebele||
+68.08903|139.33826|RU|9|Selennyakh||
+-1.38623|-56.59524|BR|9|Trombetas||
+31.32727|45.23749|IQ|9|Euphrates||
+-15.95830|37.10906|MZ|9|Licungo||
+7.83485|-62.20345|VE|9|Cuyuni||
+38.69367|-85.18608|US|9|Ohio||
+45.17827|29.50237|RO|9|Bratul Sulina||
+27.67987|-107.10691|MX|9|Conchos||
+57.48204|89.34671|RU|9|Chulym||
+-10.23425|28.58698|CD|9|Luapula||
+-21.46526|-47.22718|BR|9|Pardo||
+36.79303|-96.88431|US|9|Arkansas||
+3.67217|-63.48887|BR|9|Branco||
+68.82574|173.64668|RU|9|Palyavaam||
+43.13317|-91.16578|US|9|Mississippi||
+24.67218|104.47214|CN|9|Nanpan||
+56.87382|50.50871|RU|9|Vyatka||
+49.30669|5.27046|FR|9|Maas||
+21.48771|104.01459|VN|9|Black||Crno jezero
+53.01993|18.46789|PL|9|Vistula||
+-5.98905|-60.19778|BR|9|Aripuanã||
+2.70971|-71.03930|CO|9|Guainía||
+65.28074|-151.36575|US|9|Yukon||
+10.65431|40.46770|ET|9|Awash||
+40.89122|78.03638|CN|9|Toxkan||
+62.83028|-136.30336|CA|9|Pelly||
+-31.08044|144.32279|AU|9|Darling||
+61.42957|146.79822|RU|9|Kolyma||
+-5.51552|-74.16814|PE|9|Ucayali||
+30.25797|-89.64410|US|9|Pearl||
+2.29043|111.67777|MY|9|Bajang||
+62.94939|99.86440|RU|9|Taymura||
+50.00564|119.18046|RU|9|Ergun||
+63.50884|-134.25273|CA|9|Stewart||
+-41.37399|172.80866|NZ|9|Motueka||
+39.55369|-121.48495|US|9|Feather||
+51.73648|126.65699|RU|9|Amur||
+22.75020|113.12486|CN|9|Xi||
+10.93663|79.34322|IN|9|Cauvery||
+-22.43063|-61.76846|PY|9|Verde||
+65.28923|87.92459|RU|9|Yenisey||
+51.82239|8.37486|DE|9|Ems||
+-32.05545|18.81449|ZA|9|Olifants||
+64.25075|42.77986|RU|9|Pinega||
+50.90681|10.01090|DE|9|Weser||
+36.29124|-92.53481|US|9|White||
+31.16700|-89.81801|US|9|Pearl||
+52.90365|138.55238|RU|9|Amgun’||
+48.99595|38.24257|UA|9|Donets||
+29.05231|70.70440|PK|9|Chenab||
+33.75805|-80.65512|US|9|Congaree||
+69.11329|-134.44171|CA|9|Mackenzie||
+-14.59397|-53.70276|BR|9|Culuene||
+-37.85911|-67.77271|AR|9|Colorado||
+32.37908|65.27817|AF|9|Helmand||
+51.38004|34.56939|RU|9|Seym||
+-7.74024|-76.75719|PE|9|Huallaga||
+1.90714|-74.50900|CO|9|Ajajú||
+37.11514|104.31318|CN|9|Huang||
+58.22365|34.28190|RU|9|Msta||
+50.42308|-110.58478|CA|9|South Saskatchewan||
+-22.52287|-44.75735|BR|9|Paraiba||
+52.22545|-106.54553|CA|9|South Saskatchewan||
+61.42418|-121.73449|CA|9|Liard||
+-14.82424|-71.50266|PE|9|Ucayali||
+51.72115|-86.06226|CA|9|Albany||
+49.32073|43.14705|RU|9|Don||
+-13.48673|-43.44812|BR|9|São  Francisco||
+15.51390|35.69392|SD|9|Atbara||
+-38.88004|176.36162|NZ|9|Rangitaiki||
+24.44253|32.92375|EG|9|Nile||
+-1.18272|114.83803|ID|9|Barito||
+58.33462|59.61046|RU|9|Tura||
+51.43962|66.43963|KZ|9|Esil||
+35.35043|107.33419|CN|9|Jing||
+43.67713|-91.25259|US|9|Mississippi||
+41.03224|-81.57543|US|9|Tuscarawas||
+24.47563|81.94728|IN|9|Son||
+7.90159|-65.55275|VE|9|Orinoco||
+19.32558|101.85331|LA|9|Mekong||
+7.04245|11.98548|CM|9|Mbam||
+64.42981|32.10753|RU|9|Kem||
+5.93762|14.36257|CM|9|Lom||
+8.12441|-80.65838|PA|9|Santa Mara||
+0.14492|-56.89761|BR|9|Trombetas||
+12.53506|-10.26898|ML|9|Bafing||
+11.59284|3.74238|NG|9|Niger||
+21.91514|-99.93058|MX|9|Verde||
+-13.65752|-75.76916|PE|9|Pisco||
+65.03151|65.59565|RU|9|Ob||
+49.50654|23.85749|UA|9|Dniester||
+45.44803|10.69174|IT|9|Mincio||
+53.78238|114.29135|RU|9|Vitim||
+70.56521|-157.55514|US|9|Meade||
+7.98094|-67.57369|VE|9|Cojedes||
+1.18514|-70.63828|CO|9|Uaupés||
+56.51202|93.75083|RU|9|Verkhniy Yenisey||
+59.02690|80.63502|RU|9|Vasyugan||
+25.09420|97.23765|MM|9|Irrawaddy||
+69.63811|154.85367|RU|9|Alazeya||
+46.75834|12.97762|AT|9|Drau||
+63.91029|109.44753|RU|9|Vilyuy||Wilujski Zbiornik Wodny
+51.73844|4.70097|NL|9|Waal||
+69.24410|-152.92230|US|9|Colville||Colville Lake
+61.93663|52.36836|RU|9|Vychegda||
+65.57653|159.70306|RU|9|Omolon||
+3.92975|18.63029|CF|9|Uele||
+58.71240|130.74033|RU|9|Uchur||
+-4.99201|30.96152|TZ|9|Gombe||
+43.10938|-79.06614|CA|9|Niagara||
+-7.57376|-66.50769|BR|9|Purús||
+-18.05247|35.69841|MZ|9|Zambezi||
+12.75294|-86.14257|NI|9|Ro Grande de Matagalpa||
+65.10913|171.07774|RU|9|Anadyr’||
+-5.00753|-75.84307|PE|9|Marañón||
+61.09755|126.60053|RU|9|Lena||
+63.25869|56.21209|RU|9|Pechora||
+36.02416|-98.88797|US|9|Canadian||
+52.23599|33.34563|UA|9|Desna||
+51.18374|51.45658|KZ|9|Ural||
+48.87650|29.07064|UA|9|Southern Bug||
+11.71827|8.02696|NG|9|Hadejia||
+40.66491|80.55233|CN|9|Aksu||
+-5.54638|13.55039|CD|9|Congo||
+-14.64272|-52.26941|BR|9|Rio das Mortes||
+44.68686|21.89664|RO|9|Danube||
+-1.02192|-70.08195|CO|9|Ajajú||
+65.73187|112.05756|RU|9|Markha||
+52.77884|62.80384|KZ|9|Tobol||
+49.54340|112.58370|RU|9|Onon||
+52.17616|41.70682|RU|9|Tsna||
+-5.37478|20.98385|CD|9|Kasai||
+58.40775|-111.52386|CA|9|Athabasca||Athabaska
+43.60731|134.28153|RU|9|Ussuri||
+47.59646|-78.91033|CA|9|R. des Outaouais||
+58.83625|130.59836|RU|9|Aldan||
+-23.19108|-53.67978|BR|9|Paraná||
+44.72868|27.86337|RO|9|Borcea||
+-0.53720|17.73865|CG|9|Congo||
+60.56379|58.30629|RU|9|Vishera||
+55.23288|119.89575|RU|9|Olëkma||
+-23.21845|45.33604|MG|9|Onilahy||
+57.11641|133.37070|RU|9|Uchur||
+56.76690|-111.39832|CA|9|Athabasca||Athabaska
+68.95187|-148.86948|US|9|Sagavanirktok||
+6.69981|42.03344|ET|9|Shebele||
+63.84540|64.92898|RU|9|Severnaya Sos’va||
+45.75224|62.44060|KZ|9|Syr  Darya||
+34.34725|67.55731|AF|9|Helmand||
+45.39712|-114.03533|US|9|Salmon||
+10.98606|15.52053|TD|9|Chari||
+33.36243|47.03834|IR|9|Karkheh||
+42.71763|-2.94720|ES|9|Ebro||
+-3.99172|-53.02297|BR|9|Iriri||
+3.96986|102.36813|MY|9|Pahang||
+34.92888|-90.27172|US|9|Mississippi||
+22.38025|102.75261|VN|9|Black||Crno jezero
+65.22090|-157.64633|US|9|Koyukuk||
+60.56565|122.52274|RU|9|Lena||
+-11.28293|-61.92390|BR|9|Jiparaná||
+-3.67642|24.79513|CD|9|Lomami||
+36.85753|-81.85811|US|9|Holston||
+47.40718|-111.49425|US|9|Missouri||
+-18.52721|36.40663|MZ|9|Zambezi||
+27.42079|99.07098|CN|9|Mekong||
+43.32873|-103.82316|US|9|Cheyenne||
+57.62789|107.77056|RU|9|Lena||
+24.95935|91.39342|BD|9|Balak||
+37.99151|76.49483|CN|9|Yarkant||
+67.56902|-139.73129|CA|9|Porcupine||
+33.99834|-81.05211|US|9|Congaree||
+57.13835|118.82275|RU|9|Chara||
+-40.97159|-71.06776|AR|9|Limay||
+39.01431|-5.54193|ES|9|Guadiana||
+50.24291|-94.98563|CA|9|English||
+23.75865|90.22364|BD|9|Brahmaputra||
+22.86733|78.15226|IN|9|Narmada||
+68.55304|174.31267|RU|9|Palyavaam||
+52.01733|29.32538|BY|9|Pripyat||
+-3.31335|-44.80257|BR|9|Mearim||
+-17.95090|24.36933|NA|9|Linyanti||
+24.99629|103.21916|CN|9|Nanpan||
+49.24821|120.05787|CN|9|Hailar||
+-8.22691|-65.67149|BR|9|Ituxi||
+-13.53422|17.35492|AO|9|Cuanza||
+46.97687|-119.96595|US|9|Columbia||
+28.60492|112.81072|CN|9|Xiang||
+71.27278|112.35416|RU|9|Popigay||
+46.69494|47.87295|RU|9|Volga||
+60.04018|-112.00304|CA|9|Slave||
+68.88764|-156.78983|US|9|Colville||Colville Lake
+69.95710|102.99925|RU|9|Kotuy||
+-29.43581|22.54682|ZA|9|Orange||
+55.42552|-88.23709|CA|9|Severn||
+16.11365|-97.71820|MX|9|Verde||
+40.59584|-83.40991|US|9|Scioto||
+60.86621|107.97854|RU|9|Nizhnyaya Tunguska||
+27.79151|98.33744|CN|9|Nmai||
+-3.90462|-47.10108|BR|9|Gurupi||
+-23.81525|32.54049|MZ|9|Limpopo||
+7.98640|-64.53450|VE|9|Orinoco||
+60.16747|16.46335|SE|9|Dalälven||
+24.00163|77.99934|IN|9|Betwa||
+-27.46109|-58.85486|AR|9|Paraná||
+39.15390|-93.95832|US|9|Missouri||
+49.19600|6.19251|FR|9|Mosel||
+64.18637|116.43011|RU|9|Markha||
+-21.06020|-50.29400|BR|9|Tietê||
+46.01907|25.39627|RO|9|Olt||
+48.45193|27.70341|UA|9|Dniester||
+5.19334|27.13558|CD|9|Bomu||
+49.76736|4.70392|FR|9|Maas||
+62.33515|-133.70775|CA|9|Pelly||
+66.43547|132.94600|RU|9|Sartang||
+13.25183|-10.66931|ML|9|Bafing||
+41.57154|43.25128|GE|9|Kura||
+20.39259|-102.82027|MX|9|Ro Grande de Santiago||
+-0.42840|-76.80798|EC|9|Napo||
+0.92385|-76.81660|CO|9|Putumayo||
+62.19719|45.00510|RU|9|Severnaya Dvina||
+49.84369|105.34413|MN|9|Selenga||
+45.17714|124.79726|CN|9|Di’er Songhua||
+-14.90293|-73.39397|PE|9|Ocoña||
+68.69537|158.32806|RU|9|Kolyma||
+21.31049|76.24867|IN|9|Tapi||
+32.75117|76.58941|IN|9|Chenab||
+68.36798|33.26076|RU|9|Kola||
+44.92078|-98.44267|US|9|James||
+58.15542|-116.56133|CA|9|Peace||
+-16.00698|46.55217|MG|9|Betsiboka||
+44.27172|-99.98823|US|9|Missouri||
+6.41121|2.55159|BJ|9|Ouémé||
+57.44706|41.73670|RU|9|Volga||
+-17.92408|26.13181|ZM|9|Zambezi||
+-41.12456|175.03080|NZ|9|Hutt||
+38.38503|-79.38773|US|9|Cowpasture||
+65.18262|-106.01961|CA|9|Back||
+57.73263|95.46805|RU|9|Chuna||
+0.77677|24.28443|CD|9|Lomami||
+44.27657|-114.47344|US|9|Salmon||
+40.69131|-99.30369|US|9|Platte||
+36.75972|49.25524|IR|9|Qezel Owzan||
+-15.66625|27.92152|ZM|9|Kafue||
+49.67104|31.61234|UA|9|Dnieper||
+-23.18638|-49.35930|BR|9|Paranapanema||
+28.92657|78.09956|IN|9|Ganges||
+45.77243|16.15475|HR|9|Sava||
+16.76310|-2.51406|ML|9|Niger||
+49.03584|33.45630|UA|9|Dnieper||
+64.28932|81.73945|RU|9|Taz||
+45.07280|10.97346|IT|9|Po||
+27.10634|106.40270|CN|9|Wu||
+61.00903|96.83656|RU|9|Podkamennaya Tunguska||
+57.36986|-70.80601|CA|9|Mlzes||
+-1.67874|-61.81230|BR|9|Unini||
+-30.95560|-60.83746|AR|9|Salado||
+39.24988|-3.44034|ES|9|Guadiana||
+-0.12662|17.73095|CG|9|Ubangi||
+44.79336|7.54646|IT|9|Po||
+-32.38465|27.82356|ZA|9|Great Kei||
+66.59531|115.76823|RU|9|Tyung||
+-12.55327|18.65157|AO|9|Lungwebungu||
+61.75377|-131.49231|CA|9|Pelly||
+11.96742|-13.23541|GN|9|Gêba||
+46.27448|123.95899|CN|9|Di’er Songhua||
+34.14785|-91.63943|US|9|Arkansas||
+32.97888|-98.58708|US|9|Brazos||
+-3.55601|25.95544|CD|9|Congo||
+5.08194|-58.83447|GY|9|Essequibo||
+-40.06126|175.18023|NZ|9|Turakina||
+56.33212|-95.66246|CA|9|Nelson||
+46.53447|134.82261|RU|9|Bikin||
+66.40293|58.76154|RU|9|Usa||
+41.04070|-89.43423|US|9|Illinois||
+49.52803|-77.51717|CA|9|Bell||
+68.56227|117.20968|RU|9|Olenëk||
+58.94964|-111.76954|CA|9|Peace||
+-3.49004|-51.95016|BR|9|Xingu||
+61.01614|79.82274|RU|9|Vakh||
+62.48410|46.15132|RU|9|Pinega||
+18.50286|95.11078|MM|9|Irrawaddy||
+-16.72963|32.70700|ZW|9|Mazoe||
+63.57675|119.79603|RU|9|Vilyuy||Wilujski Zbiornik Wodny
+46.41938|-70.07578|CA|9|Saint John||
+18.41930|-100.69287|MX|9|Balsas||
+46.32856|8.98918|CH|9|Ticino||
+-17.01487|128.76491|AU|9|Ord||
+58.63682|62.32725|RU|9|Tura||
+20.16462|-99.35511|MX|9|Moctezuma||
+47.44905|-94.44670|US|9|Mississippi||
+-1.93165|-53.80616|BR|9|Amazonas||
+36.50560|-90.43332|US|9|Black||Crno jezero
+-24.67469|-61.20291|AR|9|Bermejo||
+54.34098|-129.25758|CA|9|Skeena||
+-9.19504|-38.28394|BR|9|São  Francisco||
+-12.95481|-64.30675|BO|9|San Miguel||
+71.04900|127.51263|RU|9|Lena||
+20.88554|100.60322|LA|9|Mekong||
+66.21222|136.82065|RU|9|Adycha||
+65.73257|105.59609|RU|9|Vilyuy||Wilujski Zbiornik Wodny
+35.67617|111.32875|CN|9|Fen||
+41.01467|117.50467|CN|9|Luan||
+7.83203|17.76075|CF|9|Ouham||
+-34.61925|143.63821|AU|9|Lachlan||
+49.76736|-98.61443|CA|9|Assiniboine||
+73.07250|127.55084|RU|9|Trofimovskaya Protoka||
+-13.72306|-53.26959|BR|9|Culuene||
+-2.61129|-65.73504|BR|9|Amazonas||
+32.53171|115.83359|CN|9|Huai||
+62.37924|10.89297|NO|9|Glma||
+-32.37977|-67.37257|AR|9|San Juan||
+68.62952|132.90542|RU|9|Bytantay||
+50.41547|15.84824|CZ|9|Elbe||
+24.08571|-99.14238|MX|9|Purificacin||
+68.69188|30.22933|RU|9|Lotta||
+-8.72757|-78.45441|PE|9|Santa||
+9.86684|21.15804|TD|9|Aoukalé||
+63.85671|160.57105|RU|9|Omolon||
+63.86511|44.74301|RU|9|Pinega||
+65.92932|-98.27071|CA|9|Back||
+-18.02526|-44.52808|BR|9|Velhas||
+73.82293|97.08837|RU|9|Verkhnyaya Taymyra||
+12.18748|77.71939|IN|9|Cauvery||
+29.38519|95.36350|CN|9|Dihang||
+61.99380|48.57092|RU|9|Vychegda||
+-17.96787|-54.05707|BR|9|Taquari||
+53.66183|-71.31235|CA|9|La Grande||
+9.96741|-10.71214|GN|9|Niger||
+34.83854|-83.27871|US|9|Chattooga||
+67.94408|142.58631|RU|9|Selennyakh||
+63.63309|-159.39609|US|9|Yukon||
+62.74259|108.39781|RU|9|Nizhnyaya Tunguska||
+51.28806|34.26351|UA|9|Seym||
+44.99757|65.03859|KZ|9|Syr  Darya||
+8.94359|-7.23563|CI|9|Sassandra||
+31.04563|30.72782|EG|9|Rosetta Branch||
+55.74944|-105.89669|CA|9|Churchill||Jezioro Churchill
+71.42364|103.21241|RU|9|Kotuy||
+16.69848|-90.70143|MX|9|Usumacinta||
+-12.23721|-68.37983|BO|9|Madre de Dios||
+50.29799|36.83723|UA|9|Donets||
+45.47623|133.38852|RU|9|Ussuri||
+29.32952|89.75743|CN|9|Brahmaputra||
+57.00043|115.75074|RU|9|Vitim||
+57.42727|88.42312|RU|9|Chulym||
+-8.18201|-60.80595|BR|9|Aripuanã||
+43.21402|-90.43508|US|9|Wisconsin||
+-6.08423|-43.05934|BR|9|Parnaíba||
+-13.29566|-55.59735|BR|9|Jamanxim||
+59.41855|44.29138|RU|9|Unzha||
+53.74195|102.03129|RU|9|Oka||
+67.57464|154.63957|RU|9|Kolyma||
+9.03137|-79.62975|PA|9|Panama Canal||
+-7.52092|-75.03140|PE|9|Ucayali||
+-9.80836|31.75022|ZM|9|Chambeshi||
+62.41099|-150.16635|US|9|Susitna||
+68.27500|145.80417|RU|9|Indigirka||
+-0.10557|-61.81610|BR|9|Branco||
+64.03563|57.60279|RU|9|Pechora||
+3.66886|27.64774|CD|9|Uele||
+38.26527|-85.83575|US|9|Ohio||
+5.32376|25.41268|CD|9|Bomu||
+21.24681|-98.86646|MX|9|Moctezuma||
+68.03445|98.83806|RU|9|Kotuy||
+0.68175|24.19635|CD|9|Lomami||
+-43.78804|-68.62524|AR|9|Chubut||
+-17.44302|126.37196|AU|9|Fitzroy||
+60.18653|49.35219|RU|9|Luza||
+26.90184|98.87993|CN|9|Nu||
+47.53417|-76.86873|CA|9|R. des Outaouais||
+-38.67766|175.30639|NZ|9|Ongarue||
+4.79941|36.00407|ET|9|Omo||
+49.19138|119.00161|CN|9|Hailar||
+-3.64230|139.97012|ID|9|Taritatu||
+59.59782|-100.68090|CA|9|Thlewiaza||
+54.50831|129.79952|RU|9|Zeya||Zbiornik Zeya
+-28.25849|16.78364|NA|9|Orange||
+59.81540|119.41309|RU|9|Chara||
+47.12516|13.80601|AT|9|Mur||
+47.32810|110.71226|MN|9|Kerulen||
+22.96722|94.05460|MM|9|Mytitha||
+18.73379|32.04504|SD|9|Nile||
+32.67716|-85.10161|US|9|Chattahoochee||
+27.85521|78.94942|IN|9|Ganges||
+-3.46640|-72.07912|PE|9|Amazonas||
+29.30678|103.43073|CN|9|Dadu||
+46.34791|18.90004|HU|9|Sio||
+14.57383|79.51245|IN|9|Penner||
+12.42390|14.87889|CM|9|Chari||
+68.42639|115.00148|RU|9|Olenëk||
+28.61663|97.29594|CN|9|Zayü||
+67.62710|91.62651|RU|9|Kureyka||
+0.15088|-75.87891|EC|9|Putumayo||
+61.77134|12.93056|SE|9|Dalälven||
+9.28001|-79.93046|PA|9|Panama Canal||
+45.73182|-98.30255|US|9|James||
+-45.42428|169.92635|NZ|9|Taieri||
+37.09130|128.50005|KR|9|Namhan||
+72.37124|122.63020|RU|9|Olenëk||
+32.75020|109.27604|CN|9|Han||
+-10.93521|-50.63801|BR|9|Araguaia||
+55.28704|82.88945|RU|9|Ob||
+57.70209|71.25103|RU|9|Irtysh||
+26.45455|88.78049|IN|9|Tista||
+68.07192|18.50416|SE|9|Kalix||
+66.21952|114.62998|RU|9|Markha||
+6.43031|36.09226|ET|9|Omo||
+51.62969|92.61261|RU|9|Verkhniy Yenisey||
+68.69529|-134.40718|CA|9|Mackenzie||
+14.85785|32.32602|SD|9|White Nile||
+-0.97812|-52.39114|BR|9|Jari||
+-4.61486|-73.54581|PE|9|Ucayali||
+39.64999|36.55842|TR|9|Kiz?lirmak||
+-15.02838|19.10539|AO|9|Cuito||
+45.09636|38.45098|RU|9|Kuban||
+51.76918|107.52114|RU|9|Selenga||
+10.85086|78.74695|IN|9|Kolidam||
+59.42196|79.94867|RU|9|Ob||
+40.50867|107.12485|CN|9|Wujia||
+21.42136|105.14528|VN|9|Red||Upper Red Lake
+-17.87275|20.18956|AO|9|Cubango||
+22.79347|108.48262|CN|9|Yong||
+36.04980|100.73043|CN|9|Huang||
+20.86476|86.15400|IN|9|Brahmani||
+55.73342|95.68870|RU|9|Mana||
+35.10877|96.27767|CN|9|Huang||
+32.40192|-87.00262|US|9|Alabama||
+51.36620|18.81662|PL|9|Warta||
+-11.51518|-65.22586|BO|9|Guaporé||
+-39.17148|174.96623|NZ|9|Whanganui||
+68.12718|152.05595|RU|9|Alazeya||
+23.81011|107.80422|CN|9|Hongshui||
+0.99157|-78.56675|EC|9|Mira||
+-34.18029|140.24627|AU|9|Murray||Lake Murray
+51.53846|-75.42103|CA|9|Rupert||
+50.29359|-71.28919|CA|9|Péribonka||
+-6.57798|-76.11066|PE|9|Huallaga||
+-1.25245|-70.95195|CO|9|Caquetá||
+-3.39878|112.56084|ID|9|Pembuang||
+29.81017|-102.01063|US|9|Rio Grande||
+66.77230|-155.43181|US|9|Kobuk||
+-7.28329|-75.13369|PE|9|Ucayali||
+-0.58259|114.22319|ID|9|Barito||
+69.86237|94.48722|RU|9|Kheta||
+16.13896|-3.45761|ML|9|Niger||
+-45.78985|168.17401|NZ|9|Aparima||
+-9.58322|-76.71648|PE|9|Marañón||
+26.18149|-106.43676|MX|9|Verde||
+-6.33659|-52.42193|BR|9|Xingu||
+-20.84097|29.27470|ZW|9|Umzingwani||
+35.11599|-79.94722|US|9|Great Pee Dee||
+17.00974|-0.82347|ML|9|Niger||
+23.03890|113.39296|CN|9|Xi||
+71.29008|127.23343|RU|9|Lena||
+4.48490|20.49894|CD|9|Uele||
+37.28867|110.40462|CN|9|Wuding||
+27.10395|91.35654|BT|9|Mamas||
+11.24026|41.55678|ET|9|Awash||
+37.39968|73.15583|TJ|9|Pamir||
+27.70686|108.01165|CN|9|Wu||
+54.86220|39.38191|RU|9|Oka||
+62.75229|144.73364|RU|9|Indigirka||
+29.41121|-102.83590|US|9|Rio Grande||
+-9.64972|-54.28575|BR|9|Iriri||
+57.47391|89.90378|RU|9|Chulym||
+-27.05225|-55.45044|PY|9|Paraná||
+-14.35022|-48.98902|BR|9|Tocantins||
+-2.51134|-55.06432|BR|9|Tapajós||
+35.31197|93.28045|CN|9|Qumar||
+45.86927|-66.43915|CA|9|Saint John||
+39.09651|-84.53166|US|9|Ohio||
+9.68914|-62.33469|VE|9|Orinoco||
+-0.75047|17.23892|CG|9|Sangha||
+34.66980|66.30343|AF|9|Harirud||
+-6.92173|24.15291|CD|9|Sankuru||
+60.65399|-98.08696|CA|9|Thlewiaza||
+53.06629|-93.34147|CA|9|Severn||
+33.73817|44.41743|IQ|9|Tigris||
+62.42423|135.67814|RU|9|Aldan||
+3.96823|-58.42684|GY|9|Essequibo||
+63.61684|45.54195|RU|9|Pinega||
+33.19010|107.55087|CN|9|Han||
+35.67959|-120.69486|US|9|Salinas||
+27.31769|106.72565|CN|9|Wu||
+-2.31273|-56.38817|BR|9|Amazonas||
+66.71930|22.70523|SE|9|Kalix||
+16.80220|77.00170|IN|9|Bhima||
+-46.57827|-70.25553|AR|9|Deseado||
+-19.32942|-57.31553|BR|9|Paraná||
+-8.38934|34.38769|TZ|9|Great Ruaha||
+46.13893|-118.94703|US|9|Columbia||
+61.57020|89.81886|RU|9|Yenisey||
+62.06810|148.12921|RU|9|Kolyma||
+9.12993|-68.56848|VE|9|Cojedes||
+50.88238|106.27376|RU|9|Selenga||
+51.30181|-122.22083|CA|9|Fraser||
+67.47030|21.39472|SE|9|Kalix||
+58.19463|136.87024|RU|9|Maya||
+27.28144|100.54659|CN|9|Yangtze||
+6.35940|2.55054|BJ|9|Ouémé||
+35.89568|-76.92411|US|9|Roanoke||
+53.31872|-91.96348|CA|9|Severn||
+-12.57413|-70.04596|PE|9|Madre de Dios||
+4.39900|22.59636|CF|9|Bomu||
+65.00018|173.84620|RU|9|Anadyr’||
+63.27316|-123.60249|CA|9|Mackenzie||
+52.92709|-62.07966|CA|9|Churchill||Jezioro Churchill
+42.52482|21.89149|RS|9|Morava||
+9.44942|-11.36916|SL|9|Rokel||
+25.30575|86.29138|IN|9|Ganges||
+48.41605|134.54785|RU|9|Amur||
+30.04605|119.99457|CN|9|Fuchun||
+34.35534|-90.76186|US|9|Mississippi||
+66.94191|163.40805|RU|9|Bol’shoy Anyuy||
+58.00183|105.97667|RU|9|Nizhnyaya Tunguska||
+54.25891|-109.35944|CA|9|Beaver||
+-13.84569|-48.24492|BR|9|Tocantins||
+66.37789|-109.51022|CA|9|Burnside||
+-35.21147|143.47044|AU|9|Murray||Lake Murray
+30.21755|-89.59065|US|9|Pearl||
+-19.12704|-65.57957|BO|9|Pilcomayo||
+48.54042|6.25378|FR|9|Mosel||
+46.44174|-118.61492|US|9|Columbia||
+41.28838|-123.82097|US|9|Klamath||
+56.68769|117.75778|RU|9|Chara||
+21.85875|96.62746|MM|9|Mytinge||
+52.60286|95.42620|RU|9|Bol’shoy Yenisey||
+31.74671|48.47465|IR|9|Karkheh||
+64.38470|32.19994|RU|9|Kem||
+37.50032|48.11149|IR|9|Qezel Owzan||
+28.39747|101.28120|CN|9|Yalong||
+11.59145|104.95065|KH|9|Mekong||
+43.07260|-86.20021|US|9|Grand||
+16.70400|33.43191|SD|9|Nile||
+-17.25888|-56.72890|BR|9|Paraná||
+-29.16927|151.38120|AU|9|Weir||
+-23.03589|149.20651|AU|9|Mackenzie||
+9.13105|13.67252|CM|9|Bénoué||
+-33.70886|142.36019|AU|9|Darling||
+-21.92120|-54.70221|BR|9|Ivinheima||
+58.53990|108.45638|RU|9|Nizhnyaya Tunguska||
+38.24939|30.45849|TR|9|Byk Menderes||
+42.73287|-112.93184|US|9|Columbia||
+71.14087|89.56541|RU|9|Pyasina||
+16.27724|103.05821|TH|9|Chi||
+-23.68943|26.98438|BW|9|Limpopo||
+40.58844|34.43904|TR|9|Kiz?lirmak||
+-0.89922|9.60591|GA|9|Ogooué||
+29.00948|94.88885|IN|9|Dihang||
+53.54351|56.02605|RU|9|Belaya||
+56.16011|-100.37233|CA|9|Churchill||Jezioro Churchill
+29.12348|31.15969|EG|9|Nile||
+18.30227|101.48971|LA|9|Mekong||
+47.39951|-114.32770|US|9|Flathead||Flathead
+69.38038|147.42070|RU|9|Indigirka||
+30.61492|32.31637|EG|9|Suez Canal||
+-13.33945|27.92321|ZM|9|Kafue||
+52.10383|17.11930|PL|9|Warta||
+-4.17592|-69.41320|BR|9|Amazonas||
+25.14577|82.87838|IN|9|Ganges||
+13.77348|108.52602|VN|9|Ba||
+-2.25021|-52.13913|BR|9|Xingu||
+70.41929|88.64944|RU|9|Pyasina||
+17.46951|98.85254|TH|9|Ping||
+-2.22758|-74.18472|PE|9|Napo||
+-11.13565|26.87680|CD|9|Lufira||
+55.69774|85.53175|RU|9|Tom’||
+67.66389|131.10016|RU|9|Bytantay||
+38.31485|-87.87362|US|9|Wabash||
+46.16575|18.93814|HU|9|Ferenc Csatorna||
+-24.12169|-59.84526|AR|9|Pilcomayo||
+67.29265|-132.53114|CA|9|Mackenzie||
+54.91315|41.77352|RU|9|Oka||
+-30.05091|145.99907|AU|9|Darling||
+23.37541|112.88361|CN|9|Bei||
+44.86726|0.78962|FR|9|Dordogne||
+36.20819|-92.36756|US|9|White||
+-9.52561|-66.93493|BR|9|Ituxi||
+29.03423|93.15442|CN|9|Brahmaputra||
+48.44290|-71.08603|CA|9|Saguenay||
+56.45974|74.67524|RU|9|Irtysh||
+26.85087|82.08852|IN|9|Ghäghara||
+-18.62780|-65.12985|BO|9|Grande||Lago Grande
+65.59669|-127.98607|CA|9|Mackenzie||
+22.93736|88.46863|IN|9|Ganges||
+-39.09908|-67.24999|AR|9|Negro||
+41.71806|-0.93526|ES|9|Ebro||
+65.91258|-149.56096|US|9|Yukon||
+56.68215|24.87846|LV|9|Zapadnaya Dvina||
+-23.21468|-52.84149|BR|9|Ivaí||
+-10.41227|-36.48917|BR|9|São  Francisco||
+-2.49665|-66.60459|BR|9|Amazonas||
+64.52827|91.21710|RU|9|Nizhnyaya Tunguska||
+-32.63635|117.55257|AU|9|Swan||
+-32.79743|-71.20347|CL|9|Rio Rapel||
+56.20672|34.57767|RU|9|Volga||
+-5.72311|-69.38140|BR|9|Jutaí||
+40.32023|-109.39354|US|9|Green||
+30.47206|-89.74242|US|9|Pearl||
+46.57612|0.63114|FR|9|Vienne||
+44.08107|1.03651|FR|9|Garonne||
+6.45381|2.55545|BJ|9|Ouémé||
+22.81555|88.36574|IN|9|Ganges||
+33.02762|-93.83223|US|9|Red||Upper Red Lake
+-38.55576|176.98105|NZ|9|Whakatane||
+-14.66303|15.07696|AO|9|Cunene||
+7.90458|8.14584|NG|9|Benue||
+48.27349|16.37687|AT|9|Danube||
+-13.53818|-61.44924|BR|9|Guaporé||
+39.01576|-5.57979|ES|9|Guadiana||
+65.13764|109.11473|RU|9|Vilyuy||Wilujski Zbiornik Wodny
+37.16074|-88.75258|US|9|Ohio||
+47.28069|-98.84275|US|9|James||
+-9.61835|21.85399|AO|9|Kasai||
+46.79544|12.71675|AT|9|Drau||
+46.54079|-67.15753|CA|9|Miramichi||
+-27.33094|-69.40592|CL|9|Copiapó||
+68.65815|134.12680|RU|9|Bytantay||
+-7.99903|141.96349|PG|9|Fly||
+23.33308|107.53066|CN|9|You||
+65.84785|-156.34661|US|9|Koyukuk||
+61.97563|-121.59527|CA|9|Mackenzie||
+-1.55847|10.86903|GA|9|Ngounie||
+37.09639|-107.07812|US|9|San Juan||
+57.76309|-131.46591|CA|9|Stikine||
+41.40593|23.33851|BG|9|Truma||
+-6.50089|26.98593|CD|9|Congo||
+66.61081|-145.82787|US|9|Yukon||
+-2.37052|24.32802|CD|9|Tshuapa||
+-5.60283|23.79132|CD|9|Sankuru||
+3.45840|31.66989|UG|9|Albert Nile||
+15.91150|103.90919|TH|9|Chi||
+66.78304|-115.55176|CA|9|Coppermine||
+61.16886|68.91914|RU|9|Ob||
+28.64009|86.44936|CN|9|Sapt||
+50.85056|17.53505|PL|9|Oder||
+61.69162|90.76156|RU|9|Podkamennaya Tunguska||
+40.18242|65.18050|UZ|9|Zarafshon||
+35.10693|73.01969|PK|9|Indus||
+23.47690|75.38746|IN|9|Chambal||
+56.14298|26.33816|LV|9|Zapadnaya Dvina||
+62.70977|167.02605|RU|9|Penzhina||
+39.19423|-108.95344|US|9|Colorado||
+13.07403|-84.28112|NI|9|Ro Grande de Matagalpa||
+28.92166|81.00666|NP|9|Ghäghara||
+-26.99935|28.65552|ZA|9|Vaal||
+-37.79577|175.74314|NZ|9|Waitoa||
+-5.21232|144.95336|PG|9|Ramu||
+40.48878|75.97269|KG|9|Toxkan||
+65.09718|81.45957|RU|9|Taz||
+61.87927|-132.08498|CA|9|Pelly||
+-10.54352|31.60813|ZM|9|Chambeshi||
+-18.33042|27.01295|ZW|9|Gwayi||
+20.25804|79.96895|IN|9|Wainganga||
+33.56352|-93.97443|US|9|Red||Upper Red Lake
+62.05550|-163.39648|US|9|Yukon||
+30.50556|100.40239|CN|9|Yalong||
+58.77434|-113.30871|CA|9|Peace||
+4.62698|-57.17244|SR|9|Kabalebo||
+51.72976|4.32146|NL|9|Waal||
+57.33568|77.86860|RU|9|Vasyugan||
+65.47258|160.12957|RU|9|Omolon||
+-14.34850|-55.38022|BR|9|Paraná||
+41.16956|-100.71643|US|9|North Platte||
+2.78540|-72.85219|CO|9|Guainía||
+30.36333|82.59771|CN|9|Damqogkanbab||
+41.11029|121.46989|CN|9|Daling||
+47.71312|111.91223|MN|9|Kerulen||
+-42.12609|147.56262|AU|9|Tamar||
+47.53013|31.36133|UA|9|Southern Bug||
+40.15482|124.44597|CN|9|Yalu||
+-9.71706|14.89006|AO|9|Cuanza||
+-8.44648|28.82928|CD|9|Luvua||
+23.31560|101.25948|CN|9|Black||Crno jezero
+13.46589|106.43647|KH|9|Srepok||
+12.22756|4.00775|NG|9|Sokoto||
+39.59919|47.68778|AZ|9|Aras||
+64.19210|109.05819|RU|9|Vilyuy||Wilujski Zbiornik Wodny
+59.87258|118.60564|RU|9|Lena||
+33.89799|100.61591|CN|9|Huang||
+31.82621|81.20036|CN|9|Shiquan||
+63.81095|159.94291|RU|9|Omolon||
+40.77002|62.02797|TM|9|Amu  Darya||
+57.54106|49.24566|RU|9|Vyatka||
+43.90289|4.87938|FR|9|Durance||
+67.30620|-124.16855|CA|9|Anderson||
+42.33150|123.84036|CN|9|Liao||
+63.33914|130.34874|RU|9|Aldan||
+64.08553|-131.93792|CA|9|Stewart||
+57.92582|114.41613|RU|9|Vitim||
+64.56020|-100.87112|CA|9|Thelon||
+-8.75714|-53.36370|BR|9|Iriri||
+-14.04925|-41.39234|BR|9|Contas||
+-18.61056|36.12516|MZ|9|Zambezi||
+64.88364|-151.39716|US|9|Tanana||
+48.52312|-76.41572|CA|9|Bell||
+57.59588|-65.50854|CA|9|George||Lake George
+31.00093|31.30194|EG|9|Damietta Branch||
+56.81858|37.29975|RU|9|Volga||
+25.89194|80.01480|IN|9|Betwa||
+42.04623|-90.14907|US|9|Mississippi||
+26.32433|118.74829|CN|9|Min||
+38.73870|-79.29139|US|9|S. Branch Potomac||
+56.97610|74.39930|RU|9|Irtysh||
+15.26991|105.45183|TH|9|Mun||
+66.89636|23.92242|SE|9|Tornelven||
+-5.22390|-62.82919|BR|9|Purús||
+52.20393|100.33267|RU|9|Oka||
+52.85484|134.16416|RU|9|Selemdzha||
+71.65560|114.00492|RU|9|Anabar||
+66.19937|151.28273|RU|9|Kolyma||
+39.65217|39.70232|TR|9|Firat||
+60.66009|77.29412|RU|9|Ob||
+41.07555|-115.23804|US|9|Humboldt||
+56.10941|94.55205|RU|9|Mana||
+33.71607|-104.30713|US|9|Pecos||
+69.10719|-128.41795|CA|9|Anderson||
+51.56560|93.98215|RU|9|Verkhniy Yenisey||
+0.74558|112.41139|ID|9|Kapuas||
+-7.18875|-64.71329|BR|9|Purús||
+28.13645|103.46169|CN|9|Yangtze||
+65.27899|132.88417|RU|9|Sartang||
+-1.38145|-61.79715|BR|9|Negro||
+66.62687|68.47056|RU|9|Ob||
+-6.41383|37.56301|TZ|9|Wami||
+-11.17264|25.55510|CD|9|Lualaba||
+-0.66173|-72.60829|CO|9|Caquetá||
+-22.30755|30.67686|ZW|9|Limpopo||
+65.15365|116.10743|RU|9|Markha||
+26.56829|108.85634|CN|9|Yuan||
+-42.64565|-69.89956|AR|9|Chubut||
+-13.77131|-51.60118|BR|9|Rio das Mortes||
+52.15908|106.58555|RU|9|Selenga||
+13.88113|37.82310|ET|9|Tekeze||
+52.21000|-77.74285|CA|9|Eastmain||
+-32.07230|27.03257|ZA|9|Great Kei||
+51.64111|12.95371|DE|9|Elbe||
+-25.86567|-57.84839|AR|9|Paraná||
+49.75886|-98.68590|CA|9|Assiniboine||
+5.38120|14.57545|CM|9|Kadéï||
+31.33194|45.24988|IQ|9|Euphrates||
+61.63022|-125.80349|CA|9|South Nahanni||
+3.57490|-69.54633|CO|9|Guainía||
+45.39001|20.20606|RS|9|Tisa||
+22.16102|75.53372|IN|9|Narmada||
+30.19796|96.99102|CN|9|Nu||
+56.81208|-73.29109|CA|9|Mlzes||
+32.79297|117.09335|CN|9|Hudi||
+64.91937|-125.78622|CA|9|Mackenzie||
+-10.91253|-73.77410|PE|9|Ucayali||
+-36.09163|146.98428|AU|9|Murray||Lake Murray
+24.90444|84.21952|IN|9|Son||
+44.15767|26.89549|RO|9|Danube||
+58.91990|102.09399|RU|9|Angara||
+48.20781|115.46028|MN|9|Kerulen||
+28.71081|-109.61348|MX|9|Yaqui||
+-44.23857|169.60994|NZ|9|Ahuriri||
+43.94101|2.23419|FR|9|Tarn||
+-0.10965|18.79534|CD|9|Ruki||
+13.17963|106.03451|KH|9|Mekong||
+-11.44837|37.82439|TZ|9|Ruvuma||
+61.17241|89.62909|RU|9|Yenisey||
+61.81839|-158.14695|US|9|Kuskokwim||
+58.85161|126.55585|RU|9|Aldan||
+-3.29738|-68.32742|BR|9|Amazonas||
+-20.63678|-51.49946|BR|9|Tietê||
+46.67080|48.14990|RU|9|Volga||
+32.08985|100.97114|CN|9|Dadu||
+-29.98523|28.68233|LS|9|Orange||
+24.06359|67.80722|PK|9|Indus||
+53.83931|114.46012|RU|9|Vitim||
+-7.45546|23.96788|CD|9|Sankuru||
+48.24202|12.99411|DE|9|Inn||
+-2.97145|-67.14172|BR|9|Jutaí||
+-13.50424|24.31966|ZM|9|Kabompo||
+-42.36585|-70.80797|AR|9|Chico||
+-2.87502|-69.68078|BR|9|Putumayo||
+52.52935|-3.26646|GB|9|Severn||
+-10.56146|40.34996|TZ|9|Ruvuma||
+13.49285|12.89851|NE|9|Komadugu Yobe||
+38.26212|-121.51348|US|9|Sacramento||
+-1.69967|-77.90047|EC|9|Santiago||
+40.15485|-90.28151|US|9|Illinois||
+34.63631|-83.64897|US|9|Chattahoochee||
+37.56999|-83.39215|US|9|Kentucky||Jezioro Kentucky
+64.93079|47.13011|RU|9|Mezen||
+-18.17308|125.59836|AU|9|Fitzroy||
+-0.79280|25.51558|CD|9|Congo||
+41.78981|115.79583|CN|9|Shandian||
+-18.18568|-50.09878|BR|9|Bois||
+57.91768|94.22594|RU|9|Chuna||
+50.01146|-90.75550|CA|9|English||
+11.66672|-11.94157|GN|9|Gambia||
+33.83283|66.99252|AF|9|Helmand||
+-13.48607|40.23328|MZ|9|Lúrio||
+43.66252|12.05487|IT|9|Tiber||
+-9.08888|-42.80713|BR|9|Piauí||
+39.91406|-88.38518|US|9|Kaskaskia||
+38.21149|-93.55597|US|9|Osage||
+55.07781|90.43253|RU|9|Chulym||
+41.10787|-92.55491|US|9|Des Moines||
+42.39206|59.59971|UZ|9|Amu  Darya||
+43.42610|-97.79274|US|9|James||
+-18.29063|-44.22822|BR|9|Velhas||
+-15.51641|128.42546|AU|9|Ord||
+49.54909|128.23975|RU|9|Amur||
+2.24688|12.85931|CM|9|Aïna||
+46.09323|4.76421|FR|9|Sane||
+51.41834|30.61813|BY|9|Dnieper||
+38.09802|-92.77361|US|9|Osage||
+22.59471|89.33261|BD|9|Ganges||
+46.60584|18.86541|HU|9|Danube||
+-15.93376|23.22470|ZM|9|Zambezi||
+34.78003|111.12477|CN|9|Yellow||
+66.75970|16.08622|SE|9|Skelleftelven||
+39.76066|-79.93358|US|9|Monongahela||
+0.65427|24.63118|CD|9|Congo||
+26.22225|100.58083|CN|9|Yangtze||
+35.73747|-79.11748|US|9|Haw||
+19.99179|-100.03504|MX|9|Lerma||
+-13.51151|31.26835|ZM|9|Luangwa||
+59.90064|108.11038|RU|9|Nizhnyaya Tunguska||
+43.77212|122.54641|CN|9|Xiliao||
+5.51051|-74.66688|CO|9|Magdalena||
+10.81980|78.88506|IN|9|Cauvery||
+64.30461|142.25068|RU|9|Indigirka||
+25.26053|76.01335|IN|9|Chambal||
+68.56971|146.99590|RU|9|Indigirka||
+-4.23864|143.31076|PG|9|Sepik||
+-3.50290|-49.64239|BR|9|Tocantins||
+54.78174|-69.87952|CA|9|Caniapiscau||Zbiornik Caniapiscau
+46.14149|7.11986|CH|9|Rhône||
+8.42617|33.20704|SS|9|Sobat||
+49.90462|-82.09441|CA|9|Mattagami||
+37.46444|-6.01180|ES|9|Guadalquivir||
+7.18695|-76.99278|CO|9|Atrato||
+63.13556|65.19517|RU|9|Ob||
+-1.52662|-63.19987|BR|9|Unini||
+17.51802|100.12280|TH|9|Yom||
+-16.69840|17.91046|AO|9|Cubango||
+51.57259|6.64844|DE|9|Rhine||
+60.15980|16.45197|SE|9|Dalälven||
+-0.49058|21.80110|CD|9|Tshuapa||
+71.61541|102.62229|RU|9|Kotuy||
+18.30257|-92.22478|MX|9|San Pedro y San Pablo||
+49.14057|24.69800|UA|9|Dniester||
+-9.41369|14.64103|AO|9|Lucala||
+29.97200|77.22732|IN|9|Yamuna||
+-40.10430|175.43918|NZ|9|Rangitikei||
+39.35083|-90.87353|US|9|Mississippi||
+52.64475|30.24168|BY|9|Dnieper||
+32.56449|96.06353|CN|9|Za||
+24.18982|105.96221|CN|9|You||
+64.71998|-156.00474|US|9|Yukon||
+-8.64263|-77.29672|PE|9|Marañón||
+60.97105|58.77411|RU|9|Vishera||
+-22.42779|31.39706|MZ|9|Limpopo||
+39.65031|-102.17716|US|9|S. Fork Republican||
+-9.91830|33.12219|ZM|9|Luangwa||
+36.45967|-82.82952|US|9|Holston||
+53.37957|-7.93301|IE|9|Shannon||
+-19.47539|-57.28262|BR|9|Miranda||
+29.03840|112.92048|CN|9|Yuan||
+50.04129|19.87197|PL|9|Vistula||
+51.58736|67.60884|KZ|9|Esil||
+0.96711|-50.94186|BR|9|Amapari||
+48.37957|134.37718|RU|9|Amur||
+56.24582|60.01797|RU|9|Chusovaya||
+-44.64414|169.24744|NZ|9|Hawea||
+33.05485|-86.51571|US|9|Alabama||
+58.89237|44.16384|RU|9|Unzha||
+46.09801|30.48201|UA|9|Dniester||
+58.04548|48.55126|RU|9|Vyatka||
+65.89859|-101.89849|CA|9|Back||
+39.52560|-7.85196|PT|9|Tagus||
+-17.83873|25.58940|ZM|9|Zambezi||
+55.93849|-118.31011|CA|9|Peace||
+10.27149|11.58024|NG|9|Gongola||
+-40.72909|-63.18344|AR|9|Negro||
+-4.48113|-73.98834|PE|9|Marañón||
+-6.37379|-78.32769|PE|9|Marañón||
+41.34149|35.58859|TR|9|Kiz?lirmak||
+4.48848|-71.89471|CO|9|Meta||
+67.66032|162.27015|RU|9|Bol’shoy Anyuy||
+58.55669|99.58147|RU|9|Angara||
+-38.74728|-71.21415|CL|9|Bío-Bío||
+5.79585|43.79524|ET|9|Shebele||
+41.38846|128.11276|KP|9|Yalu||
+62.76493|-134.85566|CA|9|Pelly||
+53.51761|45.17273|RU|9|Sura||
+63.13605|114.63894|RU|9|Vilyuy||Wilujski Zbiornik Wodny
+40.82878|107.61984|CN|9|Wujia||
+-16.80734|35.29530|MW|9|Shire||
+23.35616|90.12214|BD|9|Ganges||
+59.45117|112.60590|RU|9|Vitim||
+23.12342|89.69971|BD|9|Ganges||
+58.62965|134.32764|RU|9|Maya||
+35.33437|118.68019|CN|9|Yi||
+-5.87414|27.72141|CD|9|Lukuga||
+63.39205|-104.65780|CA|9|Thelon||
+62.25334|108.29146|RU|9|Nizhnyaya Tunguska||
+55.46768|-102.47553|CA|9|Churchill||Jezioro Churchill
+52.44440|136.97043|RU|9|Amgun’||
+60.29826|99.00572|RU|9|Podkamennaya Tunguska||
+62.57647|-144.70668|US|9|Copper||
+-7.86578|37.38837|TZ|9|Great Ruaha||
+-42.20502|171.93900|NZ|9|Inangahua||
+-2.72676|104.95702|ID|9|Masi||
+9.01888|2.22056|BJ|9|Ouémé||
+67.17785|32.45901|RU|9|Kola||
+-35.51170|143.95623|AU|9|Murray||Lake Murray
+43.59618|4.44914|FR|9|Rhône||
+-12.75491|-57.42651|BR|9|Teles Pires||
+-3.47959|14.55604|CG|9|Niari||
+-27.07683|-53.36156|BR|9|Uruguay||
+-45.80239|-69.76331|AR|9|Chico||
+51.72777|55.28214|RU|9|Ural||
+57.72688|-69.42212|CA|9|Koksoak||
+21.76199|-105.49573|MX|9|San Pedro||
+34.43404|-106.80181|US|9|Rio Grande||
+10.85562|-84.20828|CR|9|San Juan||
+52.85713|132.08704|RU|9|Selemdzha||
+37.43638|-119.14725|US|9|San Joaquin||
+68.72690|158.63421|RU|9|Omolon||
+70.36195|154.54531|RU|9|Alazeya||
+55.42387|-104.49404|CA|9|Churchill||Jezioro Churchill
+31.30375|-87.77665|US|9|Alabama||
+29.43468|-83.01892|US|9|Suwannee||
+17.26650|95.86332|MM|9|Irrawaddy Delta||
+62.96530|39.50511|RU|9|Onega||Onega
+-14.79611|36.46889|MZ|9|Lúrio||
+-5.64516|-54.24742|BR|9|Iriri||
+25.28343|-99.62628|MX|9|San Juan||
+-5.26639|-48.09729|BR|9|Tocantins||
+52.11342|-82.19255|CA|9|Albany||
+10.97588|22.62969|TD|9|Aoukalé||
+64.44580|76.99127|RU|9|Pur||
+-27.51439|-51.84977|BR|9|Uruguay||
+48.86906|130.28273|RU|9|Amur||
+50.17144|86.29492|RU|9|Katun||
+26.83988|78.26932|IN|9|Chambal||
+-4.61028|-54.03553|BR|9|Iriri||
+49.44686|-90.93348|CA|9|English||
+0.79889|114.26659|ID|9|Mahakam||
+46.11573|-80.15076|CA|9|French||
+64.99402|152.07780|RU|9|Kolyma||
+-21.84343|-44.14078|BR|9|Grande||Lago Grande
+30.34578|-104.80705|MX|9|Rio Grande||
+-3.92593|141.40505|PG|9|Sepik||
+56.57966|-99.83799|CA|9|Churchill||Jezioro Churchill
+56.22513|95.17764|RU|9|Mana||
+-26.84825|21.58049|BW|9|Molopo||
+51.88327|5.44636|NL|9|Rhine||
+-25.35077|-50.99195|BR|9|Ivaí||
+-39.19775|176.19613|NZ|9|Ngaruroro||
+61.62052|-161.64860|US|9|Yukon||
+49.69168|83.08819|KZ|9|Ertis||
+0.07632|-67.63543|BR|9|Uaupés||
+35.41767|74.39553|PK|9|Indus||
+56.15038|47.66797|RU|9|Volga||
+11.43652|37.01536|ET|9|Abay||
+-29.44891|-61.39758|AR|9|Salado||
+37.00492|110.37492|CN|9|Huang||
+48.52792|125.34948|CN|9|Nemor||
+29.74930|117.82178|CN|9|Fuchun||
+-17.78193|25.17171|NA|9|Chobe||
+8.46356|-67.49461|VE|9|Guárico||Zbiornik Guárico
+72.30500|110.49364|RU|9|Popigay||
+50.02743|15.31025|CZ|9|Elbe||
+44.67528|-111.04840|US|9|Madison||
+48.78016|-94.69088|US|9|Rainy||Rainy
+4.40570|-67.79940|CO|9|Orinoco||
+31.89416|-90.14936|US|9|Pearl||
+69.69135|125.01810|RU|9|Lena||
+54.47656|-112.76356|CA|9|Beaver||
+2.32537|-64.61706|VE|9|Orinoco||
+68.05957|145.25378|RU|9|Indigirka||
+35.84922|102.07719|CN|9|Huang||
+53.84893|106.10323|RU|9|Lena||
+52.44648|120.69012|RU|9|Ergun||
+41.31751|0.01802|ES|9|Ebro||
+56.79573|101.61784|RU|9|Angara||
+61.82807|92.93191|RU|9|Podkamennaya Tunguska||
+64.19261|32.40606|RU|9|Kem||
+33.60013|-91.15123|US|9|Mississippi||
+64.43858|-19.00821|IS|9|Drau||
+51.45043|135.42500|RU|9|Amgun’||
+70.73704|94.28972|RU|9|Kheta||
+37.57394|127.16255|KR|9|Han||
+64.40947|93.16219|RU|9|Nizhnyaya Tunguska||
+13.61427|33.57856|SD|9|Blue Nile||
+-3.71498|-62.43073|BR|9|Amazonas||
+55.34006|-92.85025|CA|9|Gods||Jezioro God’s Lake
+22.18309|95.07994|MM|9|Chindwin||
+62.21627|-139.85507|CA|9|Donjek||
+65.21509|45.43655|RU|9|Mezen||
+41.17159|107.95317|CN|9|Wujia||
+65.42872|142.69009|RU|9|Indigirka||
+16.21053|-90.46521|MX|9|Rio Salinas||
+68.59673|139.01786|RU|9|Selennyakh||
+-44.06550|171.28038|NZ|9|Orari||
+61.03687|143.09447|RU|9|Kukhtuy||
+45.71264|124.05520|CN|9|Tao’er||
+-0.88469|39.84976|KE|9|Tana||Jezioro Tana
+37.10113|67.78105|AF|9|Amu  Darya||
+-23.49465|-46.32677|BR|9|Tietê||
+23.42657|81.35486|IN|9|Son||
+52.44975|92.33938|RU|9|Verkhniy Yenisey||
+36.17813|-92.43715|US|9|White||
+47.88401|-73.61377|CA|9|St.-Maurice||
+47.98843|85.31624|KZ|9|Irtysh||
+7.43344|-9.46684|LR|9|St. Paul||
+46.84426|-105.14891|US|9|Yellowstone||Yellowstone
+57.45935|97.83480|RU|9|Chuna||
+34.28082|99.03595|CN|9|Huang||
+54.37319|40.61165|RU|9|Oka||
+6.93903|-60.42715|VE|9|Cuyuni||
+47.10196|-72.92336|CA|9|St.-Maurice||
+62.80071|-138.40137|CA|9|Yukon||
+-14.53184|-62.21451|BO|9|San Martin||
+61.27026|70.64197|RU|9|Ob||
+-3.27972|-42.10708|BR|9|Parnaíba||
+40.91033|108.85748|CN|9|Wujia||
+53.18783|39.12167|RU|9|Don||
+69.13445|124.13933|RU|9|Lena||
+18.74089|33.57255|SD|9|Nile||
+49.60887|42.03034|RU|9|Don||
+48.92665|12.50825|DE|9|Danube||
+44.82645|4.81288|FR|9|Rhône||
+-0.04383|110.10479|ID|9|Kapuas||
+-1.85923|16.52371|CG|9|Congo||
+59.73693|-123.92325|CA|9|Liard||
+8.12272|2.34608|BJ|9|Ouémé||
+23.30563|94.36469|MM|9|Chindwin||
+41.14071|-95.87020|US|9|Missouri||
+64.55381|120.00466|RU|9|Tyung||
+12.21798|9.58312|NG|9|Hadejia||
+-14.29582|27.27123|ZM|9|Kafue||
+-17.99447|-45.17515|BR|9|São  Francisco||
+48.21583|14.97930|AT|9|Danube||
+12.97109|-8.58381|ML|9|Baoulé||
+6.25215|21.98942|CF|9|Kotto||
+-42.09405|173.64834|NZ|9|Clarence||
+56.76565|35.56439|RU|9|Volga||
+61.27911|-119.66415|CA|9|Mackenzie||
+-50.12125|-69.14608|AR|9|Santa Cruz||
+66.56191|62.18836|RU|9|Usa||
+-4.15648|-66.55645|BR|9|Juruá||
+66.94822|-160.86386|US|9|Kobuk||
+66.34747|56.32762|RU|9|Pechora||
+2.42382|99.15218|ID|9|Asahan||
+37.55177|27.31865|TR|9|Byk Menderes||
+5.86606|33.81792|SS|9|Kangen||
+16.14053|101.61812|TH|9|Chi||
+59.38862|-125.61593|CA|9|Liard||
+57.55269|34.44641|RU|9|Msta||
+41.30273|79.49147|CN|9|Toxkan||
+43.26660|-73.60716|US|9|Hudson||
+48.26250|108.68465|MN|9|Kerulen||
+32.22506|45.97497|IQ|9|Gharraf Canal||
+64.20903|120.91992|RU|9|Tyung||
+29.18816|-89.09778|US|9|Mississippi||
+58.98573|112.84618|RU|9|Vitim||
+15.56627|-87.79945|HN|9|Ula||
+4.40201|-66.27270|VE|9|Ventuari||
+65.05420|77.89973|RU|9|Pur||
+51.16522|-78.83249|CA|9|Nottaway||
+62.51944|17.27921|SE|9|Indalsälven||
+8.57482|-61.93095|VE|9|Orinoco||
+69.09902|-154.39232|US|9|Colville||Colville Lake
+-10.83957|-53.13470|BR|9|Xingu||
+47.08023|18.90594|HU|9|Danube||
+31.35730|92.03691|CN|9|Salween||
+16.43753|94.97562|MM|9|Irrawaddy Delta||
+30.73593|106.09916|CN|9|Jialing||
+68.42525|22.66821|FI|9|Muonio||
+26.13964|90.33207|IN|9|Brahmaputra||
+-6.25076|-57.77312|BR|9|Tapajós||
+56.32658|161.43082|RU|9|Kamchatka||
+41.28453|-122.28820|US|9|Sacramento||
+45.40094|125.28885|CN|9|Sungari||
+53.97980|-123.61145|CA|9|Nechako||
+41.83742|23.15489|BG|9|Truma||
+45.05487|130.59237|CN|9|Muling||
+65.64133|163.58368|RU|9|Oloy||
+-3.77452|12.25958|CG|9|Kouilou||
+14.21521|-89.42301|SV|9|Lempa||
+10.35140|38.48233|ET|9|Blue Nile||
+35.29932|-95.21380|US|9|Canadian||
+-26.25982|-54.66484|PY|9|Paraná||
+49.88767|-90.93725|CA|9|English||
+61.73027|51.01561|RU|9|Vychegda||
+27.92875|83.48810|NP|9|Gandak||
+13.36545|-6.73934|ML|9|Niger||
+49.93086|-111.70582|CA|9|South Saskatchewan||
+57.22487|-71.66693|CA|9|Mlzes||
+53.20099|100.40156|RU|9|Oka||
+23.96089|96.28620|MM|9|Irrawaddy||
+64.94956|19.94709|SE|9|Skelleftelven||
+23.03145|103.33047|CN|9|Red||Upper Red Lake
+19.72102|103.99158|LA|9|Ca||
+32.24316|-93.48057|US|9|Red||Upper Red Lake
+54.69571|-86.15473|CA|9|Winisk||
+19.68196|98.91434|TH|9|Ping||
+57.88903|68.01651|RU|9|Tobol||
+-10.33430|-48.42107|BR|9|Tocantins||
+34.63008|-100.84965|US|9|Red||Upper Red Lake
+-28.56997|149.60051|AU|9|Barwon||
+51.37697|-87.05104|CA|9|Albany||
+36.27896|115.02483|CN|9|Zhang||
+67.96513|99.05893|RU|9|Kotuy||
+39.35589|112.62500|CN|9|Sanggan||
+55.61083|42.11119|RU|9|Oka||
+60.05883|35.57919|RU|9|Suda||
+58.65726|31.50038|RU|9|Volkhov||
+29.37915|87.93448|CN|9|Brahmaputra||
+12.27358|105.55220|KH|9|Mekong||
+21.85346|98.54956|MM|9|Nu||
+16.83655|-0.34068|ML|9|Niger||
+58.63401|102.71014|RU|9|Angara||
+62.69488|50.79005|RU|9|Vym||
+38.37870|39.86917|TR|9|Dicle||
+-41.88145|173.64494|NZ|9|Awatere||
+29.17506|104.97487|CN|9|Tuo||
+60.72599|97.52005|RU|9|Podkamennaya Tunguska||
+-0.90124|9.59473|GA|9|Ogooué||
+67.80676|27.75739|FI|9|Luirojoki||
+62.40276|-163.85302|US|9|Yukon||
+-11.34411|38.33303|MZ|9|Ruvuma||
+-13.39296|-59.01251|BR|9|Juruena||
+53.49332|63.88919|KZ|9|Tobol||
+7.20085|80.60856|LK|9|Mahaweli||
+-44.93374|-70.20534|AR|9|Chico||
+46.00462|-77.28750|CA|9|Ottawa||
+39.83737|-120.65875|US|9|Feather||
+18.31077|-100.59852|MX|9|Balsas||
+60.23547|-129.09019|CA|9|Liard||
+69.44861|109.01907|RU|9|Bol’shaya Kuonamka||
+25.23362|68.30713|PK|9|Indus||
+42.27033|-92.03272|US|9|Cedar||Cedar
+51.05740|71.77585|KZ|9|Esil||
+64.98854|25.53460|FI|9|Oulu||
+-5.43027|-67.55791|BR|9|Juruá||
+39.09245|-121.87230|US|9|Sacramento||
+52.53976|-122.46300|CA|9|Fraser||
+8.92693|-2.63098|GH|9|Black Volta||
+36.28006|-112.86014|US|9|Colorado||
+45.95731|25.23642|RO|9|Olt||
+30.93334|108.79598|CN|9|Yangtze||
+44.31225|-110.14795|US|9|Yellowstone||Yellowstone
+15.04817|105.85147|LA|9|Mekong||
+26.41648|99.14349|CN|9|Mekong||
+29.68622|106.90778|CN|9|Yangtze||
+24.31065|67.79798|PK|9|Indus||
+55.77630|99.51545|RU|9|Chuna||
+36.14203|79.88852|CN|9|Yurungkax||
+49.69861|18.07395|CZ|9|Oder||
+55.74365|74.36551|RU|9|Irtysh||
+53.76333|57.91466|RU|9|Belaya||
+52.18920|-70.96839|CA|9|Péribonka||
+-13.95911|131.19813|AU|9|Daly||
+58.17465|-94.47533|CA|9|Churchill||Jezioro Churchill
+35.04993|-114.63693|US|9|Colorado||
+39.20513|35.95204|TR|9|Kiz?lirmak||
+3.61933|32.01066|SS|9|Mountain Nile||
+20.05687|94.98806|MM|9|Irrawaddy||
+67.46843|64.63778|RU|9|Usa||
+65.16535|-152.04101|US|9|Yukon||
+-16.71173|-55.80569|BR|9|Itiquira||
+66.10553|78.26114|RU|9|Pur||
+18.43474|-100.73663|MX|9|Balsas||
+58.20308|68.22396|RU|9|Irtysh||
+-2.80246|-57.94061|BR|9|Amazonas||
+60.13419|121.17176|RU|9|Olëkma||
+20.98744|105.32577|VN|9|Black||Crno jezero
+59.21174|-73.16143|CA|9|Arnaud||
+64.30211|17.21988|SE|9|ngermanlven||
+45.36037|29.06774|UA|9|Bratul Chillia||
+34.25300|77.07672|IN|9|Indus||
+63.20545|-154.20600|US|9|N. Fork Kuskokwim||
+58.82705|121.53729|RU|9|Olëkma||
+61.13685|14.17482|SE|9|Dalälven||
+-3.41160|-76.33635|PE|9|Santiago||
+34.11919|74.74920|IN|9|Jhelum||
+41.84191|-78.30294|US|9|Allegheny||
+-4.77228|-78.28073|PE|9|Marañón||
+53.65635|-72.17843|CA|9|La Grande||
+33.39097|-79.81579|US|9|Santee||
+-14.78253|134.97091|AU|9|Roper||
+16.31306|76.53143|IN|9|Krishna||
+48.80056|-72.64068|CA|9|Saguenay||
+-8.86936|19.33289|AO|9|Kwilu||
+35.43963|-90.03203|US|9|Mississippi||
+-13.57602|133.22993|AU|9|Katherine||
+-0.84231|-62.90432|BR|9|Negro||
+46.63796|8.71235|CH|9|Rhein||
+31.30610|45.46770|IQ|9|Euphrates||
+37.43144|38.19693|TR|9|Firat||
+-8.03704|39.11203|TZ|9|Rufiji||
+50.26304|-94.50286|CA|9|English||
+55.41402|-104.00735|CA|9|Churchill||Jezioro Churchill
+72.59546|124.86014|RU|9|Olenekskaya Protoka||
+55.86213|65.69712|RU|9|Tobol||
+50.59768|-68.61621|CA|9|Manicouagan||Manicouagan
+61.26984|128.16352|RU|9|Lena||
+63.69828|16.84834|SE|9|ngermanlven||
+22.01020|100.80649|CN|9|Mekong||
+41.10668|15.65609|IT|9|Ofanto||
+23.40431|88.89576|BD|9|Ganges||
+17.96001|-102.17918|MX|9|Balsas||
+2.18537|22.14315|CD|9|Congo||
+28.40976|83.59478|NP|9|Gandak||
+56.72251|-63.59786|CA|9|Fraser||
+35.20204|-85.11928|US|9|Tennessee||
+49.03925|-117.35342|CA|9|Pend Orielle||
+18.91653|105.25942|VN|9|Ca||
+44.82192|-116.90104|US|9|Columbia||
+-13.61621|-50.77161|BR|9|Araguaia||
+45.96343|-91.90668|US|9|Namekagon||
+31.31306|45.19579|IQ|9|Atshan||

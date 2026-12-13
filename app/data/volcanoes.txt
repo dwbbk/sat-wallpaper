@@ -1,0 +1,786 @@
+40.22356|44.94987|AM|14|Azhdahak|
+39.73036|46.01933|AM|14|Tskhouk-Karckar|
+40.21780|44.94066|AM|14|Karmir|
+-26.83333|-66.98333|AR|14|Vicuña Pampa|
+-25.33333|-67.68333|AR|14|Cerro Tebenquicho|
+-25.24179|-66.88067|AR|14|Cerro Ratones|
+-34.16469|-69.83442|AR|14|Volcán Maipo|
+-33.42442|-69.79580|AR|14|Volcán Tupungatito|
+-33.78849|-69.89579|AR|14|Volcán San José|
+-25.17189|-68.51245|AR|14|Volcán del Azufre|
+-27.88720|-68.67980|AR|14|Volcan Parofes|
+-22.55733|-67.85276|BO|14|Volcán Putana|
+-20.94660|-68.47964|BO|14|Volcán Olca|
+-22.14874|-67.96774|BO|14|Volcán Linzor|
+-22.83333|-67.88333|BO|14|Volcán Licancábur|
+-22.84927|-67.83193|BO|14|Volcán Juriques|
+-1.46199|29.48571|CD|14|Volcan Visoke|
+-1.38629|29.58914|CD|14|Sabinio|
+-1.50548|29.44984|CD|14|Volcan Karisimbi|
+-1.51852|29.25398|CD|14|Volcan Nyiragongo|
+-1.41218|29.20270|CD|14|Volcan Nyamulagira|
+-1.46308|29.41844|CD|14|Volcan Mikeno|
+0.35717|29.36673|CD|14|Volcan Karibumba|
+-0.93000|29.33000|CD|14|May-Ya-Moto|
+-2.32000|28.75000|CD|14|Tshibinda|
+-24.39544|-68.24622|CL|14|Volcán Socompa|
+-30.48147|-70.26645|CL|14|El Volcán|
+-34.81682|-70.35323|CL|14|Volcán Tinguiririca|
+-17.72115|-69.77243|CL|14|Volcán Tacora|
+-23.36309|-67.68290|CL|14|Volcán Simba|
+-21.88810|-68.39071|CL|14|Volcán San Pedro|
+-21.87722|-68.36355|CL|14|Volcán San Pablo|
+-23.74381|-67.54007|CL|14|Volcán Puntas Negras|
+-24.19440|-68.05871|CL|14|Pular|
+-18.16355|-69.14237|CL|14|Cerro Parinacota|
+-41.10483|-72.49638|CL|14|Volcán Osorno|
+-21.30222|-68.17917|CL|14|Volcán Ollagüe|
+-24.71958|-68.53708|CL|14|Cerro Llullaillaco|
+-19.15639|-68.83433|CL|14|Volcán Isluga|
+-34.07272|-69.94388|CL|14|Nevado de Argüelles|
+-42.83620|-72.65018|CL|14|Volcán Chaitén|
+-42.36333|-72.57472|CL|14|Volcán Huaqui|
+-42.77750|-72.43750|CL|14|Volcán Michinmahuida|
+-27.12293|-109.28601|CL|14|Rano Kau|
+-41.88443|-72.58914|CL|14|Volcán Apagado|
+-27.18632|-109.43524|CL|14|Rano Raraku|
+-49.02105|-73.50126|CL|14|Volcán Lautaro|
+-35.24015|-70.56776|CL|14|Planchón-Peteroa|
+-40.77493|-72.15637|CL|14|Volcán Casablanca|
+-45.90279|-72.91850|CL|14|Volcán Hudson|
+-50.33252|-73.74972|CL|14|Volcán Aguilera|
+4.21734|9.17273|CM|14|Cameroon Mountain|
+5.02200|9.84200|CM|14|Mont Manengouba|
+2.10877|-76.59067|CO|14|Volcán Sotará|
+1.22204|-77.35882|CO|14|Volcán Galeras|
+0.95617|-77.88618|CO|14|Nevado de Cumbal|
+0.81691|-77.93693|CO|14|Chiles|
+1.08531|-77.71862|CO|14|Volcán Azufral|
+8.86091|-76.41810|CO|14|Volcán de Lodo|
+4.88868|-75.31604|CO|14|Nevado Del Ruiz Volcano|
+10.02329|-83.76397|CR|14|Volcán Turrialba|
+10.67104|-85.01259|CR|14|Volcán Tenorio|
+10.81048|-85.31714|CR|14|Volcán Santa María|
+10.82683|-85.32658|CR|14|Volcán Rincón de la Vieja|
+10.26933|-84.36052|CR|14|Volcán Porvenir|
+10.19701|-84.22896|CR|14|Volcán Poás|
+10.29933|-84.36363|CR|14|Volcán Platanar|
+10.98067|-85.47376|CR|14|Volcán Orosí|
+10.74711|-85.15134|CR|14|Volcán Miravalles|
+9.98239|-83.84959|CR|14|Volcán Irazú|
+10.25455|-84.22717|CR|14|Cerro Congo|
+10.44272|-84.68845|CR|14|Cerro Chato|
+10.13389|-84.10532|CR|14|Volcán Barva|
+10.46215|-84.70322|CR|14|Arenal Volcano|
+16.82559|-24.87436|CV|14|Viana|
+17.06216|-24.99364|CV|14|Morro do Tubarão|
+47.76667|8.81667|DE|14|Hohentwiel|
+12.46463|42.39623|DJ|14|Musa Ālī Terara|
+11.61056|42.47583|DJ|14|Ardoukôba|
+0.01954|-91.34373|EC|14|Volcán Wolf|
+-1.46694|-78.44166|EC|14|Tungurahua|
+-0.54119|-77.62744|EC|14|Volcán Sumaco|
+-0.81871|-91.12729|EC|14|Volcán Sierra Negra|
+-2.00511|-78.34059|EC|14|Sangay|
+-0.67556|-77.67000|EC|14|Volcán Reventador|
+-0.17082|-78.61263|EC|14|Pichincha Volcano|
+-0.37145|-91.53937|EC|14|Volcán La Cumbre|
+-0.26269|-78.41944|EC|14|Cerro Ilaló|
+-0.19009|-91.29320|EC|14|Volcán Darwin|
+-0.68056|-78.43777|EC|14|Cotopaxi|
+-1.46952|-78.81686|EC|14|Chimborazo|
+0.02900|-77.98600|EC|14|Cayambe|
+-0.92700|-91.39224|EC|14|Volcán Cerro Azul|
+-0.48477|-78.14173|EC|14|Antisana|
+-1.66667|-78.41667|EC|14|Altar|
+-0.42434|-91.12087|EC|14|Volcán Alcedo|
+-1.46667|-78.42444|EC|14|Volcán Tungurahua|
+0.03485|-78.46543|EC|14|Pululagua|
+0.33109|-90.46937|EC|14|Marchena Volcano|
+0.36824|-78.34217|EC|14|Chachimbiro|
+-0.01597|-91.54976|EC|14|Volcán Ecuador|
+13.78733|41.23947|ER|14|Daghil Liddola|
+14.99293|39.82732|ER|14|Fafah Le|
+14.96548|39.80993|ER|14|Kara Allumta|
+14.93587|39.82544|ER|14|Darkot|
+14.92854|39.88720|ER|14|Lubak Garo|
+14.93258|39.90986|ER|14|Audili|
+14.91181|39.90130|ER|14|Ambano|
+14.98273|39.88602|ER|14|Gobbay Garo|
+14.90829|39.89345|ER|14|Gaba Haben|
+14.90341|39.90396|ER|14|Fafah Le|
+15.07270|39.75644|ER|14|Dola|
+12.38300|42.20000|ER|14|Manda Inakir|
+13.36837|41.69689|ER|14|Nabro Volcano|
+28.27273|-16.64264|ES|14|Pico de Teide|
+28.65000|-17.88333|ES|14|Volcán Tacande|
+28.25000|-16.51667|ES|14|Montaña Siete Fuentes|
+28.29366|-16.79002|ES|14|Montañas Negras|
+28.28333|-16.73333|ES|14|Montaña El Chinyero|
+42.18792|2.48849|ES|14|Volcà de Montsacopa|
+42.19206|2.49506|ES|14|Volcà de la Garrinada|
+42.17940|2.47733|ES|14|Volcà de Montolivet|
+42.14201|2.54139|ES|14|Volcà de Santa Margarida|
+42.15398|2.53606|ES|14|Volcà del Croscat|
+42.14417|2.52771|ES|14|Volcà del Puig de la Costa|
+42.13547|2.53508|ES|14|Volcà del Torrent|
+42.15567|2.54711|ES|14|Volcà del Puig de Martinyà|
+42.13998|2.55533|ES|14|Volcà de Rocanegra|
+42.13521|2.55800|ES|14|Volcà del Puig Subià|
+42.13798|2.56582|ES|14|Volcà de Can Simó|
+42.14896|2.47334|ES|14|Volcà del Racó|
+42.18220|2.50325|ES|14|Volcà de les Bisaroques|
+42.20474|2.52025|ES|14|Volcà d'Aiguanegra|
+28.99181|-13.69193|ES|14|Volcán El Cuervo|
+28.98459|-13.67182|ES|14|La Geria|
+29.00661|-13.67892|ES|14|Montaña Colorada|
+28.47168|-17.85193|ES|14|Teneguía|
+28.70034|-13.91847|ES|14|Calderon Hondo|
+28.48436|-17.84928|ES|14|Volcan San Antonio|
+8.55000|38.86667|ET|14|Mount Zuqualla|
+13.71770|41.15211|ET|14|Vertaddaba|
+12.89079|40.57355|ET|14|Alayta|
+12.00607|40.81806|ET|14|Otalē Isate Gemora|
+8.08333|38.38333|ET|14|Mendīfa Isate Gemora YeFelek’ebet|
+3.90000|38.21667|ET|14|Magado|
+10.58610|41.04250|ET|14|Mount Yangudi|
+11.88514|41.21067|ET|14|Kurub Terara|
+13.60672|40.66153|ET|14|Irta’ālē Isate Gemora YeFelek’ebet Gudgwad|
+13.66667|40.26667|ET|14|Gabuli|
+11.08409|41.26120|ET|14|Gabillema|
+8.97500|39.93333|ET|14|Fentalē Isate Gemora|
+12.56484|40.82181|ET|14|Egreri|
+9.34440|40.13194|ET|14|Dofen Terara|
+11.28724|41.63811|ET|14|Dama Ali|
+11.75233|41.44363|ET|14|Manda Gargori|
+13.10000|41.60000|ET|14|Asavyo|
+13.96667|40.13333|ET|14|Chebrit Ale|
+8.26667|39.03333|ET|14|Bora-Bericcio|
+13.82500|40.50800|ET|14|Alu|
+8.95000|39.75000|ET|14|Beru Isate Gemora YeFelek’ebet Gudgwad|
+10.08385|40.70422|ET|14|Āyelu Terara|
+11.24528|41.54402|ET|14|Āsmara Terara|
+13.18272|41.73043|ET|14|Asdaga|
+13.50908|40.63160|ET|14|Āmaytolī Terara|
+13.76667|40.23333|ET|14|Alu|
+13.08889|40.85348|ET|14|Āfrēra Terara|
+8.05000|38.35000|ET|14|Butajiri-Silti|
+7.42306|35.43444|ET|14|Tepi|
+8.55800|39.47500|ET|14|Boset-Bericha|
+8.15861|39.13667|ET|14|Tullu Moje|
+7.76600|38.78200|ET|14|Alutu|
+8.35554|39.18034|ET|14|Gedamsa|
+7.95000|38.93300|ET|14|Zway oriental|
+13.30000|40.98000|ET|14|Borawli|
+6.71100|38.08450|ET|14|Chiracha|
+12.60000|40.48000|ET|14|Dabbahu Volcano|
+12.37850|40.06500|ET|14|Dabbayra|
+13.79200|40.55000|ET|14|Dalaffilla|
+14.24000|40.30000|ET|14|Dallol|
+13.97444|40.41000|ET|14|Gada Ale|
+11.73300|40.25000|ET|14|Groppo|
+13.51000|40.72250|ET|14|Hayli Gubbi|
+9.78300|40.33000|ET|14|Hertali|
+5.10028|35.88389|ET|14|Korath|
+9.57000|40.28000|ET|14|Liado|
+13.01250|40.18444|ET|14|Ma Alalta|
+12.17056|40.81444|ET|14|Manda Hararo|
+13.10306|41.16194|ET|14|Mat Ala|
+8.43300|39.35000|ET|14|Sodore|
+13.18111|41.72750|ET|14|Sork Ale|
+13.28400|41.06400|ET|14|Tat Ali|
+5.93300|37.56700|ET|14|Tosa Sucha|
+44.71021|4.34170|FR|14|Coupe d'Aizac|
+36.36418|25.37388|GR|14|Kokkinópetra|
+36.40444|25.39603|GR|14|Thólos Naftílos|
+14.73996|-91.45001|GT|14|Pico de Zunil|
+14.61780|-91.18712|GT|14|Volcán Tolimán|
+14.15389|-90.40250|GT|14|Volcán Tecuamburro|
+15.03330|-91.90000|GT|14|Volcán Tajumulco|
+14.43664|-89.90505|GT|14|Volcán Tahual|
+14.39890|-89.77910|GT|14|Volcán Suchitán|
+14.81505|-91.61739|GT|14|Volcán Siete Orejas|
+14.71180|-91.47921|GT|14|Volcán Santo Tomás|
+14.74323|-91.57018|GT|14|Volcán Santiaguito|
+14.75709|-91.55171|GT|14|Volcán Santa María|
+14.65583|-91.26583|GT|14|Volcán San Pedro|
+14.64269|-89.37282|GT|14|Volcán de Quezaltepeque|
+14.38206|-90.60154|GT|14|Volcán de Pacaya|
+14.03023|-90.09491|GT|14|Volcán Moyuta|
+14.55000|-89.75000|GT|14|Volcán Monterrico|
+14.21194|-89.72667|GT|14|Volcán Las Víboras|
+14.45000|-90.58333|GT|14|Cerro La Montaña|
+14.81719|-91.71690|GT|14|Volcán Lacandón|
+14.33962|-90.27043|GT|14|Volcán Jumaytepeque|
+14.69420|-89.99250|GT|14|Volcán Jumay|
+14.42408|-89.68334|GT|14|Volcán Ixtepeque|
+14.55996|-89.64441|GT|14|Volcán de Ipala|
+14.47461|-90.88096|GT|14|Volcán de Fuego|
+14.30000|-90.00000|GT|14|Cerro de las Flores|
+14.29861|-89.87839|GT|14|Volcán Culma|
+14.17111|-90.27778|GT|14|Volcán Cruz Quemada|
+14.79000|-91.65500|GT|14|Volcán Chiquibal|
+14.39144|-90.60759|GT|14|Cerro Chino|
+14.79976|-91.51877|GT|14|Volcán Cerro Quemado|
+14.58331|-91.18666|GT|14|Volcán Atitlán|
+14.30678|-89.99613|GT|14|Volcán Amayo|
+14.48407|-90.03848|GT|14|Volcán Alzatate|
+14.46523|-90.74274|GT|14|Volcán de Agua|
+14.50070|-90.87567|GT|14|Volcán de Acatenango|
+14.90135|-91.42479|GT|14|Volcán Coxliquel|
+14.83333|-88.38333|HN|14|Volcán Joconal|
+15.16667|-86.70000|HN|14|Volcán Gacho|
+14.25000|-88.78333|HN|14|Volcán El Nuco|
+14.98333|-84.93333|HN|14|Volcán Asang-Busna|
+0.68220|99.54070|ID|14|Sarik Merapi|
+-6.75806|107.61167|ID|14|Gunung Tangkubanperahu|
+-8.24655|117.95863|ID|14|Gunung Tambora|
+-7.24139|109.21444|ID|14|Gunung Slamet|
+-8.63770|120.53050|ID|14|Poco Ranaka|
+-7.54161|110.44624|ID|14|Gunung Merapi|
+-6.10166|105.42328|ID|14|Krakatoa|
+-7.93500|112.31250|ID|14|Gunung Kelud|
+-7.26500|108.06750|ID|14|Gunung Galunggung|
+3.68250|125.45500|ID|14|Gunung Awu|
+-8.34250|115.50500|ID|14|Gunung Agung|
+-7.21528|109.89944|ID|14|Gunung Kawahsikidang|
+-8.53220|123.57330|ID|14|Ile Adowajo|
+-0.16758|121.60522|ID|14|Gunung Colo|
+0.66780|99.54770|ID|14|Sorik Merapi na Menek|
+0.80895|127.33296|ID|14|Mount Gamalama|
+-0.16235|121.60299|ID|14|Colo|
+-7.79085|123.58497|ID|14|Batu Tara|
+-6.10297|105.42171|ID|14|Anak Krakatau|
+12.28391|93.86205|IN|14|Barren Island|
+36.61450|47.20170|IR|14|Kūh-e Zendān-e Soleymān|
+36.58030|47.01340|IR|14|Kūh-e Zendān|
+64.89444|-17.24981|IS|14|Trölladyngja|
+64.07033|-18.23660|IS|14|Laki|
+63.98921|-19.67102|IS|14|Hekla|
+64.63502|-17.52793|IS|14|Bardarbunga|
+64.40886|-20.75059|IS|14|Skjaldbreiður|
+63.42932|-20.26085|IS|14|Helgafell|
+63.43263|-20.25038|IS|14|Eldfell|
+63.63135|-19.63255|IS|14|Eyjafjallajokull|
+64.41562|-17.31857|IS|14|Grimsvotn|
+63.87274|-22.39582|IS|14|Sundhnúkur|
+63.86038|-22.57661|IS|14|Sandfellshæð|
+63.88082|-22.54026|IS|14|Lágafell|
+63.84895|-22.55145|IS|14|Rauðhóll|
+63.84485|-22.56119|IS|14|Bíldarhóll|
+38.40417|14.96570|IT|14|Gran Cratere|
+37.75029|14.99466|IT|14|Monte Etna|
+40.82261|14.42920|IT|14|Vesuvius|
+41.28333|13.96667|IT|14|Roccamonfina|
+40.83313|14.08409|IT|14|Monte Nuovo|
+40.82758|14.13940|IT|14|La Solfatara|
+40.73039|13.89561|IT|14|Monte Epomeo|
+40.85829|14.19223|IT|14|Camaldoli|
+40.85000|14.11667|IT|14|Monte Barbaro|
+38.79119|15.21400|IT|14|Stromboli|
+40.84568|14.14992|IT|14|Agnano|
+38.40420|14.96156|IT|14|Vulcano della Fossa|
+41.72957|12.70273|IT|14|Colli Albani|
+36.66864|138.52609|JP|14|Yokote Yama|
+36.55488|139.15213|JP|14|Suzuga Take|
+36.47581|138.90032|JP|14|Sōma Yama|
+36.64520|138.52823|JP|14|Shirane San|
+29.63929|129.71727|JP|14|On-take|
+31.25604|130.51669|JP|14|Ōno Dake|
+32.88503|131.15068|JP|14|Neko Dake|
+36.76800|139.48741|JP|14|Nantai San|
+34.72736|139.39479|JP|14|Mihara Yama|
+36.56081|139.19342|JP|14|Kurobi San|
+31.18005|130.52849|JP|14|Kaimon Dake|
+36.96170|139.28810|JP|14|Hiuchiga Take|
+36.47742|138.87816|JP|14|Haruna Fuji|
+35.36070|138.72773|JP|14|Fujiyama|
+32.88391|131.09659|JP|14|Aso-san|
+36.55000|139.18333|JP|14|Akagi San|
+24.75060|141.28948|JP|14|Mount Suribachi|
+42.53333|140.86667|JP|14|Shōwa-shin-zan|
+42.06528|140.67972|JP|14|Komaga-dake|
+43.57450|144.55530|JP|14|Kamuinupuri|
+40.65605|140.30270|JP|14|Iwaki San|
+43.37413|144.00639|JP|14|Akan Fuji|
+32.90532|131.04346|JP|14|Komezuka|
+35.22445|139.02520|JP|14|Hakone Komagatake|
+36.40591|138.48855|JP|14|Kurofu Yama|
+36.69047|138.51381|JP|14|Hachi Yama|
+36.69999|138.51273|JP|14|Shiga Yama|
+36.47740|138.85088|JP|14|Kamonga Take|
+36.48810|138.86291|JP|14|Bingushi Yama|
+36.48922|138.87456|JP|14|Eboshiga Dake|
+36.48153|138.90403|JP|14|Futatsu Dake|
+36.48169|138.93000|JP|14|Asama Yama|
+36.46113|138.90567|JP|14|Takanosu Yama|
+36.46092|138.88061|JP|14|Mitsumine San|
+36.62494|138.53772|JP|14|Motoshirane San|
+36.40138|138.51780|JP|14|Maekake Yama|
+36.55166|139.19395|JP|14|Komaga Take|
+32.45306|139.76782|JP|14|Maru Yama|
+33.12531|139.68835|JP|14|Taihei Zan|
+29.45183|129.61062|JP|14|Biroyama|
+29.46165|129.60590|JP|14|Nakadake|
+32.86025|131.05668|JP|14|Okamado Yama|
+32.90901|131.02728|JP|14|Jano’o|
+32.90184|131.06569|JP|14|Ōjō Dake|
+32.89136|131.09228|JP|14|Narao Dake|
+41.50993|139.36711|JP|14|Era Dake|
+4.08300|37.41700|KE|14|Dukana|
+-11.76028|43.35306|KM|14|Karthala|
+33.35951|126.53267|KR|14|Hallasan|
+48.30535|99.79191|MN|14|Horgo Uul|
+20.54559|144.89280|MP|14|Active Stratovolcano|
+19.69420|145.40420|MP|14|Asuncion Stratovolcano - Fumarolic Activities|
+18.76760|145.67330|MP|14|Agrihan Stratovolcano - Fumarolic Activity|
+18.77847|145.67159|MP|14|New Agrihan Somma Volcano - Fumarolic Activity|
+18.14614|145.77175|MP|14|Eastern Volcanic Maar|
+18.15262|145.77338|MP|14|Eastern Maar North Rim|
+18.14326|145.76752|MP|14|Eastern Maar West Rim|
+18.14332|145.77857|MP|14|Eastern Maar East Rim and Mount Pagan Slope|
+18.13741|145.77291|MP|14|Eastern Maar South Rim|
+18.14100|145.78940|MP|14|Active Stratovolcano Mount Pagan|
+18.14137|145.76343|MP|14|Western Volcanic Maar|
+18.09340|145.75416|MP|14|Oldest Central Volcano - Eroded Fragment|
+18.07290|145.72610|MP|14|South Pagan Post-Caldera Volcanoes Group|
+17.60200|145.83690|MP|14|Alamagan Stratovolcano - Permanent Geothermic Activity|
+17.29982|145.84200|MP|14|South Guguan Extinct Stratovolcano|
+17.31280|145.83900|MP|14|Dormant North Guguan Volcano|
+16.89530|145.85450|MP|14|Zealandia Dormant Stratovolcano - Geothermal Activity|
+16.69880|145.78020|MP|14|Dormant Sarigan Stratovolcano|
+16.70030|145.78070|MP|14|Peak Plateau North|
+16.35500|145.65620|MP|14|Active Anatahan Stratovolcano|
+18.14083|145.78767|MP|14|vulcano Pagan|
+16.71052|-62.17772|MS|14|Soufriere Hills Volcano|
+-20.31794|57.51151|MU|14|Trou aux Cerfs Volcano|
+19.31821|-99.03166|MX|14|Volcán Xaltepec|
+19.10833|-99.75833|MX|14|Volcán Nevado de Toluca|
+19.22396|-99.03006|MX|14|Volcán Teuhtli|
+15.11670|-92.10000|MX|14|Volcán Tacaná|
+18.55772|-95.20079|MX|14|Volcán San Martín|
+19.15132|-99.21703|MX|14|Volcán Pelado|
+19.17544|-99.18036|MX|14|Volcán Oyameyo|
+19.04854|-99.05973|MX|14|Volcán Oclayuca|
+19.16644|-99.38057|MX|14|Volcán Negro|
+18.50000|-95.16667|MX|14|Volcanes de Los Tuxtlas|
+19.13230|-99.28035|MX|14|Volcán Tuxtepec|
+19.73844|-99.75804|MX|14|Cerro Jocotitlán|
+19.17788|-98.64122|MX|14|Iztaccihuatl|
+17.36125|-93.23008|MX|14|Volcan El Chichonal|
+19.15516|-99.10799|MX|14|Volcán Cuautzin|
+19.49435|-97.14807|MX|14|Cerro Cofre de Perote|
+19.09036|-99.13556|MX|14|Volcán Chichinautzin|
+19.20710|-99.25808|MX|14|Ajusco|
+19.11921|-99.16552|MX|14|Volcán Acopiaxco|
+19.23330|-98.03330|MX|14|Volcán La Malinche|
+19.11772|-99.82898|MX|14|Volcán Gordo|
+19.03618|-99.46301|MX|14|Volcán El Tezontle|
+19.08799|-99.48232|MX|14|Volcán Holotepec|
+19.16297|-99.32573|MX|14|Volcán El Muñeco|
+19.09459|-99.26779|MX|14|Volcán los Cardos|
+19.10519|-99.25676|MX|14|Volcán Raices|
+19.09739|-99.22487|MX|14|Volcán Tesoyo|
+19.09191|-99.18287|MX|14|Volcán El Palomito|
+19.06165|-99.03452|MX|14|Volcán Ololica|
+19.08516|-99.02893|MX|14|Volcán Ocotécatl|
+19.06288|-99.10642|MX|14|Volcán Suchiooc Grande|
+19.10975|-99.03400|MX|14|Volcán Tlaloc|
+29.60361|-109.52389|MX|14|Cerro Blanco|
+29.08813|-113.51550|MX|14|Volcán Coronado|
+32.41916|-115.30599|MX|14|Volcán Cerro Prieto|
+20.78741|-103.84586|MX|14|Volcan de Tequila|
+21.26667|-104.70000|MX|14|Volcan Tepetiltic|
+19.69250|-103.78535|MX|14|Volcán Telcampana|
+21.47287|-104.97382|MX|14|Volcán San Juan|
+21.44428|-104.73238|MX|14|Volcán Sangangüey|
+19.49317|-102.25130|MX|14|Volcán Parícutin|
+21.53297|-104.72833|MX|14|Volcán Las Navajas|
+21.05084|-104.41066|MX|14|Cerro El Molcajete|
+21.36460|-104.78154|MX|14|Volcán Media Luna|
+30.54882|-116.00842|MX|14|Volcán Media Luna|
+27.47042|-112.59208|MX|14|Volcán Las Tres Vírgenes|
+19.20000|-101.63333|MX|14|Volcán de Jorullo|
+18.79312|-110.97450|MX|14|Volcán Everman|
+19.48599|-102.05211|MX|14|Cerro Copitiro|
+31.91722|-113.30111|MX|14|Cerro Colorado|
+21.12472|-104.50856|MX|14|Volcán El Ceboruco|
+19.29616|-110.82016|MX|14|Volcán Bárcena|
+27.50625|-112.58124|MX|14|Volcán Azufre|
+31.97583|-113.62667|MX|14|Volcán Verdugo|
+31.96278|-113.61250|MX|14|Volcán el Trébol|
+31.97167|-113.57444|MX|14|Volcán la Tinajita|
+31.94028|-113.56889|MX|14|Volcán Romo|
+31.98361|-113.44583|MX|14|Volcán los Vidrios|
+31.84694|-113.39028|MX|14|Volcán el Elegante|
+31.98889|-113.76972|MX|14|Volcán la Jarapena|
+31.99333|-113.67167|MX|14|Cerro la Pastora|
+31.75667|-113.68361|MX|14|Volcán la Luna|
+30.48644|-116.01991|MX|14|Volcán Riveroll|
+30.44552|-115.97359|MX|14|Volcán Ceniza|
+30.44175|-116.02719|MX|14|Volcán Sudoeste|
+30.22558|-114.65563|MX|14|Volcán Prieto|
+27.51444|-112.57222|MX|14|Volcán Viejo|
+27.50886|-112.34950|MX|14|Volcán La Virgen|
+19.98951|-98.45707|MX|14|Volcán La Paila|
+19.97114|-98.40512|MX|14|Volcán Seco|
+19.97300|-98.39865|MX|14|Volcán El Agua|
+19.94703|-98.36126|MX|14|Volcan Coatzetzengo|
+19.22142|-97.54580|MX|14|Volcan Jalapasquillo|
+19.22365|-97.42995|MX|14|Volcan Jalapasquillo|
+24.41627|-104.53756|MX|14|Volcan La Breña|
+24.42055|-104.53218|MX|14|Volcan El Jagüey|
+19.16922|-101.52052|MX|14|Cerro La Tinaja|
+21.47747|-104.78342|MX|14|Volcán El Molcajete|
+24.05021|-104.29095|MX|14|Volcán El Tepalcate|
+24.13043|-104.08444|MX|14|Volcán El Tezontle|
+19.49577|-102.24824|MX|14|Volcán Sapicho|
+19.45579|-102.20503|MX|14|Cerro La Perita|
+19.42599|-102.23995|MX|14|Cerro El Llahuacuaro|
+19.36450|-102.29684|MX|14|Cerro La Alberca|
+19.30333|-102.30198|MX|14|Cerro El Costillón|
+19.31014|-102.29017|MX|14|Cerro El Chupadero|
+19.27184|-102.33270|MX|14|Cerro El Cohetero|
+19.28677|-102.28249|MX|14|Cerro de Afuera|
+19.39246|-102.07731|MX|14|Cerro Jicalmi|
+19.43576|-102.17683|MX|14|Cerro Ciricuti|
+19.43874|-102.15572|MX|14|Cerro El Rosario|
+19.42476|-102.16873|MX|14|Cerro El Colorado|
+19.41478|-102.10570|MX|14|Cerro Chino|
+19.46379|-102.12924|MX|14|Cerro Las Varas|
+19.45045|-102.11325|MX|14|Cerro El Jabalí|
+19.45112|-102.10263|MX|14|Cerro Sapién|
+19.46484|-102.17276|MX|14|Cerro Tumbiscatillo|
+19.47034|-102.18391|MX|14|Cerro Pario|
+19.47546|-102.03624|MX|14|Cerro El Puerto|
+19.47328|-102.04223|MX|14|Cerro El Cajete|
+19.25043|-102.18607|MX|14|Cerro Las Vueltas|
+19.44439|-102.19753|MX|14|Cerro Estiladero|
+19.12973|-102.15347|MX|14|Cerro La Batea|
+18.78278|-103.70500|MX|14|Cerro Escalerilla|
+18.53055|-103.50926|MX|14|Cerro Mancira|
+19.05875|-99.44106|MX|14|Volcán Tepetzingo|
+19.09476|-99.47784|MX|14|Volcán Tres Cruces|
+19.09894|-99.45736|MX|14|Volcán Tuxtepec|
+19.16596|-99.42129|MX|14|Volcán Cuautl|
+19.19369|-99.44324|MX|14|Volcánes Cuates|
+19.21736|-99.44524|MX|14|Volcán El Quilotzi|
+19.24357|-99.41436|MX|14|Volcán Texontepec|
+19.24718|-99.38012|MX|14|Volcán Emerenciano|
+19.21772|-99.40094|MX|14|Volcán Tehualtepec|
+19.19660|-99.37651|MX|14|Volcán Teconto|
+19.18058|-99.37588|MX|14|Volcán La Silva|
+19.16985|-99.38896|MX|14|Volcán Tomasquillo|
+19.16563|-99.44715|MX|14|Volcán Santa de Mezapa|
+19.20945|-99.31359|MX|14|Volcán Jumento|
+19.10697|-99.30290|MX|14|Volcán Chalchihuites|
+19.05374|-99.25989|MX|14|Volcán Tezontle|
+19.10466|-99.24603|MX|14|Volcán Cajete|
+19.15289|-99.23096|MX|14|Volcán Texoxocol|
+19.24503|-99.22742|MX|14|Volcán Xictontle|
+19.24743|-99.22200|MX|14|Volcán Xictle|
+19.24089|-99.21235|MX|14|Volcán Cuatzontle|
+19.22323|-99.21819|MX|14|Volcán Man Nal|
+19.08929|-99.18245|MX|14|Volcán El Caballito|
+19.08986|-99.17777|MX|14|Volcán Manteca|
+19.06159|-99.12615|MX|14|Volcán Quimixtepec|
+19.08969|-99.16880|MX|14|Volcán El Hoyo|
+19.13878|-99.12808|MX|14|Volcán Tetzacoatl|
+19.16211|-99.15032|MX|14|Volcán Toxtepec|
+19.22115|-99.17935|MX|14|Volcán Yololica|
+19.20455|-99.11548|MX|14|Volcán Zompole|
+19.13515|-99.11667|MX|14|Volcán Tulmiac|
+19.11820|-99.11933|MX|14|Volcán Piripitillo|
+19.12153|-99.10068|MX|14|Volcán Tuxtepec|
+19.11209|-99.09193|MX|14|Volcán San Bartolo|
+19.10756|-99.10738|MX|14|Volcán La Comalera|
+19.07601|-99.09772|MX|14|Volcán Yecahuazac|
+19.06436|-99.11871|MX|14|Volcanes los Otates|
+19.07822|-99.04183|MX|14|Volcán Pajonal|
+19.14162|-99.06828|MX|14|Volcán Ocusacayo|
+19.20447|-99.09374|MX|14|Volcán Tioca|
+19.14575|-99.00688|MX|14|Volcán Xistune|
+19.16253|-99.00444|MX|14|Volcán San Miguel|
+19.16436|-99.25643|MX|14|Volcán Malacatepetl|
+18.97280|-101.71772|MX|14|Volcán El Jorullo|
+19.40955|-100.48456|MX|14|Cerro Volcán el Molcajete|
+18.85245|-100.12782|MX|14|Volcán Gordo|
+18.84993|-100.09933|MX|14|Volcán La Tinaja|
+16.66518|-92.59515|MX|14|Cerro Subida El Caracol|
+18.92846|-99.94650|MX|14|Volcán El Molcajete|
+16.48941|-92.40866|MX|14|Itzhuitz|
+17.40349|-97.60713|MX|14|Cerro Volado|
+19.51504|-103.95402|MX|14|Cerro Grande|
+19.74000|-103.79604|MX|14|Volcán El Comal Chico|
+19.65145|-103.75707|MX|14|Volcán La Erita|
+19.62724|-103.74956|MX|14|Volcán San Isidro|
+19.76083|-102.07045|MX|14|Cerro Antzitacuaro|
+19.76276|-102.06248|MX|14|Cerro Huahuarua|
+19.76297|-102.05782|MX|14|Cerro Catzicapacuaritiro|
+19.80173|-102.00819|MX|14|Cerro Ordáz|
+19.77231|-102.02245|MX|14|Cerro los Pozos|
+19.77357|-102.00898|MX|14|Cerro El Derrumbadero|
+19.77112|-102.03154|MX|14|Cerro Las Yerbas|
+19.77722|-102.55460|MX|14|Volcán El Comalito|
+19.74753|-101.66199|MX|14|Volcán Mazcuta|
+19.72535|-101.57322|MX|14|Volcán Gacho|
+19.50995|-101.64364|MX|14|Volcán El Estribo|
+19.51952|-101.43110|MX|14|Volcán San Isidro|
+19.61790|-101.47329|MX|14|Volcán Rancho Seco|
+19.67305|-101.43359|MX|14|Volcán El Melón|
+19.71200|-101.43509|MX|14|Volcán La Mina|
+19.74777|-101.50672|MX|14|Volcán La Alberquilla|
+19.71980|-101.49284|MX|14|Volcán Hueco|
+19.74686|-101.43138|MX|14|Volcán Sajo|
+19.74565|-101.36332|MX|14|Volcán El Molcajete|
+19.73580|-101.36817|MX|14|Volcán El Malacate|
+19.10490|-98.91588|MX|14|Cohuazalo|
+19.09995|-98.90687|MX|14|Tlapexcua|
+19.09825|-98.91971|MX|14|Volcán Ahuazatepel|
+19.10959|-98.89369|MX|14|Volcán Atlalcorra|
+19.08403|-98.93145|MX|14|Volcán Moyocalco|
+19.08407|-98.93733|MX|14|Huehuelcón|
+19.08334|-98.94677|MX|14|Volcán Huehuel|
+19.07163|-98.90811|MX|14|Volcán Ocoxusco|
+19.05773|-98.88987|MX|14|Zoyazal|
+19.04983|-98.88412|MX|14|Huipilo|
+19.02320|-98.91269|MX|14|Volcán del Aire|
+19.09275|-98.85966|MX|14|Volcán Cuatepel|
+19.09230|-98.85447|MX|14|Aholo|
+19.10918|-98.87554|MX|14|Volcán Amoloc|
+19.33819|-98.96440|MX|14|La Caldera|
+19.32523|-98.99969|MX|14|Volcán Guadalupe|
+19.23420|-98.08406|MX|14|Atitlán|
+18.97847|-97.37510|MX|14|Xalapasco|
+19.31587|-99.05316|MX|14|Volcán Yuhualixqui|
+19.37856|-99.02953|MX|14|Cerro del Peñón|
+30.48750|-116.11443|MX|14|Volcán San Martín|
+12.60590|-86.84226|NI|14|Volcán Telica|
+12.54595|-86.76435|NI|14|Volcán Santa Clara|
+12.60664|-86.82106|NI|14|Volcán San Jacinto|
+12.70264|-87.00588|NI|14|Volcán San Cristóbal|
+12.55000|-86.75000|NI|14|Volcán Rota|
+12.42470|-86.53850|NI|14|Volcán Momotombo|
+11.83446|-85.97831|NI|14|Volcán Mombacho|
+11.98522|-86.16073|NI|14|Volcán Masaya|
+11.44554|-85.51577|NI|14|Volcán Maderas|
+12.49601|-86.68839|NI|14|Volcán Las Pilas|
+12.48894|-86.66882|NI|14|Volcán del Hoyo|
+12.97095|-87.57650|NI|14|Volcán Cosigüina|
+11.53831|-85.62178|NI|14|Volcán Concepción|
+12.70337|-87.04359|NI|14|Volcán Chonco|
+12.23259|-86.29551|NI|14|Volcán Chiltepe|
+12.50774|-86.70220|NI|14|Volcán Cerro Negro|
+12.68921|-86.95761|NI|14|Volcán Casita|
+12.55346|-83.95890|NI|14|Volcán Azul|
+12.45343|-86.67569|NI|14|Cerro de Asososca|
+-38.22638|176.50721|NZ|14|Mount Tarawera|
+8.80917|-82.54148|PA|14|Volcán Barú|
+-17.18250|-70.19889|PE|14|Volcán Yucamane|
+-17.02556|-70.37222|PE|14|Volcán Tutupaca|
+-16.29712|-71.41075|PE|14|Volcán Misti|
+-16.19498|-71.53156|PE|14|Nevado Chachani|
+-15.82167|-71.87944|PE|14|Nevado Ampato|
+-15.48058|-72.01696|PE|14|Volcán Marhuas|
+-15.31828|-72.43345|PE|14|Volcán Yana Mauras|
+-15.26056|-72.48472|PE|14|Volcán Misahuana Mauras|
+-15.29000|-72.46139|PE|14|Volcán Pabellón Mauras|
+-15.37222|-72.33750|PE|14|Volcán Challhue Mauras|
+-14.16427|-71.35655|PE|14|Volcán Quinsachata|
+-15.52088|-72.34588|PE|14|Volcán Jenchaña|
+-15.52336|-72.31286|PE|14|Volcanes Chilcayoc|
+-15.53444|-72.31106|PE|14|Volcán Jechapita|
+-15.53639|-72.28833|PE|14|Volcán Chilcayoc Grande|
+-9.20999|149.07333|PG|14|Mount Victory|
+-4.65283|145.97336|PG|14|Mount Uluman|
+-5.05229|151.32915|PG|14|Mount Ulawun|
+-4.23922|152.21018|PG|14|Mount Tavurvur|
+-5.04308|150.09577|PG|14|Mount Malala|
+-4.91622|151.15434|PG|14|Mount Lolobau|
+-8.93515|148.16639|PG|14|Mount Lamington|
+-2.54319|147.29440|PG|14|Batapona Mountain|
+-5.91440|154.98302|PG|14|Mount Balbi|
+-4.07855|145.03800|PG|14|Manam Volcano|
+15.15892|120.37161|PH|14|Mount Pinatubo|
+6.11236|124.89110|PH|14|Mount Melibengoy|
+19.52340|121.94986|PH|14|Mount Pangasun|
+13.25474|123.68506|PH|14|Mayon Volcano|
+6.36056|125.07472|PH|14|Mount Matutum|
+14.53314|120.46675|PH|14|Mount Mariveles|
+14.13002|121.20000|PH|14|Mount Makiling|
+7.65451|124.30308|PH|14|Volcano Makaturing|
+9.20395|124.67032|PH|14|Hibok-Hibok Volcano|
+10.41100|123.13280|PH|14|Canlaon Volcano|
+9.21540|124.64660|PH|14|Camiguin Volcano|
+12.77194|124.05300|PH|14|Bulusan Volcano|
+14.06751|121.49250|PH|14|Mount Banahao|
+9.21667|124.65000|PH|14|Minokol|
+9.21526|124.66996|PH|14|Mount Carling|
+9.20833|124.70833|PH|14|Campana|
+9.11639|124.76639|PH|14|Butay|
+38.60108|-28.83107|PT|14|Vulcão dos Capelinhos|
+38.72890|-27.23552|PT|14|Furnas do Enxofre|
+45.35266|36.71404|RU|14|Vulkan Blesaka|
+74.00000|111.50000|RU|14|Solyanaya Sopka|
+52.41667|108.36667|RU|14|Sopka Dondur|
+57.54239|162.58507|RU|14|Sopka Shagayevskaya|
+45.37698|147.91324|RU|14|Vulkan Chirip|
+45.00972|147.85972|RU|14|Vulkan Yermak|
+45.01602|147.88623|RU|14|Vulkan Drakon|
+45.38329|148.78764|RU|14|Vulkan Men’shiy Brat|
+50.67917|156.02778|RU|14|Vulcan Neozhidannyy|
+50.30650|155.45648|RU|14|Vulcan Tatarinova|
+52.82440|158.21617|RU|14|Sopka Barkhatnaya|
+52.81059|158.15176|RU|14|Sopka Goryachaya|
+52.51542|158.14716|RU|14|Sopka Dvugorbaya|
+52.54167|158.16901|RU|14|Sopka Skalistaya|
+52.56206|158.22906|RU|14|Sopka Dlinnaya|
+52.59697|158.19001|RU|14|Sopka Kamennaya|
+52.61386|158.23871|RU|14|Sopka Zhirovaya|
+52.61170|158.04988|RU|14|Sopka Krasnaya|
+52.63198|158.12325|RU|14|Sopka Mezhdurech’ye|
+52.65759|158.03979|RU|14|Sopka Paratunka|
+54.31563|160.02413|RU|14|Vulkan Bol’shoy Semlyachik|
+56.53333|158.48333|RU|14|Vulkan Anaun|
+55.74390|160.61808|RU|14|Vulkan Malaya Udina|
+57.49365|160.38720|RU|14|Sopka Aynel’kan|
+53.59038|159.11166|RU|14|Vulkan Zhupanovskaya Sopka|
+51.57622|157.32895|RU|14|Vulkan Zheltovskaya Sopka|
+46.90438|151.99272|RU|14|Vulkan Zavaritskogo|
+52.70508|158.28141|RU|14|Vulkan Vilyuchinskaya Sopka|
+54.51177|159.91562|RU|14|Vulkan Uzon|
+54.64282|159.71758|RU|14|Vulkan Unana|
+44.35408|146.25099|RU|14|Vulkan Tyatya|
+54.29341|159.92664|RU|14|Vulkan Tsentral’nyy Semlyachik|
+46.06657|150.10200|RU|14|Vulkan Trezubets|
+55.82261|160.39203|RU|14|Vulkan Tolbachikskiy|
+45.02931|147.91708|RU|14|Odamoe-yama|
+54.52796|159.80438|RU|14|Sopka Taunshits|
+56.11074|160.57783|RU|14|Vulkan Sredniy|
+51.80000|157.51667|RU|14|Vulkan Ksudach|
+54.91553|160.62802|RU|14|Vulkan Shmidta|
+56.65368|161.36204|RU|14|Sopka Shiveluch|
+57.43883|160.37262|RU|14|Gora Shishel’|
+48.09103|153.19873|RU|14|Vulkan Sarycheva|
+48.29237|153.24972|RU|14|Vulkan Raykoke|
+47.01158|152.11458|RU|14|Vulkan Prevo|
+55.08333|160.06667|RU|14|Vulkan Poputnyy|
+56.06943|160.47049|RU|14|Vulkan Ushkovskiy|
+52.11105|157.85028|RU|14|Sopka Piratkovskiy Pik|
+53.11959|158.19848|RU|14|Sopka Ostraya|
+52.54277|157.33783|RU|14|Vulkan Opala|
+49.56458|154.81321|RU|14|Vulkan Nemo|
+57.84136|162.69366|RU|14|Gora Nachikinskaya|
+52.44928|158.19523|RU|14|Vulkan Mutnovskaya Sopka|
+43.97934|145.73264|RU|14|Vulkan Mendeleyeva|
+59.10000|161.21667|RU|14|Vulkan Massa|
+54.11749|159.66105|RU|14|Vulkan Malyy Semyachik|
+45.02093|147.92093|RU|14|Vulkan Machekha|
+45.38494|148.81647|RU|14|Vulkan Kudryavyy|
+54.75262|160.53201|RU|14|Vulkan Kronotskaya Sopka|
+57.14425|160.02504|RU|14|Sopka Krasnaya|
+54.59659|160.27631|RU|14|Vulkan Krasheninnikova|
+51.35393|156.75032|RU|14|Vulkan Kosheleva|
+53.32082|158.71277|RU|14|Vulkan Koryakskaya Sopka|
+55.09243|160.55375|RU|14|Vulkan Konradi|
+55.03355|160.72541|RU|14|Vulkan Komarova|
+56.05604|160.64409|RU|14|Vulkan Klyuchevskaya Sopka|
+55.13090|160.32127|RU|14|Vulkan Kizimen|
+55.36667|159.78333|RU|14|Sopka Kinchoklok|
+54.48836|160.25203|RU|14|Vulkan Sopka Kikhpinych|
+52.06228|157.71018|RU|14|Sopka Khodutka|
+47.34487|152.43295|RU|14|Vulkan Ketoy|
+54.04885|159.44301|RU|14|Vulkan Karymskiy|
+50.14195|155.38406|RU|14|Vulkan Karpinskogo|
+56.01931|160.59476|RU|14|Vulkan Kamen’|
+51.30407|156.87854|RU|14|Vulkan Kambal’nyy|
+45.01170|147.87267|RU|14|Vulkan Ivan Groznyy|
+51.49660|157.20389|RU|14|Vulkan Il’inskiy|
+55.67862|157.72046|RU|14|Vulkan Ichinskaya Sopka|
+52.56000|158.03000|RU|14|Vulkan Gorelaya Sopka|
+43.84413|145.50420|RU|14|Vulkan Golovnina|
+50.26982|155.24814|RU|14|Vulkan Fussa|
+48.94754|153.94149|RU|14|Vulkan Ekarma|
+50.68554|156.01400|RU|14|Vulkan Ebeko|
+53.65000|158.75000|RU|14|Vulkan Dzenzurskiy|
+54.08518|159.43440|RU|14|Vulkan Dvor|
+48.98062|153.47962|RU|14|Vulkan Chirinkotan|
+50.32249|155.45856|RU|14|Vulkan Chikurachki|
+46.52233|150.86661|RU|14|Vulkan Chernogo|
+54.32787|159.97477|RU|14|Vulkan Buryashchiy|
+55.97457|160.59059|RU|14|Vulkan Bezymyannyy|
+44.46131|146.93163|RU|14|Vulkan Berutarube|
+59.30000|161.60000|RU|14|Sopka Baydara|
+45.10078|148.01934|RU|14|Vulkan Baranskogo|
+53.25490|158.83270|RU|14|Vulkan Avachinskaya Sopka|
+44.80739|147.12771|RU|14|Vulkan Atsonupuri|
+52.35466|157.83034|RU|14|Sopka Asacha|
+67.10000|165.30000|RU|14|Anyuyskiy Vulkan|
+57.96667|160.53333|RU|14|Sopka Aligey|
+50.85944|155.55528|RU|14|Vulkan Alaid|
+50.84457|155.67449|RU|14|Vulkan Taketomi|
+46.51082|150.86847|RU|14|Vulkan Snou|
+46.83177|151.75413|RU|14|Vulkan Goryashchaya Sopka|
+52.29139|85.67639|RU|14|Sopka Talitskaya|
+52.29476|85.66171|RU|14|Sopka Karasukskaya|
+52.26000|85.73083|RU|14|Sopka Khutorskaya|
+53.94376|158.09795|RU|14|Vulkan Novo-Bakening|
+53.14612|158.03510|RU|14|Sopka Skalistaya|
+45.30860|37.03262|RU|14|Vulkan Puchina|
+-1.38060|29.67730|RW|14|Muhavura|
+-1.38440|29.64400|RW|14|Volcan Gahinga|
+24.38371|39.83310|SA|14|Jabal al Malsa|
+24.35225|39.81272|SA|14|Hulayyat ad Dubaysiyah|
+24.27349|39.78908|SA|14|Hulayyat al Anahi|
+24.25925|39.78876|SA|14|Ḩulayat Muşawda‘ah|
+-9.01700|157.94941|SB|14|Kavachi Submarine Volcano|
+-8.46667|156.91667|SB|14|Cook Submarine Volcano|
+-8.30424|156.53206|SB|14|Ove|
+-10.38559|165.80395|SB|14|Tinakula Volcano|
+12.94481|24.27319|SD|14|Jabal Marrah|
+-37.10000|-12.28333|SH|14|The Peak|
+13.41667|-88.46667|SV|14|Volcán de Usulután|
+13.48333|-88.51667|SV|14|Volcán de Tecapa|
+13.59653|-88.83766|SV|14|Volcán de San Vicente|
+13.85000|-89.62944|SV|14|Volcán de Santa Ana|
+13.73806|-89.28750|SV|14|Volcán de San Salvador|
+13.43333|-88.26667|SV|14|Volcán de San Miguel|
+13.90000|-89.70000|SV|14|Cerro Las Ranas|
+13.88333|-89.80000|SV|14|Cerro Las Ninfas|
+13.81358|-89.63247|SV|14|Volcán de Izalco|
+13.43333|-88.53333|SV|14|Cerro El Taburete|
+13.46667|-88.33333|SV|14|Cerro El Pacayal|
+14.11667|-89.73333|SV|14|Volcán Chingo|
+13.80528|-89.59417|SV|14|Volcán San Marcelino|
+35.69221|40.00752|SY|14|Tall Qulayb Ḩammat al Jazīrah|
+18.24767|99.62717|TH|14|Phu Khao Fai Doi Pha Khok Hin Fu|
+-20.31667|-175.41667|TO|14|Fonuafo‘ou|
+-20.54498|-175.39173|TO|14|Hunga Tonga-Hunga Ha'apai|
+-19.66875|-175.01347|TO|14|Mount Kao|
+38.65549|42.22939|TR|14|Nemrut Dağı|
+45.15025|35.93039|UA|14|Sopka Dzhau-Tepe|
+36.21720|-113.07798|US|14|Vulcan's Throne|
+19.47217|-155.59221|US|14|Maunaloa|
+19.80826|-155.61133|US|14|Ahumoa Volcano|
+59.36217|-153.43268|US|14|Augustine Volcano|
+21.11002|-156.84000|US|14|East Molokai Volcano|
+19.40864|-155.28334|US|14|Kilauea|
+9.76000|-69.58722|VE|14|Volcán de Sanaré|
+-19.52833|169.44776|VU|14|Yasur|
+-13.94214|167.46110|VU|14|Mount Ngere Kwon|
+-13.87631|167.47000|VU|14|Mount Tow Vetam|
+-13.79148|167.47278|VU|14|Mont Sourétamati|
+-14.26667|167.50000|VU|14|Garet|
+-16.26667|168.10000|VU|14|Benbow|
+-16.24946|168.13184|VU|14|Ambrym|
+-16.50860|168.34200|VU|14|Lopevi Volcano|
+-13.77510|167.50328|VU|14|Mount Ow Planmen|
+-13.61856|-172.48689|WS|14|Mount Silisili|
+-13.53850|-172.39413|WS|14|Mount Matavanu|
+-13.92350|-171.79880|WS|14|Mount Fiamoe|
+-13.61930|-172.54137|WS|14|Mount Afi|
+-13.99799|-171.53305|WS|14|Mount Savai’i|
+-13.60871|-172.51628|WS|14|Mount Mu|
+-13.60892|-172.50727|WS|14|Mount Mata o le Afi|
+14.56979|44.77465|YE|14|Jabal al ‘Ulayb|
+15.54241|41.83527|YE|14|Jebel al-Tair Volcano|

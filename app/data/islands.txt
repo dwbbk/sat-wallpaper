@@ -1,0 +1,3951 @@
+-11.52376|131.04424|AU|40|Melville Island|
+-48.72843|-74.55796|CL|40|Isla Schröder|
+-48.75550|-74.97452|CL|40|Isla Armando|
+-48.86522|-75.01821|CL|40|Islotes Pass|
+-48.91206|-74.94787|CL|40|Isla Walkyria|
+-48.91365|-75.01003|CL|40|Isla Grönden|
+45.95426|-62.75158|CA|40|Wood Islands|
+-16.15000|180.00000|FJ|40|Ndamole Island|
+-16.15000|179.98333|FJ|40|Navuaka Island|
+-16.20888|179.74915|FJ|40|Namukalau Island|
+-16.23926|179.57246|FJ|40|Tutu Island|
+-16.41239|179.37022|FJ|40|Yanuca Island|
+-16.45173|179.09476|FJ|40|Nambouono Island|
+-49.03306|-74.62271|CL|40|Isla Wellington|
+-16.51667|179.63333|FJ|40|Nautonivoa Island|
+-16.55000|179.25000|FJ|40|Vanua Levu|
+-16.57125|178.88954|FJ|40|Nabekavu Island|
+-16.58333|179.88333|FJ|40|Mouthuri Island|
+-16.64244|178.59399|FJ|40|Toberua Island|
+46.14104|-62.48422|CA|40|Panmure Island|
+-16.80000|178.61667|FJ|40|Vunirara Island|
+-16.80308|179.41174|FJ|40|Nawaci Island|
+-16.81493|178.89562|FJ|40|Drawa Island|
+46.20012|-63.29870|CA|40|Websters Island|
+46.30011|-62.98198|CA|40|Rams Island|
+46.35013|-63.73202|CA|40|Murray Island|
+46.53343|-63.71542|CA|40|Grog Island|
+-49.47847|-75.00842|CL|40|Isla Gertie|
+62.61988|-82.97424|CA|40|Coats Island|
+73.56574|142.08618|RU|40|Ostrov Bol’shoy Lyakhovskiy|
+-8.33333|115.00000|ID|40|Bali|
+-8.79941|115.22676|ID|40|Nusa Dua|
+-9.49747|160.47731|SB|40|Vulelua Island|
+-9.57062|160.13947|SB|40|Guadalcanal Island|
+-9.59904|160.63957|SB|40|Talutoo Island|
+-9.73333|160.78333|SB|40|Pari Island|
+57.39751|-135.65854|US|40|Suloia Islet|
+57.54532|-134.85055|US|40|White Rock|
+57.57611|-135.95139|US|40|Channel Island|
+57.63417|-136.09250|US|40|Leo Island|
+57.84583|-135.02917|US|40|Pinnacle Rock|
+57.87361|-135.77639|US|40|Chichagof Island|
+78.33512|-96.41984|CA|40|Amund Ringnes Island|
+71.24436|-179.38477|RU|40|Wrangel Island|
+77.76839|-111.98913|CA|40|Mackenzie King Island|
+69.08333|49.25000|RU|40|Ostrov Kolguyev|
+69.15000|50.15000|RU|40|Ostrov Yavtik|
+10.19118|-61.46901|TT|40|Puzzle Island|
+10.39527|-61.02341|TT|40|Macaw Island|
+10.46114|-61.25702|TT|40|Trinidad|
+10.77347|-61.44631|TT|40|Long Island|
+-8.67697|116.33286|ID|40|Lombok Island|
+-8.81140|116.50030|ID|40|Gili Batuputik|
+-8.84510|115.94000|ID|40|Gili Batudaeng|
+-8.90970|116.25460|ID|40|Gili Nusa|
+-0.59286|-91.02528|EC|40|Isla Isabela|
+63.50278|-170.44694|US|40|Saint Lawrence Island|
+10.08000|123.64670|PH|40|Bolinawan Islet|
+10.25000|123.83333|PH|40|Laua Island|
+-2.83333|107.91667|ID|40|Pulau Belitung|
+-51.48486|-60.51070|FK|40|Little Bense|
+-35.81170|137.20526|AU|40|Kangaroo Island|
+-51.64297|-59.89473|FK|40|West Falkland|
+-7.00000|113.33333|ID|40|Madura|
+-51.93333|-60.06667|FK|40|Second Flat Islet|
+-51.98054|-60.57592|FK|40|Double Creek Islands|
+-52.14195|-60.76979|FK|40|Knoll Island|
+57.16583|-134.27639|US|40|Liesnoi Island|
+73.45308|-105.59921|CA|40|Stefansson Island|
+57.26750|-134.08222|US|40|Grave Island|
+-4.67080|123.18330|ID|40|Pulo Waodeburi|
+-4.74510|122.93480|ID|40|Pulau Buton|
+57.50444|-134.45361|US|40|Stone Island|
+57.53333|-134.25000|US|40|Admiralty Island|
+57.66667|-134.33333|US|40|Admiralty Island|
+57.97150|-134.05613|US|40|South Island|
+11.80000|92.61667|IN|40|Sandy Island|
+12.41647|92.78310|IN|40|Andaman Islands|
+13.25000|92.91667|IN|40|North Andaman|
+56.26746|-134.63451|US|40|Flotsam Island|
+56.32712|-134.86933|US|40|Midway Island|
+60.08402|-166.41541|US|40|Nunivak Island|
+1.12150|97.61810|ID|40|Pulau Nias|
+1.41560|97.22760|ID|40|Pulau Hiligito|
+1.50000|97.40000|ID|40|Unggi|
+-15.05000|166.98333|VU|40|Île Ouré Ouré|
+56.95139|-134.94778|US|40|Baranof Island|
+56.98583|-135.14528|US|40|Arguello Island|
+-15.32740|166.92232|VU|40|Espiritu Santo|
+54.61353|-163.63216|US|40|Rock Island|
+57.04472|-135.03611|US|40|Reshimosti Island|
+57.08639|-134.85306|US|40|O'Neil Island|
+54.76833|-164.18667|US|40|Unimak Island|
+57.24615|-135.50541|US|40|Bart Island|
+57.46833|-135.28333|US|40|Andersen Island|
+-55.07503|-69.90619|CL|40|Isla Grande|
+-55.11548|-69.32787|CL|40|Isla Hoste|
+-0.93333|-51.40000|BR|40|Ilha do Baquiá|
+-5.50711|134.59994|ID|40|Pulau Kola|
+-5.74470|134.52690|ID|40|Pulau Wokam|
+-5.81671|134.71397|ID|40|Pulau Mengirli|
+-6.14260|134.52620|ID|40|Pulau Kobroor|
+-6.30506|134.70603|ID|40|Pulau Waria|
+-8.31165|160.71565|SB|40|Taraana Island|
+-8.85403|160.98955|SB|40|Uru Island|
+-9.01748|160.95392|SB|40|Malaita|
+-9.10000|161.20000|SB|40|Airata Island|
+-9.31667|161.06667|SB|40|Sura’iro Island|
+-9.33813|161.10749|SB|40|Ainiau Island|
+-1.36366|99.11415|ID|40|Pulau Panjangsaibi|
+-1.36535|98.92242|ID|40|Pulau Siberut|
+-1.68278|99.28835|ID|40|Pulau Masilo|
+70.46356|-28.08487|GL|40|Røde Ø|
+70.68333|-26.75000|GL|40|Milne Land|
+9.82990|124.56100|PH|40|Colangaman Island|
+9.83333|124.16667|PH|40|Bohol|
+9.91667|124.16667|PH|40|Chocolate Hills, Bohol|
+-7.60685|158.75601|SB|40|Vaghidala Faa Island|
+-7.65587|158.61992|SB|40|Santa Isabel Island|
+39.50412|2.54507|ES|40|Illa de sa Porrassa|
+-7.96631|158.85355|SB|40|Hihilena Island|
+-8.00000|159.00000|PG|40|Solomon Islands|
+-8.27705|159.76770|SB|40|Fapuhli Island|
+39.60780|3.01197|ES|40|Mallorca|
+39.62869|2.98730|ES|40|Balearic Islands|
+-8.43119|159.81945|SB|40|Siasighara Island|
+39.94488|3.13093|ES|40|el Colomer|
+38.50000|24.00000|GR|40|Euboea|
+38.67680|23.91741|GR|40|Nisís Khéliatho|
+38.81200|23.51872|GR|40|Nisída Katsouliá|
+38.94352|23.05574|GR|40|Nisída Monastíri|
+12.49826|53.91678|YE|40|Socotra|
+-54.03333|-37.95000|GS|40|Coal Island|
+-54.05000|-37.33333|GS|40|Tern Island|
+-54.06667|-37.15000|GS|40|Brutus Island|
+-54.07722|-36.85861|GS|40|The Guides|
+-54.17889|-36.49528|GS|40|Jason Island|
+24.43333|-77.95000|BS|40|Andros Island|
+24.70000|-78.31667|BS|40|Pumpion Cay|
+24.73806|-77.77387|BS|40|Long Cay|
+25.10222|-78.00325|BS|40|Walkers Cay|
+25.20320|-78.19374|BS|40|Pine Cay|
+40.58472|-73.91500|US|40|Plumb Island|
+40.60583|-73.65278|US|40|Jeckyl Island|
+40.64778|-73.48417|US|40|Little Goose Island|
+40.79954|-72.63676|US|40|Reedy Island|
+40.80278|-72.61528|US|40|Westhampton Island|
+40.81677|-73.06622|US|40|Long Island|
+40.82232|-72.55981|US|40|Sedge Island|
+40.89510|-73.36012|US|40|Bird Island|
+40.89788|-73.63179|US|40|East Island|
+41.02204|-72.14008|US|40|Wood Tick Island|
+-53.57926|-72.45947|CL|40|Mogote del Morrión|
+-53.63771|-73.39002|CL|40|Islas Lautaro|
+-53.65281|-73.02035|CL|40|Isla Luchin|
+-53.75852|-72.99020|CL|40|Isla Peralta|
+-53.76042|-72.67212|CL|40|Isla Santa Inés|
+-53.76878|-73.21030|CL|40|Isla Castor|
+-53.86661|-72.26949|CL|40|Isla Alcayaga|
+-53.98606|-72.36237|CL|40|Isla Bedford|
+-54.01285|-72.33293|CL|40|Isla Jorge|
+72.46667|-24.06667|GL|40|Haslum Øer|
+72.53333|-23.16667|GL|40|Traill Ø|
+69.98239|59.58692|RU|40|Ostrov Vaygach|
+70.25417|58.53291|RU|40|Ostrov Brovtsyna|
+-7.15266|131.69601|ID|40|Pulau Lutur|
+-7.42454|131.66772|ID|40|Pulau Laibobar|
+-7.50000|131.50000|ID|40|Pulau-pulau Tanimbar|
+61.99232|-79.83276|CA|40|Mansel Island|
+12.20804|123.69861|PH|40|Masbate|
+12.46060|123.36050|PH|40|Pamontatan Island|
+-0.17230|130.82480|ID|40|Pulau Waigeo|
+-0.30231|130.87566|ID|40|Waiwah|
+-10.55109|161.82810|SB|40|San Cristobal|
+-10.81522|162.27074|SB|40|Na One Island|
+44.50000|147.00000|JP|40|Northern Territories|
+44.71667|147.36111|RU|40|Ostrova Beten|
+45.06985|147.52630|RU|40|Ostrov Khattsio|
+45.08357|147.66016|JP|40|Benten Jima|
+53.00840|-81.27466|CA|40|Akimiski Island|
+55.14219|10.01097|DK|40|Helnæs|
+55.33333|10.50000|DK|40|Fyn|
+55.57377|10.62612|DK|40|Vejlø|
+-4.87200|122.60330|ID|40|Muna Island|
+52.29341|-131.12633|CA|40|Nest Islets|
+52.39530|-131.47339|CA|40|Moresby Island|
+-1.81310|124.81588|ID|40|Pulau Taliabu|
+-1.82413|124.33896|ID|40|Pulau Deluma|
+-1.98416|124.51684|ID|40|Pulau Tampohaya|
+57.50000|18.55000|SE|40|Gotland|
+52.65837|-131.69878|CA|40|Shuttle Island|
+52.70715|-131.80989|CA|40|Raven Island|
+52.95464|-131.75594|CA|40|Louise Island|
+53.00403|-132.03425|CA|40|Haida Gwaii|
+53.11649|-132.49168|CA|40|Chaatl Island|
+-6.64558|156.57106|SB|40|Kundanoli Island|
+-6.83979|156.90344|SB|40|Susuka Island|
+-6.95919|157.10236|SB|40|Tualei Island|
+55.50000|-131.16667|US|40|Hassler Island|
+78.43371|-111.50934|CA|40|Borden Island|
+78.43382|-109.67550|CA|40|Borden Island|
+58.41333|22.49639|EE|40|Saaremaa|
+58.51944|22.29167|EE|40|Laidu|
+56.59639|-133.13306|US|40|Emily Island|
+80.44522|49.01244|RU|40|Ostrov Zemlya Georga|
+56.79278|-133.49694|US|40|Kupreanof Island|
+57.01250|-133.61250|US|40|Harbor Island|
+53.42028|-167.14611|US|40|Lion Rock|
+53.44778|-167.04083|US|40|Dome Rock|
+53.67333|-166.64833|US|40|Unalaska Island|
+-0.73173|135.87769|ID|40|Mios|
+-0.74970|135.57830|ID|40|Supiori|
+-0.91667|135.91667|ID|40|Kepulauan Schouten|
+-7.80000|126.30000|ID|40|Pulau Wetar|
+-7.85000|125.81667|ID|40|Kepulauan Tupis|
+-1.41167|127.66860|ID|40|Pulau Pulau Obi|
+-1.49592|127.99215|ID|40|Pulau Songara|
+-1.55404|127.77245|ID|40|Pulau Obi|
+-54.92212|-68.33963|CL|40|Isla Larga|
+-55.07553|-67.65540|CL|40|Isla Navarino|
+-6.21083|134.11472|ID|40|Taberfane|
+-6.53096|134.21774|ID|40|Pulau Wotkemkemdi|
+-1.68333|135.58333|ID|40|Pulau Kariori|
+-1.70000|135.61667|ID|40|Oraraoni|
+-1.74381|136.15425|ID|40|Yapen Island|
+-1.20160|123.13980|ID|40|Pulau Paliana|
+-1.30880|122.97620|ID|40|Pulau Peling|
+-1.36040|123.38940|ID|40|Pulau Peling|
+-1.55510|123.13300|ID|40|Pulau Tonggulungbabasal|
+-13.96472|136.59336|AU|40|Groote Eylandt|
+2.07664|128.27176|ID|40|Pulau Bobongonmahaharong|
+2.32131|128.44267|ID|40|Morotai Island|
+0.17856|-49.96892|BR|40|Ilha Caviana de Fora|
+0.33333|-49.66667|BR|40|Ilha Nova|
+21.71282|-82.83298|CU|40|Isla de la Juventud|
+21.90000|-82.76667|CU|40|Cayuelo Morrillo del Diablo|
+77.61852|-94.63490|CA|40|Cornwall Island|
+73.15000|-24.33333|GL|40|Ymer Ø|
+52.84293|-129.01696|CA|40|Wale Island|
+52.96518|-128.80096|CA|40|Princess Royal Island|
+52.99097|-128.53157|CA|40|Carroll Island|
+-8.22060|124.56030|ID|40|Pulau Kapas|
+68.26259|15.05703|NO|40|Steinsøya,l|
+68.30306|15.63111|NO|40|Svartoksen|
+68.33167|15.40472|NO|40|Gangløysholman|
+68.45722|15.50889|NO|40|Husjordøya|
+68.47179|15.28731|NO|40|Nesøya|
+68.53417|15.83000|NO|40|Hinnøya|
+57.75000|-7.00000|GB|40|Outer Hebrides|
+57.76637|-6.89500|GB|40|Eilean Fhionnsabhaigh|
+-16.06667|167.40000|VU|40|Îlot Norsoup|
+-16.26997|167.50674|VU|40|Malakula|
+57.95655|-6.72404|GB|40|Eilean Mhàraig|
+57.96313|-7.00175|GB|40|Eilean an Fhraoich|
+-16.53333|167.76667|VU|40|Îlot Avok I|
+58.00698|-6.43602|GB|40|Sgeir Fhraoich|
+68.77926|15.45746|NO|40|Reinsnesøya|
+58.21008|-6.90819|GB|40|Eilean Teinis|
+58.24296|-6.68615|GB|40|Eilean Àrd|
+58.33333|-6.58333|GB|40|Isle of Lewis|
+58.34801|-6.17508|GB|40|Eilean a Muigh Heisgeir|
+50.35806|155.78917|RU|40|Ostrov Paramushir|
+50.43746|156.04053|RU|40|Ostrov Chërnyy|
+69.81667|168.58333|RU|40|Ostrov Ayon|
+80.63426|60.65106|RU|40|Zemlya Vil’cheka|
+-3.62462|116.15694|ID|40|Pulau Laut|
+-7.97790|157.52284|SB|40|Njela Island|
+-7.97892|157.45359|SB|40|Hihikana Island|
+-3.90000|116.15000|ID|40|Pulau Tokong|
+-8.22975|157.58188|SB|40|New Georgia|
+-8.23361|157.25198|SB|40|New Georgia Islands|
+-8.35000|157.83333|SB|40|Vulahana Island|
+-8.49349|157.90207|SB|40|Mbuini Tusu|
+-1.86667|130.16667|ID|40|Misool Island|
+-1.98960|130.35630|ID|40|Pulau Fatan|
+28.32977|-16.50970|ES|40|Tenerife|
+-44.62481|-73.07011|CL|40|Isla Magdalena|
+56.18368|-79.24972|CA|40|Belcher Islands|
+3.46887|8.82923|GQ|40|Islote Leven|
+58.94246|164.17976|RU|40|Ostrov Karaginskiy|
+56.66696|-79.19969|CA|40|Wiegand Island|
+73.04237|71.74155|RU|40|Ostrov Tyubtsyango|
+73.06309|71.69375|RU|40|Ostrov Tabngo|
+73.26835|70.74169|RU|40|Ostrov Belyy|
+20.63690|-156.11004|US|40|Mokulau|
+20.75711|-155.97964|US|40|Pu‘uki‘i|
+20.77024|-156.26816|US|40|Maui|
+20.77955|-156.46214|US|40|Kalaepohaku|
+56.54056|-134.05111|US|40|Kuiu Island|
+-20.02444|57.67694|MU|40|Matapan Island|
+-20.14750|57.74556|MU|40|Île Malno|
+-20.14766|57.49581|MU|40|Fever Island|
+56.71667|-134.23333|US|40|Beauchamp Island|
+-0.48986|127.67988|ID|40|Pulau Kairu|
+-0.50409|127.30285|ID|40|Pulau Herberg Dua|
+-20.40000|57.36667|MU|40|Case Noyale|
+-20.40554|57.71208|MU|40|Mouchoir Rouge|
+58.07361|-152.78333|US|40|Winter Island|
+58.26222|-152.58833|US|40|Afognak Island|
+33.23636|126.56213|KR|40|Saeseom|
+33.40167|126.54611|KR|40|Jejudo|
+54.93417|137.72667|RU|40|Ostrov Bol’shoy Shantar|
+55.00000|137.60000|RU|40|Shantarskiye Ostrova|
+-1.99061|147.12733|PG|40|Labahan Island|
+-2.02625|147.31251|PG|40|Butjo Mokau Island|
+-2.07579|146.96720|PG|40|Manus Island|
+-2.13374|146.69132|PG|40|Torlo Island|
+74.31000|112.66139|RU|40|Ostrov Bol’shoy Begichev|
+52.93499|-168.94174|US|40|Camel Rock|
+52.95083|-168.85833|US|40|Agusux|
+53.21590|-168.40033|US|40|Umnak Island|
+72.95000|-23.25000|GL|40|Geographical Society Ø|
+-11.73561|130.43449|AU|40|Bathurst Island|
+2.40850|96.32549|ID|40|Lasikin|
+-25.23755|153.13293|AU|40|Fraser Island|
+2.58790|96.13210|ID|40|Pulau Simeulue|
+2.82640|95.96460|ID|40|Pulau Khala-khala|
+-25.60646|152.95715|AU|40|Dream Island|
+3.78639|108.21861|ID|40|Pulau Sengua|
+3.93898|108.21961|ID|40|Pulau Natuna Besar|
+4.23891|108.22005|ID|40|Pulau Panda|
+67.96757|-74.08142|CA|40|Air Force Island|
+-13.61019|-172.44128|WS|40|Savai’i|
+-13.68720|-172.18543|WS|40|Nu’unefu Island|
+28.38113|-14.03074|ES|40|Fuerteventura|
+80.81037|64.00150|RU|40|Ostrov Greem-Bell|
+39.20353|26.27655|GR|40|Nísos Lésvos|
+-1.05000|131.06667|ID|40|Kelobo We|
+-46.79843|168.06009|NZ|40|Newton Rock|
+57.14742|-5.80070|GB|40|Eilean nan Each|
+-46.85966|168.14157|NZ|40|Nathans Island|
+-47.00000|167.83333|NZ|40|Stewart Island/Raikura|
+57.30000|-6.25000|GB|40|Island of Skye|
+80.94828|63.10277|RU|40|Ostrov Trëkhluchevoy|
+-47.12844|167.93009|NZ|40|Kopeka Island|
+-47.20845|167.63009|NZ|40|Hebe Island|
+57.44051|-6.62693|GB|40|Eilean na h-Eigheach|
+21.05741|-73.32545|BS|40|Great Inagua|
+21.11667|-73.58333|BS|40|Sheep Cay|
+21.28583|-157.71754|US|40|Duck Island|
+21.30833|-157.88333|US|40|Mauliola|
+21.69322|-158.02123|US|40|Kūkaimanini Island|
+69.04252|17.08637|NO|40|Nesøya|
+-5.95000|39.21667|TZ|40|Kisiwa Pili|
+44.14927|145.87535|RU|40|Kunashir Island|
+-6.15557|39.34170|TZ|40|Zanzibar Island|
+-6.30000|39.40000|TZ|40|Kijiweni Island|
+27.97257|-15.58685|ES|40|Gran Canaria|
+69.32015|17.22254|NO|40|Halvøya|
+69.33111|17.49306|NO|40|Senja|
+0.87650|102.72230|ID|40|Pulau Tebing Tinggi|
+1.05000|102.53333|ID|40|Pulau Merbau|
+69.37094|18.07150|NO|40|Hestøya|
+75.80130|-118.33946|CA|40|Eglinton Island|
+82.41667|-45.00000|GL|40|Nares Land|
+13.79250|124.26278|PH|40|Catanduanes Island|
+74.28468|-21.12808|GL|40|Clavering Ø|
+63.33393|-77.91616|CA|40|Nottingham Island|
+22.04942|-159.53099|US|40|Kaua‘i|
+26.69520|55.61830|IR|40|Qeshm Island|
+63.48394|-78.49950|CA|40|Fraser Island|
+45.96356|150.02518|RU|40|Ostrov Urup|
+26.99812|56.18621|IR|40|Dukuhak Islets|
+46.05847|150.30002|RU|40|Ostrov Khiva|
+53.24032|-129.49076|CA|40|Cherry Islets|
+53.31836|-129.60823|CA|40|Roy Island|
+53.54000|-129.77926|CA|40|Pitt Island|
+36.19613|27.96081|GR|40|Rhodes|
+23.98207|-77.82106|BS|40|Red Shank Cay|
+24.03333|-77.75000|BS|40|Steamer Cay|
+24.06667|-77.68333|BS|40|Base Line Cay|
+1.89340|101.58080|ID|40|Pulau Rupat|
+2.11006|101.63214|ID|40|Pulau Pajak|
+-39.72000|147.96001|AU|40|North East Rock|
+-39.90000|147.84000|AU|40|Duck Island|
+-40.01667|148.03333|AU|40|Flinders Island|
+79.86778|92.52139|RU|40|Ostrov Pioner|
+77.41851|-90.50044|CA|40|Graham Island|
+26.01667|-77.38333|BS|40|Guana Cay|
+26.46504|-77.13432|BS|40|Abaco Island|
+26.84671|-77.50606|BS|40|Push Cay|
+22.00680|90.67540|BD|40|Lakshmi Pakshmi Char|
+-8.28304|123.84173|ID|40|Pulau Pahangwa|
+22.20000|90.66667|BD|40|West Char Umed|
+-8.41667|123.50000|ID|40|Pulau-pulau Solor|
+26.10891|127.65869|JP|40|Ējina Tō|
+77.40170|-104.77070|CA|40|Findlay Group|
+26.50687|127.94581|JP|40|Okinawa|
+26.66709|128.10156|JP|40|Miyagi Jima|
+77.43500|-105.10408|CA|40|Lougheed Island|
+-10.51960|123.32960|ID|40|Pulu Aifo|
+-10.66460|123.10193|ID|40|Batu Hun|
+-10.72904|122.99088|ID|40|Pulau Hauana|
+-10.86346|122.98903|ID|40|Batu Tua Kecil|
+-9.48712|150.46333|PG|40|Tumagabuna Island|
+-9.51713|150.67474|PG|40|Fergusson Island|
+-9.65000|150.70000|PG|40|D’Entrecasteaux Islands|
+56.32387|16.54324|SE|40|Gammalsbyören|
+56.63333|16.58333|SE|40|Alvaret|
+31.61833|121.55333|CN|40|Chongming Dao|
+31.77694|121.44333|CN|40|Yonglong Sha|
+56.75100|16.63333|SE|40|Öland|
+6.50000|122.00000|PH|40|Basilan Group|
+-1.79596|125.41690|ID|40|Pulau Nuncanuo|
+-1.80238|125.74903|ID|40|Pulau Pui|
+-1.81438|126.26694|ID|40|Pulau Fatsati|
+-1.82234|126.34101|ID|40|Pulau Manu|
+-2.52277|150.21111|PG|40|New Hanover|
+-2.62665|150.45253|PG|40|Alton Island|
+-52.78333|-74.56667|CL|40|Islote Devil|
+-53.03333|-73.93333|CL|40|Islas Carranza|
+-48.18299|-75.31341|CL|40|Isla Campana|
+75.14641|-18.40485|GL|40|Shannon Ø|
+-53.21667|-73.36667|CL|40|Isla Pasaje|
+28.99597|-112.36001|MX|40|Isla Tiburón|
+-53.32096|-73.17609|CL|40|Islote Ellen|
+-48.41667|-75.15000|CL|40|Isla Néstor|
+54.75727|11.53977|DK|40|Borgø|
+54.80681|11.06491|DK|40|Smedeholm|
+72.41667|77.75000|RU|40|Ostrov Oleniy|
+75.25152|-104.25319|CA|40|Byam Martin Island|
+80.60660|46.23031|RU|40|Ostrov Zemlya Aleksandry|
+-20.88333|167.21667|NC|40|Lifou Island|
+54.76807|166.62820|RU|40|Komandorskiye Ostrova|
+68.01769|-86.66598|CA|40|Wales Island|
+55.00083|166.27306|RU|40|Ostrov Beringa|
+-13.88063|-171.61811|WS|40|Albatross Island|
+79.70000|-18.26667|GL|40|Bagatellerne|
+0.01423|-50.80692|BR|40|Ilha Cará|
+79.88333|-18.66667|GL|40|Hovgaard Ø|
+-39.58000|143.97000|AU|40|Doughboy Rock|
+76.16827|-103.25308|CA|40|Ile Vanier|
+69.10102|-78.86491|CA|40|Rowley Island|
+-39.87628|143.98647|AU|40|King Island|
+-39.92511|143.84040|AU|40|Gull Rock|
+-40.06000|144.05000|AU|40|Frog Rock|
+79.98333|-17.63333|GL|40|Sophie Holm|
+1.10000|104.52500|ID|40|Pulau Bintan|
+-48.18908|-74.75285|CL|40|Isla Agnes|
+-16.46667|139.68333|AU|40|Lingnoongangee Island|
+58.79750|22.83111|EE|40|Kassari|
+-16.55028|139.40027|AU|40|Mornington Island|
+-16.71445|139.15971|AU|40|Denham Island|
+-48.32124|-74.66463|CL|40|Isla Little Wellington|
+58.89608|22.64856|EE|40|Hiiumaa|
+-48.49161|-74.96695|CL|40|Isla Pirula|
+58.98628|22.88526|EE|40|Kukarahu|
+26.63333|-78.41667|BS|40|Grand Bahama Island|
+-17.49684|-149.47856|PF|40|Motu Au|
+-17.72221|-149.27898|PF|40|Motunono|
+10.89891|-63.94419|VE|40|Isla El Yaque|
+11.11444|-63.95389|VE|40|Isla La Vaquita|
+53.41621|-130.17008|CA|40|Banks Island|
+53.49101|-130.40960|CA|40|Shadforth Islands|
+76.50156|-103.83667|CA|40|Cameron Island|
+52.02417|-175.31194|US|40|Tungluqas|
+52.02639|-175.00222|US|40|Siihmlugis|
+52.04417|-174.54139|US|40|Ikazagan Tanasuu|
+-11.58611|43.33306|KM|40|Grande Comore|
+52.18806|-174.18472|US|40|Tanasux|
+52.20250|-174.19444|US|40|Higidgim Ungluu|
+52.20694|-174.32000|US|40|Alax Hatam-tanasuu|
+-54.06261|-71.98242|CL|40|Isla Clarence|
+61.55084|-64.98138|CA|40|Resolution Island|
+65.83411|-83.99890|CA|40|Vansittart Island|
+7.03548|93.80951|IN|40|Great Nicobar Island|
+-1.16667|109.58333|ID|40|Pulau Maya|
+15.00000|-23.58333|CV|40|Ilhas do Sotavento|
+15.03198|-23.74628|CV|40|Ilheu de Alcatrazes|
+8.68807|-60.83617|VE|40|Islas Moranacas|
+8.72286|-60.84494|VE|40|Isla Guaunoginanoco|
+-0.61912|-90.33820|EC|40|Isla Santa Cruz|
+73.83475|-99.00147|CA|40|Mecham Island|
+11.98080|120.12280|PH|40|Mayanpayan Island|
+12.02070|120.13530|PH|40|Dianglit Island|
+12.07740|120.33830|PH|40|Dimilan Island|
+54.26470|13.39008|DE|40|Ruschbrink|
+12.30139|119.89861|PH|40|Calauit Island|
+54.41667|13.40000|DE|40|Rügen Island|
+-2.69952|-80.13258|EC|40|Isla Nueva|
+-2.82739|-80.11994|EC|40|Isla Puná|
+-2.91295|-80.07629|EC|40|Isla Barbascal|
+74.00145|-98.41807|CA|40|Russell Island|
+80.31028|57.96444|RU|40|Ostrov Gallya|
+-8.97396|152.42155|PG|40|Madau Island|
+-9.11210|152.76786|PG|40|Muyua Island|
+-9.18948|152.65220|PG|40|Nasai Island|
+-50.01667|-75.33333|CL|40|Islote Low|
+-50.10278|-75.24389|CL|40|Isla Madre de Dios|
+29.26156|-113.36460|MX|40|Isla Ángel de la Guarda|
+-50.18333|-74.81667|CL|40|Isla Voke|
+60.13994|-1.16801|GB|40|Holm of Sound|
+60.16811|-1.25093|GB|40|Holm of Setter|
+60.22480|-1.54446|GB|40|Causeway Island|
+60.30773|-1.47867|GB|40|Heathery Holm|
+60.30824|-1.61004|GB|40|Brough Skerries|
+60.38428|-1.13585|GB|40|Muckle Holm|
+-0.03232|-49.58270|BR|40|Ilha Mexiana|
+55.98749|-132.17610|US|40|Brownson Island|
+-10.01300|151.01047|PG|40|Normanby Island|
+56.07222|-132.46222|US|40|North Burnett Island|
+56.15319|-132.67980|US|40|Independence Island|
+56.16667|-132.20000|US|40|Kashevarof Islands|
+60.63272|-1.30860|GB|40|Bark Stack|
+69.65102|-80.06505|CA|40|Jens Munk Island|
+1.50000|102.25000|ID|40|Pulau Bengkalis|
+79.91856|-99.50318|CA|40|Meighen Island|
+74.11181|140.66430|RU|40|Ostrov Malyy Lyakhovskiy|
+60.41701|-68.13145|CA|40|Akpatok Island|
+37.80686|138.26600|JP|40|Ya Jima|
+-4.93333|39.86667|TZ|40|Haycock|
+-5.16667|39.80000|TZ|40|Pemba Island|
+-5.45168|39.73302|TZ|40|Kiweni|
+52.80056|173.13167|US|40|Near Islands|
+38.02447|138.39464|JP|40|Sadoga Shima|
+52.85353|173.43086|US|40|Hoppe Island|
+13.40139|121.96694|PH|40|Marinduque Island|
+52.90250|172.90944|US|40|Attu Island|
+13.53050|121.85980|PH|40|Hidalgo Island|
+-18.80000|169.08333|VU|40|Erromango Island|
+-2.77380|100.22660|ID|40|Pulau Bakatbenuang|
+-17.67899|168.39415|VU|40|Éfaté Island|
+-17.69639|168.26345|VU|40|Hideaway Island|
+-3.00230|100.33200|ID|40|Pulau Pagai Selatan|
+-17.74468|168.30956|VU|40|Iririki Island|
+56.26912|-6.25967|GB|40|Eilean Faoileann a' Chlachanaich|
+56.34310|-6.30826|GB|40|Eilean nan Aighean|
+-0.07500|104.57500|ID|40|Kepulauan Lingga|
+56.41667|-5.90000|GB|40|Isle of Mull|
+0.09271|6.51248|ST|40|Ilhéu dos Côcos|
+0.25814|6.61334|ST|40|Ilha de São Tomé|
+56.50000|-6.00000|GB|40|Inner Hebrides|
+0.99740|102.95540|ID|40|Pulau Rangsang|
+72.90611|79.18139|RU|40|Ostrov Sibiryakova|
+80.91709|56.22107|RU|40|Ostrov Solsberi|
+6.00000|121.15000|PH|40|Jolo Group|
+81.00000|55.00000|RU|40|Franz Josef Land|
+4.19000|126.80000|ID|40|Pulau-pulau Talaud|
+4.26806|126.71056|ID|40|Pulau Nusamawawo|
+4.50000|126.83333|ID|40|Pulau Nusa|
+38.41102|26.06161|GR|40|Nisí Chíos|
+-5.25000|121.91667|ID|40|Pulau Kabaena|
+-48.15371|-75.20925|CL|40|Isla Gallardo|
+-45.10527|-73.91435|CL|40|Isla Melchor|
+62.70838|-70.59088|CA|40|Big Island|
+62.80054|-71.08148|CA|40|Emma Island|
+29.01000|-13.64100|ES|40|Lanzarote|
+68.62196|14.94068|NO|40|Langøya|
+68.72051|14.96457|NO|40|Straumøya|
+37.77614|-25.49515|PT|40|Ilha de São Miguel|
+37.88897|-25.83455|PT|40|Ilhéu dos Mosteiros|
+68.91646|15.27714|NO|40|Meløya|
+60.10917|-147.34111|US|40|Montague Island|
+51.96653|-127.89292|CA|40|Kisameet Islands|
+52.10600|-127.76879|CA|40|Boot Island|
+52.20761|-127.64053|CA|40|King Island|
+-5.63108|147.91291|PG|40|Umboi Island|
+-5.81667|148.00000|PG|40|Mandok Island|
+63.54808|-76.98155|CA|40|Salisbury Island|
+-50.95620|-74.71408|CL|40|Isla Hanover|
+65.78411|-84.89902|CA|40|White Island|
+9.93056|125.67944|PH|40|Sayao Island|
+10.22472|125.59472|PH|40|Dinagat Island|
+-11.51122|153.47778|PG|40|Sudest Island|
+38.25000|20.58333|GR|40|Kefalonia Island|
+-0.39000|104.36361|ID|40|Pulau Berlak|
+-0.49361|104.42306|ID|40|Singkep Island|
+77.86829|-114.32312|CA|40|Brock Island|
+32.65871|-16.92183|PT|40|Madeira Islands|
+32.73333|-17.00000|PT|40|Ilha da Madeira|
+32.85000|-17.15000|PT|40|Ilhéus da Ribeira da Janela|
+-43.71667|-176.56667|NZ|40|Te Aunui Island|
+-43.73806|-176.19602|NZ|40|Te Wakaru Island|
+-43.81667|-176.70000|NZ|40|Napper Island|
+-43.91667|-176.50000|NZ|40|Chatham Island|
+17.06876|-25.18255|CV|40|Ilha de Santo Antão|
+-44.10000|-176.51667|NZ|40|Moutara|
+-8.25000|124.25000|ID|40|Kepulauan Alor|
+-8.41667|124.11667|ID|40|Pulau Pantar|
+65.61667|-37.93333|GL|40|Íkáteq|
+70.49276|22.16441|NO|40|Sallan|
+65.71667|-37.58333|GL|40|Ammassalik Ø|
+15.43713|-61.34216|DM|40|Dominica|
+70.60000|22.79611|NO|40|Sørøya|
+10.75000|92.50000|IN|40|Little Andaman|
+51.78444|-176.64028|US|40|Adak Island|
+28.69503|-17.85287|ES|40|La Palma|
+12.39617|122.03819|PH|40|Tablas Island|
+69.26773|-76.99830|CA|40|Bray Island|
+29.74472|48.35083|KW|40|Jazīrat Būbiyān|
+69.57589|18.36649|NO|40|Sallir|
+29.76972|48.25556|KW|40|Jazīrat Būbiyān|
+69.62842|18.03707|NO|40|Sommarøya|
+69.67194|18.48472|NO|40|Sallir|
+71.24974|52.83508|RU|40|Ostrov Mezhdusharskiy|
+-16.25000|168.11667|VU|40|Ambrym|
+39.88633|4.28491|ES|40|Illa las Ratas (Historical)|
+-7.57182|156.56728|SB|40|Motulu Island|
+-7.67758|156.69622|SB|40|Malundu|
+21.13446|-157.00974|US|40|Hawaiian Islands|
+21.15939|-156.72971|US|40|Mokupapapa|
+39.97466|4.07405|ES|40|Minorca|
+-7.92587|156.71515|SB|40|Ozama Island|
+40.01685|4.20995|ES|40|Islas de Addaia|
+18.84142|-73.03713|HT|40|Île de la Gonâve|
+-3.61750|128.16750|ID|40|Pulau Ambon|
+-3.75491|127.93446|ID|40|Pulau Batusuanggi|
+-4.08528|122.99194|ID|40|Pulau Wawoni|
+-4.12420|123.09240|ID|40|Pulau Wawonii|
+28.25000|129.33333|JP|40|Amami Ōshima|
+-21.52904|167.98997|NC|40|Maré|
+15.65972|40.11417|ER|40|Dahlak Kebr|
+-8.22474|138.69119|ID|40|Pulau Tamaraw|
+-8.33517|138.57172|ID|40|Pulau Malatar|
+53.14427|-4.32698|GB|40|Ynys Lom|
+-7.97619|157.07162|SB|40|Kolombangara Island|
+-8.11723|157.08854|SB|40|Mbohu Island|
+80.21466|56.57883|RU|40|Ostrov Mak-Klintoka|
+-47.90765|-74.86278|CL|40|Isla Juan Stuven|
+74.85103|-20.26703|GL|40|Kuhn Ø|
+-47.95663|-75.07279|CL|40|Isla Jungfrauen|
+-9.34257|150.23849|PG|40|Goodenough Island|
+-52.41508|-73.75193|CL|40|Islas Urrutia|
+60.00528|-43.68667|GL|40|Sammisoq|
+-52.42982|-74.01979|CL|40|Isla Escobar|
+20.42016|58.78937|OM|40|Jazīrat Maşīrah|
+-52.51053|-73.76792|CL|40|Isla Manuel Rodríguez|
+-52.51667|-73.95000|CL|40|Isla Freire|
+-11.61474|160.19052|SB|40|Rennell Island|
+-52.59347|-74.12238|CL|40|Isla Latorre|
+-50.64638|-74.39102|CL|40|Isla Chatham|
+-6.09830|120.49780|ID|40|Selayar Island|
+54.84972|-132.82111|US|40|Bay Islands|
+-25.79556|113.01996|AU|40|Dirk Hartog Island|
+54.94500|-132.90667|US|40|Bushy Island|
+69.91667|19.25000|NO|40|Ringvassøya|
+69.71667|-51.16667|GL|40|Arveprinsen Ejland|
+69.96500|19.12389|NO|40|Storholman|
+16.09860|-22.80865|CV|40|Ilha da Boa Vista|
+16.22587|-22.79778|CV|40|Ilhéu Derrubado|
+68.53423|-75.08149|CA|40|Foley Island|
+77.80203|-101.67328|CA|40|King Christian Island|
+-7.90496|129.72757|ID|40|Pulau Babar|
+7.56331|-12.66226|SL|40|Sherbro Island|
+7.58333|-12.55000|SL|40|Macauley Island|
+-2.69510|100.08910|ID|40|Pulau Pagai Utara|
+-2.75000|100.00000|ID|40|Kepulauan Pagai|
+-44.65843|-74.10290|CL|40|Isla Benjamín|
+76.36356|-18.81958|GL|40|Store Koldewey|
+0.42380|-50.29910|BR|40|Ilha Caviana de Dentro|
+38.89690|1.42449|ES|40|Isla Ratas|
+-54.94071|-70.58646|CL|40|Isla Guillermo|
+-54.95000|-70.98333|CL|40|Isla Ayudante|
+5.07306|119.81806|PH|40|Tihitihi Island|
+13.90474|-60.96794|LC|40|Saint Lucia Island|
+5.16010|120.23310|PH|40|Taletao Island|
+5.20149|119.99996|PH|40|Tawi-Tawi Island|
+-5.61890|133.04304|ID|40|Pulau Nuhuyut|
+76.67282|-18.72266|GL|40|Lille Koldewey|
+-5.11505|154.55809|PG|40|Pasu Island|
+76.67947|-90.12503|CA|40|North Kent Island|
+34.38840|134.82880|JP|40|Awaji Shima|
+39.59828|19.85231|GR|40|Corfu|
+55.80000|-6.20000|GB|40|Islay|
+55.80426|-6.43467|GB|40|Eilean nan Uan|
+-0.39019|-91.49929|EC|40|Isla Fernandina|
+55.12551|14.91394|DK|40|Bornholm|
+-2.22370|125.93547|ID|40|Pulau Sanana|
+-45.82013|-74.77385|CL|40|Islote Dirección|
+32.24065|130.08510|JP|40|Ebisu Jima|
+-2.01830|99.60980|ID|40|Pulau Taitaiumatsiteut|
+-2.20000|99.66667|ID|40|Sipura Island|
+60.05000|19.95000|AX|40|Styrsö|
+60.08017|19.76229|AX|40|Västerkläpp|
+25.99028|50.55083|BH|40|Bahrain Islands|
+26.15667|50.62139|BH|40|Sitrah|
+60.24145|20.22451|AX|40|Storholmen|
+-49.57056|-75.49542|CL|40|Isla Troncoso|
+-47.87031|-74.16161|CL|40|Isla Merino Jarpa|
+-19.52930|169.38569|VU|40|Tanna|
+14.83861|121.94278|PH|40|Polillo Island|
+15.00022|122.03048|PH|40|Karlagan Island|
+-49.85920|-75.24158|CL|40|Islotes May|
+19.28641|93.82117|MM|40|Ganga Kyun|
+19.35729|93.94182|MM|40|Shanhtwaing Kyun|
+10.57966|122.59410|PH|40|Guimaras Island|
+54.07447|-4.60589|IM|40|Saint Michaels Island|
+13.41362|144.64669|GU|40|Neye Island|
+75.59397|135.82454|RU|40|Ostrov Bel’kovskiy|
+70.38284|23.47110|NO|40|Olderfjordholmen|
+-0.82532|-89.42442|EC|40|San Cristóbal Island|
+70.41490|22.97619|NO|40|Sievjo|
+70.42996|23.27477|NO|40|Seiland|
+-0.26667|-90.70000|EC|40|Isla San Salvador|
+7.81986|98.28619|TH|40|Ko Pu|
+7.88333|98.43333|TH|40|Ko Sire|
+70.57455|23.57507|NO|40|Kjerringholmen|
+10.28028|104.01229|VN|40|Phu Quoc Island|
+63.46511|8.30416|NO|40|Sør Spersøya|
+63.53562|9.06356|NO|40|Slaveriet|
+63.54391|8.75618|NO|40|Hitra|
+63.60338|8.65116|NO|40|Rognøya|
+63.61540|8.86699|NO|40|Oløya|
+25.07826|-76.11757|BS|39.9|Windermere Island|
+25.17903|-76.24028|BS|39.9|Pigeon Cay|
+25.20938|-76.26704|BS|39.9|Levi Island|
+51.79278|-177.92861|US|39.8|Tanaga Island|
+25.48388|-76.70551|BS|39.8|Northern Eleuthera Island|
+51.80778|-177.74583|US|39.8|Barabara Island|
+-8.55217|158.12081|SB|39.5|Lire Island|
+56.59833|-132.80917|US|39.4|Mitkof Island|
+76.80325|-114.10400|CA|39.4|Emerald Isle|
+49.73524|-126.75940|CA|39.2|Nootka Island|
+49.82802|-126.97337|CA|39.2|Rosa Island|
+82.19130|-52.87638|GL|39.2|Castle Ø|
+71.26667|-52.75000|GL|39.1|Upernivik Ø|
+-8.31990|123.17340|ID|39.1|Pulau Adonara|
+-10.71887|165.93927|SB|39.0|Nendö Island|
+-10.83333|165.78333|SB|39.0|Nea|
+69.17187|161.27221|RU|38.9|Ostrov Markhayanovskiy|
+30.33333|130.50000|JP|38.7|Yaku-shima|
+-23.56167|151.16779|AU|38.7|Camp Island|
+1.28972|103.84167|SG|38.5|Pulau Saigon|
+69.48441|-95.66731|CA|38.4|Matty Island|
+58.95210|-3.10235|GB|38.3|Holm of Westquoy|
+58.95230|-2.70957|GB|38.3|Stack of Mustack|
+-45.57520|-74.35985|CL|38.3|Isla Rivero|
+-48.57120|-75.37259|CL|38.2|Isla Patricio Lynch|
+59.12378|-3.20213|GB|38.2|Park Holm|
+80.22944|53.01806|RU|38.2|Ostrov Gukera|
+70.93440|-71.71424|CA|38.2|Sillem Island|
+-54.74311|-64.09584|AR|38.0|Islotes Los Tres Fernández|
+-54.75949|-64.42805|AR|38.0|Isla Montegrosso|
+-54.79256|-64.54668|AR|37.9|Isla Mendieta|
+33.80000|10.90000|TN|37.9|Djerba Island|
+68.15327|14.20114|NO|37.9|Heimøya|
+-5.32132|147.10655|PG|37.9|Long Island|
+68.19700|14.41650|NO|37.8|Sagøya|
+68.26045|14.73129|NO|37.8|Ungsmaløya|
+7.46614|-81.78838|PA|37.8|Isla de Coiba|
+-18.95707|178.43689|FJ|37.7|Cibacibanivore Island|
+-19.01810|178.19725|FJ|37.7|Kadavu Island|
+64.66667|-40.50000|GL|37.7|Jens Munk Ø|
+22.48023|-73.89496|BS|37.6|Acklins|
+22.66667|-73.88333|BS|37.6|Gold Rock|
+-15.74633|168.18592|VU|37.4|Pentecost Island|
+39.94235|25.24330|GR|37.3|Lemnos|
+75.86825|-102.61959|CA|37.3|Alexander Island|
+-0.43393|98.43479|ID|37.3|Pulau Tanahbala|
+20.46152|-86.90048|MX|37.3|Isla Cozumel|
+37.73292|26.81186|GR|37.3|Nisí Sámos|
+53.89440|-130.66345|CA|37.2|Robert Island|
+53.97386|-130.47981|CA|37.1|Porcher Island|
+54.07097|-130.34843|CA|37.1|Lamppost Islet|
+-9.52662|161.47318|SB|37.1|Maramasike|
+-9.65444|161.43156|SB|37.1|Marau Islands|
+-0.26667|127.21667|ID|37.0|Pulau Tawa|
+-0.31488|127.12014|ID|37.0|Pulau Jojok|
+69.63436|-78.33153|CA|37.0|Koch Island|
+52.06361|-173.13361|US|36.9|Kuuchaxsis|
+52.07861|-173.52833|US|36.9|Amlia Island|
+34.32304|129.32192|JP|36.9|Shimayama Jima|
+34.54806|129.38944|JP|36.9|Kami-shima|
+38.47644|-28.35091|PT|36.8|Ilha do Pico|
+-51.28864|-74.75770|CL|36.8|Isla Jorge Montt|
+57.00611|-135.70361|US|36.8|Lava Island|
+11.58333|124.46667|PH|36.7|Biliran Island|
+69.11771|15.60476|NO|36.7|Litlelandsøya|
+12.07639|-68.85611|CW|36.7|Willemberg|
+68.93435|-100.25130|CA|36.7|Royal Geographical Society Islands|
+-0.85858|130.67318|ID|36.6|Pulau Batanta|
+-0.66878|-50.93409|BR|36.6|Ilha Mututi|
+30.59488|130.99540|JP|36.6|Tanega Shima|
+14.85679|-24.46622|CV|36.6|Ilhéu da Pena|
+-16.71667|168.25000|VU|36.6|Épi|
+23.28506|-75.09507|BS|36.5|Long Island|
+18.80232|93.63894|MM|36.5|Manaung Island|
+23.67306|-75.32043|BS|36.4|Newtown Cay|
+-40.38968|148.20521|AU|36.4|Cape Barren Island|
+-40.45000|148.17000|AU|36.4|Battery Island|
+59.98743|22.60376|FI|36.4|Lillholmen|
+60.00111|22.48046|FI|36.4|Björkholmsklobben|
+60.00546|22.69549|FI|36.4|Steket|
+60.07941|22.80688|FI|36.3|Gåsgrundet|
+38.72805|-27.21849|PT|36.2|Terceira Island|
+55.60000|-5.25000|GB|36.2|Isle of Arran|
+-12.18639|44.30250|KM|36.1|Mchakojou|
+-12.21999|44.44210|KM|36.1|Anjouan|
+72.77464|129.08249|RU|36.1|Ostrov Unguokhtakh-Aryta|
+72.80410|128.72200|RU|36.1|Ostrov Tonguskan-Aryta|
+72.84423|128.54228|RU|36.0|Ostrov Davyd-Aryta|
+12.50995|98.37746|MM|36.0|King Island|
+12.55000|98.45000|MM|36.0|Plantain Island|
+-15.38333|167.83333|VU|36.0|Aoba|
+12.68371|98.31634|MM|36.0|Taungthonlon|
+72.87870|129.32899|RU|36.0|Ostrov Nerya-Uolun-Aryta|
+72.90228|129.13055|RU|36.0|Ostrov Petrik-Khotugu-Aryta|
+72.91298|128.96919|RU|36.0|Ostrov Bobrovskiy-Bol'koyo|
+49.31832|154.61793|RU|35.9|Ostrov Zubchik|
+13.16457|-59.55208|BB|35.9|Barbados|
+-51.88651|-74.87398|CL|35.9|Isla Contreras|
+-51.91187|-75.00386|CL|35.9|Isla Morro|
+12.44163|122.57101|PH|35.9|Sibuyan Island|
+-50.61382|-75.31599|CL|35.8|Isla Duque de York|
+63.23333|-41.11667|GL|35.7|Kuppeløen|
+-50.55000|166.28333|NZ|35.7|Frenchs Island|
+63.33029|-41.51940|GL|35.6|Skjoldungen|
+-50.71667|166.13333|NZ|35.6|Auckland Island|
+30.05778|122.13806|CN|35.6|Zhoushan Dao|
+30.06742|121.97254|CN|35.6|Zhongdiao Shan|
+55.26056|-160.69500|US|35.5|Unga Island|
+68.07497|13.54607|NO|35.5|Ballstadøya|
+50.74914|156.36382|RU|35.5|Ostrov Shumshu|
+71.16667|-53.71667|GL|35.5|Ubekendt Ejland|
+2.00940|-50.42381|BR|35.4|Ilha de Maracá|
+68.11226|13.79519|NO|35.4|Kjeløya|
+-48.90225|-75.41323|CL|35.4|Isla Esmeralda|
+-48.92016|-75.64137|CL|35.4|Isla Ignacio|
+68.17993|13.98661|NO|35.4|Heimøya|
+48.00118|-122.44675|US|35.4|Whidbey Island|
+7.26712|117.17056|MY|35.3|Pulau Banggi|
+51.75860|-128.10711|CA|35.3|Stirling Island|
+51.76986|-128.02797|CA|35.3|Nalau Island|
+51.90266|-128.21401|CA|35.2|Goolden Islands|
+24.35000|-75.50000|BS|35.2|Fernandez Cay|
+4.14443|117.79360|ID|35.2|Pulau Sebatik|
+56.04194|-133.53861|US|35.1|Kosciusko Island|
+37.07257|25.48616|GR|35.1|Nisí Náxos|
+62.43374|-64.63080|CA|35.1|Loks Land|
+-7.85378|39.78041|TZ|35.0|Mafia Island|
+45.48338|-73.87589|CA|34.9|Île Mercier|
+45.50008|-73.66588|CA|34.9|Île de la Brunante|
+45.63538|-73.61498|CA|34.9|Île Boutin|
+-27.59801|-48.48584|BR|34.9|Ilha de Santa Catarina|
+45.69698|-73.47337|CA|34.8|Île aux Asperges|
+-5.74937|132.68555|ID|34.8|Pulau Toad|
+37.78845|20.76749|GR|34.7|Zakynthos|
+60.33908|-146.54148|US|34.7|Garden Island|
+37.90614|20.71175|GR|34.7|Nisída Ágios Nikólaos|
+9.85000|126.11667|PH|34.7|Isda Islet|
+9.91667|126.08333|PH|34.7|Siargao Islands|
+3.49980|125.63850|ID|34.7|Toade Sambo|
+-1.43262|149.61214|PG|34.7|Mussau Island|
+-1.51453|149.60002|PG|34.7|Nonaul Island|
+11.67907|98.48242|MM|34.7|Kisseraing Island|
+68.70747|-101.95979|CA|34.6|Jenny Lind Island|
+71.52725|137.62119|RU|34.5|Ostrov Yarok|
+52.65270|-129.10172|CA|34.5|Aristazabal Island|
+72.99206|74.46236|RU|34.5|Ostrov Shokal’skogo|
+16.72833|41.91083|SA|34.5|Farasān al Kabīr|
+16.83170|41.81056|SA|34.5|Jazā’ir Farasān|
+76.00156|-103.00298|CA|34.3|Massey Island|
+44.79111|14.41611|HR|34.3|Otok Cres|
+-0.24448|103.55545|ID|34.3|Pulau Concong|
+-0.30300|103.61684|ID|34.3|Pulau Basu|
+70.03443|-86.83316|CA|34.2|Crown Prince Frederik Island|
+12.93992|123.14119|PH|34.2|Burias Island|
+50.60357|-1.19759|GB|34.2|St Boniface Down|
+-6.87028|115.36056|ID|34.1|Pulau Kangean|
+-6.91667|115.50000|ID|34.1|Kepulauan Kangean|
+-6.96167|115.30694|ID|34.1|Pulau Sitangis|
+50.67948|-1.28764|GB|34.1|Isle of Wight|
+73.05141|-96.83424|CA|34.0|Prescott Island|
+11.71640|119.97410|PH|34.0|Bankil Island|
+71.03352|25.82645|NO|34.0|Makkaravjo|
+45.07528|14.61694|HR|33.9|Otok Krk|
+-5.40000|102.26667|ID|33.9|Pulau Enggano|
+40.69417|24.66118|GR|33.8|Thassos Island|
+34.73139|128.68611|KR|33.8|Kalgot-to|
+0.03333|-50.51351|BR|33.8|Ilha Jurupari|
+34.80444|128.68194|KR|33.8|Yundŭl-to|
+-52.96667|73.30000|HM|33.8|Red Island|
+-53.10000|73.50000|HM|33.7|Heard Island|
+-0.29405|-51.22740|BR|33.7|Ilha do Pará|
+-10.50000|121.83333|ID|33.7|Kepulauan Sawu|
+56.75580|-61.52026|CA|33.6|South Aulatsivik Island|
+1.01713|104.09640|ID|33.6|Pulau Traling|
+43.32000|16.63722|HR|33.4|Otok Brač|
+76.22499|95.98794|RU|33.3|Ostrov Taymyr|
+76.28639|95.37639|RU|33.3|Ostrova Skalistyye|
+51.43464|-127.95510|CA|33.2|O'Neil Islet|
+-18.33171|146.21567|AU|33.2|Hinchinbrook Island|
+-8.16667|127.93333|ID|33.2|Moa Island|
+-52.16412|-74.18777|CL|33.1|Isla Juan Guillermos|
+37.84391|24.87029|GR|33.1|Nisí Ándros|
+-45.55734|-73.78096|CL|33.1|Isla Ballico|
+-45.63688|-73.80428|CL|33.1|Isla Acuao|
+-52.31324|-74.14175|CL|33.1|Isla Cochrane|
+81.01149|60.88737|RU|33.0|Ostrov La-Rons’yer|
+-8.44580|157.39840|SB|33.0|Ndughiri Island|
+28.10000|-17.13333|ES|32.9|La Gomera|
+28.18166|-115.21872|MX|32.9|Cedros Island|
+46.96498|152.04590|RU|32.9|Ostrov Simushir|
+-4.64093|145.97483|PG|32.8|Karkar Island|
+6.34567|99.86349|MY|32.8|Langkawi Islands|
+80.95633|57.51906|RU|32.8|Ostrov Tsiglera|
+51.69278|-177.32389|US|32.7|Anamxix|
+-6.38510|134.47460|ID|32.6|Pulau Koba|
+32.65722|128.62417|JP|32.6|Shimayama Jima|
+32.69106|128.74263|JP|32.6|Fukue Jima|
+62.11685|-6.97923|FO|32.6|Streymoy|
+56.83333|8.75000|DK|32.6|Mors|
+20.73488|-156.92184|US|32.5|Poʻopoʻo|
+0.78333|-50.08333|BR|32.5|Ilha Jaburu|
+0.82469|-50.14436|BR|32.5|Ilha Curuá|
+74.06259|135.89813|RU|32.5|Ostrov Stolbovoy|
+55.00570|136.97662|RU|32.5|Ostrov Feklistova|
+50.70363|-126.45298|CA|32.5|Broughton Archipelago|
+-8.19380|130.98450|ID|32.4|Pulau Selaru|
+-8.51042|119.42235|ID|32.3|Pulau Tukoh Lebokboi|
+-8.72820|119.39520|ID|32.2|Nusa Batu|
+-8.25000|117.56667|ID|32.2|Pulau Moyo|
+81.18222|90.86694|RU|32.1|Ostrov Shmidta|
+77.06000|96.15667|RU|32.1|Ostrov Russkiy|
+-51.43192|-75.16336|CL|32.1|Isla Diego de Almagro|
+75.94023|-79.33777|CA|32.0|Coburg Island|
+68.50095|-104.75195|CA|32.0|Melbourne Island|
+72.70000|-55.41667|GL|32.0|Nutaarmiut|
+55.96850|-5.89033|GB|32.0|Eilean Dubh a' Chumhainn Bhig|
+52.41289|-128.37250|CA|32.0|Dowager Island|
+52.41559|-128.44013|CA|32.0|Factor Islets|
+7.50300|134.62200|PW|32.0|Palau Islands|
+80.82126|54.92891|RU|32.0|Ostrov Luidzhi|
+56.14536|-5.72951|GB|31.9|Eilean Beag|
+52.51241|-128.35550|CA|31.9|Susan Island|
+52.51695|-128.42837|CA|31.9|Nowish Island|
+-23.84818|-45.33522|BR|31.9|Ilha Bela|
+2.58333|111.33333|MY|31.8|Pulau Bruit|
+56.16711|-78.91631|CA|31.8|Mata Island|
+56.21710|-78.86632|CA|31.8|Dove Island|
+21.95299|-77.64036|CU|31.8|Cayo Las Casimbas|
+22.06053|-77.71305|CU|31.8|Cayo Noy|
+-52.19662|-74.88311|CL|31.7|Isla Medusa|
+54.12806|-165.91806|US|31.7|Akutan Island|
+-52.25155|-74.77402|CL|31.7|Isla Pacheco|
+-52.26276|-74.57238|CL|31.7|Isla Cornejo|
+-0.16117|98.43662|ID|31.6|Pulau Tanahmasa|
+-44.92828|-74.13091|CL|31.5|Isla James|
+-45.01667|-74.33333|CL|31.5|Isla Moraleda|
+-9.75947|-138.85271|PF|31.5|Motu Manu|
+-9.76529|-138.99941|PF|31.5|Hiva Oa|
+53.58283|-129.07004|CA|31.5|Hawkesbury Island|
+6.89132|158.22990|FM|31.5|Pohnpei Island|
+6.95075|158.29625|FM|31.5|Dehpehk|
+22.43955|-78.41161|CU|31.4|Cayos Las Cayamas|
+22.50098|-78.42705|CU|31.4|Cayo Coco Island|
+22.52777|-78.67491|CU|31.4|Cayo Botella|
+34.45750|126.25333|KR|31.3|Jindo|
+80.88486|79.54415|RU|31.3|Ostrov Ushakova|
+-8.79085|-140.03290|PF|31.3|Poiku|
+-8.86215|-140.13221|PF|31.3|Nuku Hiva Island|
+55.12943|-131.45210|US|31.3|Annette Island|
+16.58333|-24.33333|CV|31.2|Ilhas do Barlavento|
+16.61103|-24.26047|CV|31.2|Ilha de São Nicolau|
+55.21641|-131.43163|US|31.2|Pow Island|
+-14.28333|167.50000|VU|31.2|Gaua Island|
+22.11667|91.08333|BD|31.0|MacPherson Char|
+22.25872|91.12967|BD|31.0|South Hātia Island|
+81.46639|57.68000|RU|31.0|Ostrov Karla-Aleksandra|
+13.25355|-61.18410|VC|31.0|Saint Vincent|
+75.35803|82.02522|RU|30.9|Ostrov Bol’shoy|
+10.53030|119.84560|PH|30.9|Dumaran Island|
+-8.54971|143.43363|PG|30.9|Kiwai Island|
+9.19750|123.59639|PH|30.8|Siquijor Island|
+-16.68277|-179.86951|FJ|30.7|Natadrua Island|
+-16.81667|-179.93333|FJ|30.7|Naivonoi Island|
+7.95520|117.01984|PH|30.7|Balabac Island|
+60.40861|-172.72000|US|30.6|Saint Matthew Island|
+58.10000|11.45000|SE|30.5|Bråtö|
+-11.17268|132.52670|AU|30.4|Croker Island|
+56.30028|-79.83306|CA|30.4|Kugong Island|
+58.24722|11.66667|SE|30.4|Styggholmen|
+12.52910|123.69810|PH|30.2|Ticao Island|
+12.11707|-61.67872|GD|30.2|Grenada|
+80.69115|56.14424|RU|30.1|Ostrov Champa|
+49.66632|-124.40279|CA|30.0|Texada Island|
+58.67083|-160.92917|US|30.0|Hagemeister Island|
+-27.41667|153.43333|AU|30.0|Shifting Sand Island|
+-27.65422|153.40352|AU|29.9|Willes Island|
+-0.99181|134.88773|ID|29.8|Pulau Numfoor|
+-13.83333|167.46667|VU|29.8|Vanua Lava|
+70.63258|23.89861|NO|29.7|Kvaløya|
+76.65166|-101.06946|CA|29.7|Helena Island|
+34.70000|128.03333|KR|29.7|Che-do|
+60.45397|5.50852|NO|29.7|Øyrane|
+34.90083|127.93194|KR|29.7|Salgae-do|
+76.71837|-100.66939|CA|29.7|Berkeley Islands|
+38.71667|20.63333|GR|29.6|Lefkada|
+35.51230|27.20811|GR|29.6|Nisída Afóti|
+60.61081|5.54288|NO|29.6|Drangøyni|
+29.56633|-91.84623|US|29.6|Marsh Island|
+21.49627|91.87295|BD|29.6|Barchar|
+21.61117|91.95113|BD|29.6|Maheskhali Island|
+35.82148|27.20459|GR|29.6|Vrachonisída Mikró Trístomo|
+27.74196|-17.99930|ES|29.6|El Hierro|
+5.37292|100.24963|MY|29.5|Pulau Pinang|
+5.43152|100.30435|MY|29.5|Pulau Tikus|
+70.71139|83.43833|RU|29.4|Ostrov Nellya|
+70.71667|83.33333|RU|29.4|Ostrova Nikandrik|
+69.50111|-96.50073|CA|29.4|Tennent Islands|
+65.49365|12.22497|NO|29.4|Gårdsøya|
+57.12694|-153.17944|US|29.3|Sitkalidak Island|
+80.03293|59.44897|RU|29.3|Ostrov Sal’m|
+51.99989|-79.48556|CA|29.3|Charlton Island|
+-52.01006|-73.97051|CL|29.2|Islas Rennell|
+0.75000|103.43333|ID|29.2|Pulau Kundur|
+57.50771|-7.23490|GB|29.2|Eilean a' Cheòidh|
+57.52809|-7.18294|GB|29.2|Eabhal [Eaval]|
+57.13333|-7.31667|GB|29.2|Calvay|
+75.86834|-94.58449|CA|29.2|Baillie-Hamilton Island|
+62.21579|-6.87751|FO|29.2|Eysturoy|
+57.60000|-7.30000|GB|29.2|North Uist|
+79.56054|76.72196|RU|29.2|Ostrov Vize|
+36.77468|26.96488|GR|29.2|Vrachonisída Prásso|
+0.59650|103.22410|ID|29.2|Pulau Mendol|
+36.84452|27.14665|GR|29.2|Nisí Kos|
+11.25000|-60.66667|TT|29.1|Tobago|
+11.32169|-60.55847|TT|29.1|Booby Island|
+24.60629|-112.10884|MX|29.0|Isla Magdalena|
+-43.80621|-74.02801|CL|29.0|Isla Marta|
+40.16667|25.83333|TR|29.0|Imbros Island|
+-43.87248|-73.79981|CL|29.0|Isla Ascensión|
+-43.87304|-74.15586|CL|29.0|Islote María|
+24.98780|-112.19757|MX|29.0|Isla Magdalena|
+-13.25000|48.31667|MG|29.0|Nosy Tendraka|
+-13.31421|48.25899|MG|29.0|Nosy Be|
+22.38168|-72.94258|BS|28.9|Mayaguana|
+61.81707|-65.04754|CA|28.9|Edgell Island|
+51.54222|178.98333|US|28.8|Amchitka Island|
+72.55059|128.73779|RU|28.8|Ostrov Kyachi-Iyetin-Aryta|
+81.79422|58.54581|RU|28.8|Ostrov Rudol’fa|
+72.57096|128.37318|RU|28.8|Ostrov Khontuordakh-Aryta|
+64.38333|-51.10000|GL|28.8|Storø|
+72.58864|128.54828|RU|28.8|Ostrov Dulga-Aryta|
+72.61307|128.28255|RU|28.8|Ostrov Botulu-Aryta|
+24.20796|53.81001|AE|28.8|Abū al Abyaḑ|
+59.90917|-43.90083|GL|28.7|Itilleq|
+-44.61606|-73.70435|CL|28.7|Isla Cuptana|
+-44.66667|-73.83333|CL|28.7|Islotes Las Carabelas|
+-44.71667|-73.76667|CL|28.7|Grupo Abd el Krim|
+-8.38976|143.46930|PG|28.6|Purutu Island|
+17.04100|-61.68016|AG|28.6|Smith Island|
+44.24286|-68.35224|US|28.6|Johns Island|
+17.11431|-61.76925|AG|28.6|Vernon’s Island|
+44.26675|-68.41530|US|28.6|Rumell Island|
+-36.19608|175.41561|NZ|28.6|Great Barrier Island|
+-36.30818|175.47020|NZ|28.6|Bird Islet|
+54.87908|10.70473|DK|28.5|Lindø|
+54.94252|10.78572|DK|28.5|Langeland|
+-51.69091|-74.08118|CL|28.4|Isla Piazzi|
+-26.27741|-48.59064|BR|28.4|Ilha de São Francisco|
+77.38231|-72.00165|GL|28.4|Kiatak|
+43.14083|16.72833|HR|28.3|Otok Hvar|
+36.24072|22.99337|GR|28.3|Cythera|
+44.48583|14.97139|HR|28.2|Otok Pag|
+-46.90337|37.75452|ZA|28.2|Marion Island|
+22.71615|-74.17364|BS|28.2|Crooked Island|
+44.52667|15.02500|HR|28.2|Zakučenica|
+63.50474|-64.33058|CA|28.2|Brevoort Island|
+55.09173|-160.01587|US|28.2|Nagai Island|
+-13.50000|-38.96667|BR|28.2|Ilha de Tinharé|
+-43.31667|147.25000|AU|28.1|Woody Island|
+24.33333|123.83333|JP|28.1|Iriomote Jima|
+37.70890|126.45755|KR|28.1|Ganghwado|
+60.76667|-47.96667|GL|28.0|Nunarsuit|
+71.45118|-73.08103|CA|28.0|Adams Island|
+15.21429|-23.16021|CV|28.0|Ilha do Maio|
+64.76401|-172.36917|RU|27.9|Ostrov Arakamchechen|
+51.96417|177.46000|US|27.9|Kiska Island|
+-1.50610|123.52490|ID|27.9|Pulau Batupeti|
+52.09364|177.68103|US|27.8|Northeast Rocks|
+-0.91667|-48.21667|BR|27.8|Ilha de Colares|
+28.87163|-118.29237|MX|27.8|Isla de Adentro|
+-2.86177|-44.53497|BR|27.7|Ilha dos Carangueijos|
+37.59904|26.17033|GR|27.6|Nisí Ikaría|
+11.62796|98.25893|MM|27.6|Letsôk-aw Kyun|
+11.73670|98.27586|MM|27.6|Myeik Archipelago|
+43.72783|146.69471|RU|27.6|Ko Shima|
+43.73431|146.71265|RU|27.6|Kamo Shima|
+43.80048|146.84088|RU|27.6|Kamo Shima|
+54.70570|167.72017|RU|27.6|Ostrov Mednyy|
+35.88182|14.44908|MT|27.5|Malta|
+-15.65319|137.08231|AU|27.5|Wandikalarubun Islet|
+27.52087|-97.29054|US|27.4|North Bird Island|
+27.73948|-97.13166|US|27.4|Mustang Island|
+42.93611|17.17306|HR|27.4|Otočić Vrnik|
+42.94861|16.91806|HR|27.4|Korcula|
+11.04478|-16.10016|GW|27.4|Ilha de Imbone|
+11.10531|-16.13823|GW|27.4|Ilha de Orango|
+60.36611|-147.73944|US|27.4|Knight Island|
+38.64101|-28.03694|PT|27.4|Ilha de São Jorge|
+-21.16540|-175.20915|TO|27.3|Kanatea Island|
+-21.16928|-175.12670|TO|27.3|Mounu Island|
+71.53470|-53.26052|GL|27.3|Nûgâtsiaup Qeqertâ|
+47.23344|-61.94857|CA|27.3|Île du Havre Aubert|
+34.02620|-119.76505|US|27.3|Santa Cruz Island|
+47.40844|-61.83666|CA|27.2|Île Paquet|
+47.44264|-61.75826|CA|27.2|Île du Havre aux Maisons|
+47.56733|-61.49134|CA|27.2|Île à Arthur|
+8.32890|-78.84096|PA|27.2|Morro de Aguadilla|
+8.39221|-78.90748|PA|27.2|Isla del Rey|
+8.42785|-78.85816|PA|27.2|Isla de Mamey|
+50.23373|-125.13054|CA|27.1|Goepel Island|
+50.23590|-125.07900|CA|27.1|Read Island|
+70.13333|20.60000|NO|27.1|Arnøya|
+34.22861|129.25194|JP|27.1|Shimo-shima|
+-8.57642|151.13463|PG|27.1|Kiriwina Island|
+21.03333|110.41667|CN|27.1|Donghai Dao|
+60.35021|-64.52338|CA|27.0|Killiniq Island|
+-11.35473|154.16844|PG|27.0|Rossel Island|
+-11.38875|154.28522|PG|27.0|Diama Island|
+78.11839|107.19635|RU|26.9|Ostrov Malyy Taymyr|
+49.66662|-54.16481|CA|26.9|Fogo Island|
+78.16861|106.98694|RU|26.9|Ostrov Oktyabrenok|
+81.63500|63.10250|RU|26.8|Ostrov Yeva-Liv|
+25.44701|119.70178|CN|26.8|Gull Island|
+25.53972|119.77281|CN|26.8|Haitan Dao|
+72.26667|-55.33333|GL|26.8|Qeqertaq|
+81.66609|62.60857|RU|26.8|Ostrova Belaya Zemlya|
+62.65064|-74.24882|CA|26.7|Charles Island|
+26.30730|-97.21192|US|26.7|La Punta Larga|
+48.09989|-53.54809|CA|26.7|Pigeon Island|
+26.42118|-97.25275|US|26.7|Deer Island|
+48.13320|-53.73139|CA|26.7|Random Island|
+-0.40590|121.82750|ID|26.7|Kepulauan Sunsuri|
+-0.43500|121.78900|ID|26.7|Pulau Hoo|
+26.84450|-97.36776|US|26.7|Padre Island|
+27.12060|-97.39276|US|26.6|Cuba Island|
+36.20696|133.37060|JP|26.5|Tachima|
+64.61730|-65.43059|CA|26.5|Moodie Island|
+9.17454|124.71856|PH|26.5|Camiguin Island|
+53.13225|-129.14583|CA|26.5|Camp Islet|
+3.52239|117.35050|ID|26.4|Pulau Bangkudulis Besar|
+-11.24330|136.64300|AU|26.4|Marchinbar Island|
+-0.66094|127.20133|ID|26.3|Pulau Kosah|
+-0.76097|127.17409|ID|26.3|Pulau Gegoru|
+-45.48450|-73.97030|CL|26.2|Isla Luz|
+65.07549|35.69897|RU|26.2|Solovki|
+70.58433|-100.48920|CA|26.1|Umingmalik|
+9.48333|100.00000|TH|26.1|Ko Mat Lang|
+11.48333|-15.96667|GW|26.1|Ilha Formosa|
+77.22056|89.46500|RU|26.1|Ostrov Isachenko|
+42.77663|10.27788|IT|25.9|Isola d'Elba|
+60.76667|-46.76667|GL|25.9|Lille Tuttutooq|
+80.80000|58.33611|RU|25.9|Ostrov Viner-Nëyshtadt|
+60.85311|-46.44345|GL|25.9|Tuttutooq|
+-46.08574|-73.79382|CL|25.9|Isla Nalcayec|
+68.66667|-52.75000|GL|25.9|Saqqarliit|
+79.95000|51.41667|RU|25.9|Ostrov Novyy|
+79.96196|51.01728|RU|25.8|Ostrov Nortbruk|
+55.30389|-131.78639|US|25.8|Gravina Island|
+10.45500|106.83333|VN|25.8|Cù Lao Ong Go|
+52.43529|173.60114|US|25.8|Agattu Island|
+27.77345|128.94844|JP|25.8|Tokuno Shima|
+-40.40491|-62.16877|AR|25.8|Isla Flamenco|
+77.73504|-17.87511|GL|25.8|Île-de-France|
+7.04778|125.74417|PH|25.8|Samal Island|
+68.26767|-78.99835|CA|25.7|South Spicer Island|
+-20.77987|115.40315|AU|25.7|Barrow Island|
+24.44628|-111.82990|MX|25.7|Isla Santa Margarita|
+55.00000|12.33333|DK|25.7|Møn|
+74.90056|86.67889|RU|25.6|Ostrov Kolosovykh|
+-7.05167|155.76932|SB|25.6|Shortland Island|
+-7.08588|155.68745|SB|25.6|Sanaekiki Island|
+68.55099|-78.74834|CA|25.6|North Spicer Island|
+-51.87787|-73.74141|CL|25.6|Isla Newton|
+-51.96579|-73.76584|CL|25.6|Isla Hunter|
+70.31679|22.66326|NO|25.5|Stierdna|
+76.69442|148.99144|RU|25.5|Bennett Island|
+21.16667|107.45000|VN|25.5|Đảo Cái Bầu|
+80.15000|-19.58333|GL|25.5|Lynn Ø|
+28.31417|-80.68200|US|25.5|Meritt Island|
+28.49194|-80.72728|US|25.5|Pine Island|
+58.96706|-69.34855|CA|25.5|Îles Pikiuliik|
+-54.87193|-71.16768|CL|25.5|Isla Stewart|
+28.54139|-80.67255|US|25.5|Merritt Island|
+-54.90030|-71.31844|CL|25.5|Isla Ramón|
+19.30964|-81.29766|KY|25.4|Duck Pond Cay|
+59.08366|-69.06522|CA|25.4|Îles Ikirasakittuq|
+-48.25498|-74.43303|CL|25.4|Isla Van der Meulen|
+59.10037|-69.11522|CA|25.4|Îles Killiarusiq|
+73.08672|120.17022|RU|25.4|Ostrov Dyangylakh|
+-8.46650|123.00160|ID|25.4|Pulau Solor|
+41.34845|-70.78114|US|25.4|Edys Island|
+41.41511|-70.55281|US|25.4|Sarson Island|
+11.93333|98.48333|MM|25.3|Saganthit Kyun|
+21.74448|88.11843|IN|25.3|Sāgar Island|
+51.95139|179.60083|US|25.3|Semisopochnoi Island|
+-51.91667|-61.00000|FK|25.3|Weddell Island|
+-19.04148|-169.85814|NU|25.3|Niue|
+-53.50098|-73.63893|CL|25.3|Islotes Salvación|
+12.04888|102.29947|TH|25.3|Ko Chang|
+-11.65158|166.85681|SB|25.3|Vanikoro Islands|
+-13.75530|136.20250|AU|25.3|Bickerton Island|
+51.69171|3.89534|NL|25.2|Schouwen-Duiveland|
+51.73690|3.92035|NL|25.2|Dwars in den Weg|
+33.95000|-120.10096|US|25.1|Santa Rosa Island|
+62.75000|-42.16667|GL|25.1|Timmiarmiit|
+64.56667|40.41667|RU|25.0|Ostrova Lesnyye Koshki|
+64.61667|40.18333|RU|25.0|Ostrov Priluk|
+54.88406|-130.31103|CA|25.0|Pearse Island|
+59.81137|5.34699|NO|25.0|Litle Sjøbuholmen|
+64.69730|39.89585|RU|25.0|Ostrova Anfal|
+69.60659|-68.01231|CA|24.9|Aulitivik Island|
+17.73103|-64.79153|VI|24.9|Saint Croix Island|
+28.22723|-96.64026|US|24.8|Matagorda Island|
+-12.95000|-38.66667|BR|24.8|Ilha das Canas|
+28.32501|-96.51553|US|24.8|Vanderveer Island|
+-50.41382|-75.01979|CL|24.8|Isla García|
+-50.42848|-74.97587|CL|24.8|Isla Hocico de Caimán|
+46.96639|-56.32778|PM|24.8|Miquelon|
+-16.91952|49.89574|MG|24.8|Nosy Sainte Marie|
+-9.00952|160.20346|SB|24.7|Mboghotou Island|
+-9.03070|160.12060|SB|24.7|Nughulau Island|
+24.40000|124.20000|JP|24.7|Ishigaki Jima|
+-7.11404|131.75769|ID|24.6|Pulau Vatsori|
+38.85761|24.56790|GR|24.6|Nisí Skýros|
+63.35660|8.03422|NO|24.5|Smøla|
+-3.11927|152.59820|PG|24.5|Lihir Island|
+52.32333|-172.46611|US|24.5|Seguam Island|
+32.40686|130.27636|JP|24.4|Benzaiten|
+-10.68417|142.18500|AU|24.4|Prince Of Wales Island|
+70.14651|19.97377|NO|24.4|Lille-Skorøya|
+-48.63416|-75.33097|CL|24.4|Archipiélago Campana|
+70.18191|19.70079|NO|24.4|Vannøya|
+2.16667|97.26667|ID|24.4|Pulau Tuangku|
+22.21091|-77.87066|CU|24.3|Cayo Siche|
+-10.23921|123.37658|ID|24.3|Pulau Semau|
+22.30000|-78.00000|CU|24.3|Archipiélago de Camagüey|
+70.81667|-27.53333|GL|24.3|Storø|
+-1.12625|-48.30416|BR|24.3|Ilha do Papagaio|
+-2.96583|106.82144|ID|24.3|Pulau Lepar|
+8.57944|-61.06472|VE|24.3|Isla Grande de Curiapo|
+10.05111|125.21250|PH|24.3|Panaon Island|
+8.93472|-60.94778|VE|24.2|Isla Muraco|
+58.58250|23.25250|EE|24.1|Muhu|
+33.36058|-118.33452|US|24.1|Frog Rock|
+16.74792|-22.92688|CV|24.1|Sal Island|
+-12.32441|43.74378|KM|24.1|Mohéli Island|
+33.46808|-118.52730|US|24.0|Indian Rock|
+-23.07750|-44.22771|BR|24.0|Ilha do Arpoador|
+-23.11483|-44.16551|BR|24.0|Ilha do Abraão|
+70.91667|-51.95000|GL|24.0|Appat|
+58.27056|-134.50583|US|24.0|Douglas Island|
+37.60456|25.11964|GR|24.0|Nisí Tínos|
+57.98778|-136.47500|US|24.0|Yakobi Island|
+-27.08267|153.41515|AU|23.9|Moreton Island|
+77.96452|-20.02614|GL|23.9|Hagen Ø|
+-55.69122|-67.39498|CL|23.9|Isla Wollaston|
+11.83333|-16.08333|GW|23.8|Ilha de Pecixe|
+60.25000|-45.25000|GL|23.8|Sermersooq|
+60.02917|-44.30917|GL|23.8|Pamialluk|
+60.38333|-45.20000|GL|23.8|Kanajormiut|
+19.33458|121.45648|PH|23.8|Calayan Island|
+59.95972|-44.10861|GL|23.7|Qunnerit|
+21.90667|-160.14917|US|23.7|Ni‘ihau|
+13.75000|120.25000|PH|23.7|Lubang Islands|
+-49.01667|69.28333|TF|23.7|Île Foch|
+25.03042|-77.40431|BS|23.7|New Providence|
+25.08333|-77.35000|BS|23.7|Potter Cay|
+-43.59303|-74.71348|CL|23.7|Isla Guafo|
+37.05722|25.18750|GR|23.7|Nisí Páros|
+76.53056|112.40806|RU|23.7|Ostrov Severnyy|
+-7.08460|120.58580|ID|23.6|Pulau Tanahmalalla|
+-7.08830|120.68990|ID|23.6|Pulau Tanahjampea|
+14.11667|122.05000|PH|23.6|Alabat Island|
+-2.29484|-43.69022|BR|23.6|Ilha de Santana|
+2.92906|105.75166|ID|23.6|Jemaja Island|
+-3.50590|116.37934|ID|23.5|Pulau Sebuku|
+-7.13980|128.61820|ID|23.4|Pulau Damar|
+59.94013|5.48538|NO|23.4|Nesøya|
+32.95250|129.07722|JP|23.4|Nakadōri Jima|
+32.95681|128.98684|JP|23.4|Kushi Jima|
+39.39535|-31.26188|PT|23.4|Ilhéu do Cantario|
+60.06623|5.62488|NO|23.4|Flatøya|
+39.47552|-31.14538|PT|23.4|Ilhéu Alagoa|
+10.89503|98.21429|MM|23.3|Lampi Island|
+7.35000|122.91667|PH|23.3|Baongan Island|
+24.98024|-110.62162|MX|23.3|Isla San José|
+58.06722|-153.18194|US|23.3|Raspberry Island|
+56.50667|-154.62833|US|23.2|Tugidak Island|
+78.22614|-19.08728|GL|23.2|Stigbøjlen|
+23.57476|-75.88966|BS|23.2|Great Exuma|
+23.60000|-76.01667|BS|23.2|Griffins Cay|
+22.49183|91.48689|BD|23.2|Sandwīp Island|
+22.51972|91.50611|BD|23.2|Sandwīp Island|
+-15.63333|167.18333|VU|23.2|Île Souchounlagré|
+78.30379|-19.22873|GL|23.2|Ambolten|
+73.46667|75.75000|RU|23.1|Ostrov Vil’kitskogo|
+-0.45890|130.61469|ID|23.1|Pulau Gam|
+40.45818|25.58309|GR|23.1|Samothrace|
+33.18192|129.34483|JP|23.1|Toyaku Shima|
+60.60000|-1.10000|GB|23.1|Yell|
+20.05315|-72.79289|HT|23.1|Île de la Tortue|
+78.41840|-19.03814|GL|23.0|Parisøerne|
+-45.68154|-74.60330|CL|23.0|Isla Clemente|
+45.93333|-1.30000|FR|23.0|Île d'Oléron|
+58.52528|-152.50472|US|22.9|Shuyak Island|
+9.97479|98.20279|MM|22.9|Za Det Gyi Island|
+-10.67072|152.72885|PG|22.9|Misima Island|
+-1.60000|108.91667|ID|22.8|Pulau Karimata|
+-5.79833|112.65817|ID|22.8|Bawean Island|
+44.62876|-66.72558|CA|22.8|Rock Island|
+44.70624|-66.80752|CA|22.8|Grand Manan Island|
+77.42405|-70.74811|GL|22.8|Qeqertarsuaq|
+73.86667|-56.33333|GL|22.7|Qutdlikorssuit|
+52.63139|-170.69694|US|22.7|Yunaska Island|
+46.93737|-70.95039|CA|22.7|Orleans Island (historical)|
+38.57736|-28.69994|PT|22.7|Ilha do Faial|
+69.33443|-90.49985|CA|22.7|Harrison Islands|
+28.13517|121.12547|CN|22.6|Dalian Yu|
+28.13518|121.20360|CN|22.6|Yuhuan Dao|
+56.06886|-61.09071|CA|22.6|Tunungayualok Island|
+45.18056|141.24306|JP|22.6|Rishiri Tō|
+74.57573|-95.52134|CA|22.6|Griffith Island|
+-3.57017|128.49077|ID|22.6|Pulau Haruku|
+-15.34276|124.53820|AU|22.6|Augustus Island|
+17.33653|-62.75769|KN|22.6|Saint Kitts|
+60.52553|-146.04981|US|22.6|Hawkins Island|
+69.52081|161.52744|RU|22.5|Ostrov Glavnoye Upravleniye Severnogo Morskogo Puti|
+-16.82288|-151.48867|PF|22.5|Motu Horea|
+-27.10993|-109.42328|CL|22.5|Islote Tautara|
+49.54992|-54.73145|CA|22.4|Tilt Cove Island|
+45.60318|-73.81279|CA|22.4|Île Lacroix|
+-2.11117|41.06142|KE|22.4|Pate Island|
+78.78846|-19.49370|GL|22.4|Schnauder Ø|
+19.73006|-16.40132|MR|22.4|Et Tîdra|
+-39.14832|-61.95713|AR|22.4|Isla Trinidad|
+-0.07589|129.44852|ID|22.3|Pulau Gebe|
+52.14150|-128.42571|CA|22.3|Princess Alice Island|
+48.73294|-123.43594|CA|22.3|Isabella Island|
+63.67213|8.33431|NO|22.3|Frøya|
+-45.93898|-73.93155|CL|22.3|Isla Lira|
+48.93502|-123.58864|CA|22.3|Gulf Islands|
+-44.85705|-73.81720|CL|22.2|Isla Teresa|
+12.41881|-69.89744|AW|22.2|Indiaanskop|
+12.51300|-69.97508|AW|22.2|Aruba Island|
+17.64302|-61.79015|AG|22.2|Barbuda Island|
+56.51186|-61.47800|CA|22.2|Paul Island|
+80.15592|50.02753|RU|22.1|Ostrov Bryusa|
+18.79484|-110.97132|MX|22.1|Isla Socorro|
+-8.01943|156.58599|SB|22.1|Inijaru Island|
+59.25000|5.25000|NO|22.1|Karmøy|
+67.94112|13.09059|NO|22.1|Andøya|
+55.76444|-133.53194|US|22.1|Heceta Island|
+55.79583|-133.31139|US|22.1|Chapin Island|
+59.40109|5.21817|NO|22.1|Vestdalsøya|
+8.53333|-61.33333|VE|22.1|Isla Remolinos|
+7.95000|93.36667|IN|22.1|Katchall Island|
+53.07794|-129.42307|CA|22.0|Campania Island|
+50.86228|155.56774|RU|22.0|Ostrov Atlasova|
+64.23333|-40.86667|GL|21.9|Upernattivik|
+-24.85865|-47.72097|BR|21.9|Ilha Comprida|
+54.56320|-130.87536|CA|21.9|Dundas Island|
+54.60151|-130.86596|CA|21.9|Fitch Island|
+54.62293|-130.75928|CA|21.8|Holliday Island|
+-4.65000|55.40000|SC|21.8|L’Islette|
+-4.73333|55.51667|SC|21.8|Souris Island|
+74.10056|83.28472|RU|21.8|Ostrov Vostochnyy Kamennyy|
+74.10613|83.07287|RU|21.8|Ostrova Kamennyye|
+54.47278|11.14471|DE|21.8|Fehmarn|
+62.09458|-7.26002|FO|21.8|Vágar|
+59.77427|5.08293|NO|21.8|Perskapet|
+20.73339|107.00403|VN|21.7|Hòn Hai Cổ|
+52.84472|-169.81806|US|21.7|Chuginadak Island|
+32.19857|119.84985|CN|21.7|Taiping Chow (historical)|
+36.67556|24.44778|GR|21.7|Milos Island|
+34.43881|134.34787|JP|21.6|Funoko Shima|
+-51.09758|-74.24897|CL|21.6|Isla Esperanza|
+-20.62250|166.56166|NC|21.6|Ouvéa Island|
+34.50784|134.26632|JP|21.6|Shōdo Shima|
+69.48837|-101.11542|CA|21.6|Qikiqtagafaaluk|
+-1.28860|-90.43170|EC|21.6|Isla Santa María|
+79.11667|-17.66667|GL|21.6|Norske Øer|
+-55.82446|-67.48325|CL|21.6|Isla Jerdán|
+53.08333|4.83333|NL|21.6|Texel|
+10.90000|-65.26667|VE|21.6|Isla El Carenero|
+-55.84794|-67.71541|CL|21.6|Isla Hermite|
+61.51787|-6.83041|FO|21.6|Suðuroy|
+68.38420|-74.24809|CA|21.5|South Tweedsmuir Island|
+9.16667|92.78333|IN|21.5|Car Nicobar Island|
+55.09667|-132.77583|US|21.5|Sukkwan Island|
+-7.56220|127.40490|ID|21.5|Pulau Romang|
+81.01834|58.55620|RU|21.5|Ostrov Grili|
+-8.73460|115.53780|ID|21.5|Nusa Penida|
+54.86700|-79.41635|CA|21.4|Long Island|
+-20.20000|169.81667|VU|21.4|Anatom Island|
+-38.35820|145.36458|AU|21.4|French Island|
+-38.41667|145.35000|AU|21.4|Rams Island|
+18.92667|121.91000|PH|21.4|Camiguin Island|
+80.50000|54.16750|RU|21.3|Ostrov Nansena|
+-51.13530|-74.47330|CL|21.3|Isla Presidente Gabriel González Videla|
+24.04584|-74.49142|BS|21.3|San Salvador Island|
+1.61735|7.39637|ST|21.3|Príncipe Island|
+-40.78054|173.82253|NZ|21.3|Puotewheke (Scuffle Island)|
+-14.58775|125.15460|AU|21.3|Bigge Island|
+-40.81826|173.84019|NZ|21.3|Rangitoto ke te Tonga (D'Urville Island)|
+24.78333|125.33333|JP|21.2|Miyako Island|
+25.96382|-111.15476|MX|21.2|Isla del Carmen|
+52.05806|-176.11944|US|21.2|Great Sitkin Island|
+67.10065|-62.63015|CA|21.2|Padloping Island|
+48.47843|-123.05185|US|21.2|Utah Rock|
+24.42913|118.29884|TW|21.1|Jiangong Yu|
+48.60065|-123.16797|US|21.1|Pole|
+41.27363|-70.04325|US|21.1|Nantucket Island|
+41.30012|-70.25780|US|21.1|Tuckernuck Island|
+53.96250|-9.99028|IE|21.1|Achill Island|
+29.22218|-94.90881|US|21.1|Galveston Island|
+-44.84473|-75.10769|CL|21.1|Isla Guamblín|
+54.93083|-131.34556|US|21.1|Duke Island|
+24.97958|-80.54978|US|21.1|Plantation Key|
+54.91667|-162.31556|US|21.0|Deer Island|
+25.18040|-80.36617|US|21.0|Key Largo|
+25.32595|-80.29478|US|21.0|Pumpkin Key|
+-49.46043|-74.42881|CL|21.0|Islotes Sherris|
+-49.50064|-74.44253|CL|21.0|Islote Centro|
+-49.52412|-74.34221|CL|21.0|Isla Saumarez|
+74.55152|-97.50185|CA|21.0|Lowther Island|
+-44.23039|-74.00404|CL|21.0|Isla Chaffers|
+49.33288|-126.16961|CA|21.0|Flores Island|
+63.98663|-77.76226|CA|21.0|Mill Island|
+18.12805|-65.43351|PR|20.9|Vieques Island|
+18.14259|-65.35629|PR|20.9|Spanish Virgin Islands|
+83.06694|-40.58476|GL|20.9|East Jensen Island|
+-8.21796|125.58064|TL|20.9|Pulau Atauro|
+32.90004|-118.50091|US|20.9|San Clemente Island|
+62.25951|5.87293|NO|20.9|Hareidlandet|
+65.02434|24.73291|FI|20.9|Hailuoto|
+16.33333|-86.50000|HN|20.9|Islas de la Bahía|
+16.41667|-86.21667|HN|20.9|Isla Santa Elena|
+68.45260|16.16381|NO|20.8|Dieldasuolo|
+57.88694|-153.35611|US|20.8|Uganik Island|
+72.96667|-55.21667|GL|20.8|Maniitsoq|
+73.00000|-55.50000|GL|20.8|Puugutaa|
+65.58333|-53.05000|GL|20.7|Sermersuut|
+62.98723|7.55631|NO|20.7|Averøya|
+65.63333|-53.15000|GL|20.7|Qeqertarmiut|
+22.26137|113.94072|HK|20.7|Lantau Island|
+63.01368|7.40596|NO|20.7|Lauvøy,l|
+63.01833|7.58255|NO|20.7|Omfarøya|
+-17.06695|139.50000|AU|20.7|Bentinck Island|
+-17.06834|139.47722|AU|20.7|South Wellesley Islands|
+33.85196|132.36340|JP|20.7|Okikamuro-jima|
+-18.00543|179.34652|FJ|20.7|Dakui Island|
+33.90322|132.39287|JP|20.7|Sasa-jima|
+33.91667|132.25000|JP|20.7|Yashiro-jima|
+56.54806|-154.15917|US|20.7|Sitkinak Island|
+-1.28055|-44.98294|BR|20.7|Ilha Aracajá|
+-1.33333|-45.01667|BR|20.7|Ilha Urumaru|
+33.78806|129.72339|JP|20.7|Iki islands|
+-16.28333|39.90000|MZ|20.7|Nhialuque|
+-16.33333|39.85000|MZ|20.6|Ilha Angoche|
+-45.64841|166.57004|NZ|20.6|Resolution Island|
+21.70964|112.78544|CN|20.6|Shangchuan Dao|
+54.40972|-162.60111|US|20.6|Sanak Islands|
+47.41659|-54.24816|CA|20.6|Merasheen Island|
+47.41659|-54.34816|CA|20.6|Fish Island|
+35.21210|-75.68520|US|20.6|Little Hatteras Island (historical)|
+7.33523|93.68265|IN|20.6|Little Nicobar Island|
+35.27934|-75.52098|US|20.6|Great Island|
+-10.18361|142.26694|AU|20.6|Moa Island|
+-10.20000|142.26667|AU|20.6|Banks Island|
+35.40823|-75.48682|US|20.6|Hatteras Island|
+12.19004|52.22866|YE|20.6|‘Abd al Kūrī|
+6.60000|99.61667|TH|20.6|Ko Ta Ru Tao|
+-55.28333|-67.06667|CL|20.6|Medio Isla|
+55.26583|-133.35167|US|20.5|Suemez Island|
+61.78814|4.90494|NO|20.5|Værskytten|
+35.71768|-75.49711|US|20.5|Pea Island|
+52.22149|-127.97836|CA|20.5|Cunningham Island|
+21.62923|-106.57979|MX|20.5|Isla María Madre|
+61.86380|5.00601|NO|20.5|Bremangerlandet|
+74.59485|-18.94455|GL|20.5|Sabine Ø|
+-0.59143|-47.72666|BR|20.5|Ilha Cajutuba|
+6.68060|117.47440|MY|20.5|Pulau Jambongan|
+8.13333|93.50000|IN|20.4|Camorta Island|
+2.79720|104.16600|MY|20.4|Pulau Tioman|
+74.50000|-57.00000|GL|20.4|Holm Ø|
+57.50024|-61.83137|CA|20.4|Okak Islands|
+54.18833|-165.52861|US|20.4|Akun Island|
+48.63927|-122.98629|US|20.4|Skull Island|
+69.49194|67.23389|RU|20.3|Ostrov Litke|
+-2.77644|151.96255|PG|20.3|Tatau Island|
+58.78791|-3.20464|GB|20.3|Gallow Tuag (South Walls)|
+30.38242|-86.85635|US|20.3|Santa Rosa Island|
+30.40470|-86.67197|US|20.3|Makaph Island|
+42.15857|139.46969|JP|20.3|Okushiri Tō|
+58.85000|-3.30000|GB|20.3|Hoy|
+65.95000|12.60000|NO|20.3|Alsten|
+71.60119|-72.83095|CA|20.2|Dexterity Island|
+24.23852|-109.87717|MX|20.2|Isla Cerralvo|
+0.85000|104.16667|ID|20.2|Pulau Rempang|
+5.82345|95.30951|ID|20.2|Pulau We|
+-8.20570|128.93440|ID|20.2|Pulau Sermata|
+-46.40230|51.76145|TF|20.2|Île de la Possession|
+40.57960|-74.15062|US|20.1|Staten Island|
+-11.46724|136.47697|AU|20.1|Wessel Islands|
+56.38107|-61.66871|CA|20.1|Kikkertavak Island|
+64.49178|11.35609|NO|20.0|Otterøya|
+74.54639|85.92917|RU|20.0|Ostrov Pestsovyy|
+72.84789|-25.05569|GL|20.0|Ella Ø|
+64.58333|11.25000|NO|20.0|Otterøya|
+65.66730|-62.29689|CA|20.0|Angijak Island|
+-8.19398|119.06464|ID|20.0|Pulau Sangeang|
+74.51944|85.37083|RU|20.0|Ostrov Kruglyy|
+-43.91217|-73.25630|CL|20.0|Islote Caniao|
+-43.96404|-73.17970|CL|20.0|Isla Refugio|
+-7.44750|131.07840|ID|19.9|Pulau Wuliaru|
+57.20748|11.01589|DK|19.9|Hornfiskrøn|
+22.76667|113.56667|CN|19.9|Dajiaotou Dao|
+22.89920|113.47254|CN|19.9|Guantankou|
+62.20864|5.63810|NO|19.9|Gurskøya|
+1.00163|-49.99780|BR|19.9|Ilha do Franco|
+-6.67893|134.70234|ID|19.8|Pulau Workai|
+-22.56667|167.51667|NC|19.8|Île Ouatomo|
+72.72129|-55.91766|GL|19.8|Qaarsorsuaq|
+21.49675|-73.00636|BS|19.8|Little Inagua|
+60.75056|-78.41606|CA|19.8|Smith Island|
+-4.19930|133.43250|ID|19.8|Pulau Adi|
+-44.79007|-74.41768|CL|19.8|Isla Rowlett|
+69.29423|-90.58736|CA|19.8|Qikiqtarjuaq Island|
+21.79756|-71.72785|TC|19.7|Middle Caicos|
+21.81667|-71.66667|TC|19.7|Booby Island|
+-50.41672|-74.67460|CL|19.7|Isla Figueroa|
+-3.21173|127.73524|ID|19.7|Pulau Kelang|
+63.58972|-162.53083|US|19.7|Stuart Island|
+27.29616|-80.21616|US|19.7|Hutchinson Island|
+-5.30270|123.57880|ID|19.7|Wangi-wangi Island|
+27.47143|-80.30116|US|19.7|Coon Island|
+-1.14979|129.84681|ID|19.7|Pulau Deer|
+22.37240|-89.65794|MX|19.7|Isla Pájaros|
+27.79280|-80.42255|US|19.7|Snake Island|
+72.80139|-96.80095|CA|19.7|Pandora Island|
+18.66777|-91.71695|MX|19.7|Isla del Carmen|
+-52.88186|-73.58990|CL|19.7|Isla Emiliano Figueroa|
+15.19434|145.74829|MP|19.6|Saipan Island|
+55.35921|-133.55495|US|19.6|Baker Island|
+-6.58956|105.20281|ID|19.6|Pulau Panaitan|
+-42.46913|-73.51465|CL|19.6|Isla Quinchao|
+-14.26000|-170.64806|AS|19.6|Tulagamatuu Rock|
+-14.29250|-170.76694|AS|19.5|Nuutavana Rock|
+-51.82101|-75.01184|CL|19.5|Isla Ramírez|
+81.35555|58.97282|RU|19.5|Ostrov Raynera|
+50.07711|-125.00309|CA|19.5|Deadman Island|
+-2.83032|107.48689|ID|19.4|Pulau Hoorn|
+52.09680|-131.06621|CA|19.4|Kunghit Island|
+55.83260|-155.63321|US|19.4|Chirikof Island|
+60.23662|5.07946|NO|19.4|Sotra|
+63.26240|8.34402|NO|19.3|Marøya|
+60.34641|4.97673|NO|19.3|Langøyna|
+28.00030|-96.93360|US|19.3|San Jose Island|
+-40.25561|-62.07699|AR|19.3|Isla Creek|
+-9.07161|159.11943|SB|19.3|Pavuvu Island|
+28.12112|-96.87582|US|19.3|Ballou Island|
+77.07472|88.78806|RU|19.3|Ostrov Slozhnyy|
+-7.11472|114.33167|ID|19.2|Pulau Sapudi|
+81.15743|57.69678|RU|19.2|Ostrov Payyera|
+-51.33916|-60.13626|FK|19.2|Saunders Island|
+1.04956|103.36495|ID|19.1|Pulau Karimun Besar|
+-51.32767|-74.25791|CL|19.1|Isla Poblete|
+38.94755|118.55078|CN|19.1|Caofeidian|
+39.00000|118.56667|CN|19.1|Beigoutuo|
+60.84500|-148.03361|US|19.1|Esther Island|
+48.81597|154.11262|RU|19.1|Ostrov Shiashkotan|
+24.29759|53.19911|AE|19.1|Al Fīyay|
+24.38887|53.42088|AE|19.1|Ḩālat al Ḩayl|
+-15.96463|-5.70671|SH|19.1|Saint Helena Island|
+50.54962|-126.33633|CA|19.0|Cracroft Islands|
+50.56243|-126.27578|CA|19.0|Tide Pole Islet|
+69.83966|29.87847|NO|19.0|Skogerøya|
+80.66876|-95.50226|CA|19.0|Bjarnason Island|
+-9.39180|46.46219|SC|18.9|Squacco Island|
+-42.62000|148.14000|AU|18.9|Flowerpot Rocks|
+78.20222|-103.00626|CA|18.9|Thor Island|
+59.76701|-64.08151|CA|18.9|North Aulatsivik Island|
+68.20091|-66.39683|CA|18.8|Kekertaluk Island|
+63.16171|21.25097|FI|18.8|Sundbådan|
+12.34508|98.02624|MM|18.8|Thayawthadangyi Kyun|
+68.61763|-74.69813|CA|18.8|North Tweedsmuir Island|
+63.20507|21.41241|FI|18.8|Bändören|
+-8.73619|157.55140|SB|18.8|Tetepare Island|
+58.00000|11.71667|SE|18.8|Brattholmen|
+-8.23333|128.16667|ID|18.8|Pulau Lakor|
+18.14676|-68.68770|DO|18.8|Isla Saona|
+-3.85863|127.19595|ID|18.8|Pulau Ambelau|
+-7.30040|120.94350|ID|18.7|Pulau Kalao|
+59.80053|-80.03278|CA|18.7|Gilmour Island|
+77.53501|-85.14917|CA|18.7|Hoved Island|
+36.84677|25.89831|GR|18.7|Nisí Amorgós|
+75.95682|82.88036|RU|18.7|Ostrov Troynoy|
+37.61355|24.33200|GR|18.7|Nisí Kéa|
+36.97914|-25.10359|PT|18.7|Santa Maria Island|
+67.58412|-108.01897|CA|18.6|Ekalulia Island|
+60.68333|-0.83333|GB|18.6|Hunts Holm|
+-18.57147|-173.95364|TO|18.6|Matu’anua Island|
+-18.61186|-173.93362|TO|18.6|Pousini Island|
+-18.66125|-174.00923|TO|18.6|Lotuma Island|
+-52.01667|-74.58333|CL|18.6|Isla Maldonado|
+69.70000|-23.41667|GL|18.6|Turner Ø|
+-17.48583|-149.90220|PF|18.6|Irioa|
+11.53333|-16.33333|GW|18.6|Ilha Caravela|
+9.67361|125.94861|PH|18.6|Bucas Grande Island|
+-20.20028|149.00027|AU|18.6|Whitsunday Group|
+45.48344|-60.98181|CA|18.6|Spider Island|
+-54.49000|158.94000|AU|18.6|Tern Rock|
+-5.89945|12.84662|CD|18.5|Île de Mateba|
+49.21670|-2.13753|JE|18.5|Jersey|
+0.32882|-90.46944|EC|18.5|Isla Marchena|
+-54.60978|158.85896|AU|18.5|Macquarie Island|
+2.92475|108.85189|ID|18.5|Pulau Subi Besar|
+-51.28923|-59.62236|FK|18.5|Pebble Island|
+-54.07580|-73.32072|CL|18.5|Isla Carlos|
+-54.12176|-73.17837|CL|18.5|Isla Elizabeth|
+20.55000|-156.60000|US|18.5|Kaho‘olawe|
+13.05104|98.31138|MM|18.5|Round Island|
+69.58294|-139.08866|CA|18.4|Herschel Island|
+61.85442|-6.77899|FO|18.4|Sandoy|
+-2.98027|127.92078|ID|18.4|Pulau Boano|
+-9.33455|-140.08124|PF|18.4|Motu Kuee|
+11.20540|123.73980|PH|18.4|Bantayan Island|
+39.40000|121.38333|CN|18.4|Fengming Dao|
+-3.31218|127.57301|ID|18.4|Pulau Manipa|
+8.25209|117.30696|PH|18.4|Bugsuk Island|
+2.73111|125.38194|ID|18.3|Pulau Siau|
+70.85291|160.61913|RU|18.3|Ostrov Krestovskiy|
+21.60115|111.84847|CN|18.3|Ya Shan|
+21.62566|111.90803|CN|18.3|Hailing Dao|
+-15.60000|136.55000|AU|18.3|West Island|
+43.97750|15.07472|HR|18.3|Dugi Otok|
+57.78354|-61.78132|CA|18.3|Cod Island|
+44.13000|14.92889|HR|18.3|Otočić Magarčić|
+57.91945|19.04542|SE|18.3|Aurgrunn|
+14.00853|42.74506|YE|18.3|Jazīrat Jabal Zuqar|
+-8.19087|127.68602|ID|18.2|Pulau Leti|
+70.40000|-54.66667|GL|18.2|Qeqertannguaq|
+66.10000|12.58333|NO|18.2|Dønna|
+39.03333|8.41667|IT|18.2|Ìsola di Sant'Antìoco|
+57.11944|-170.26667|US|18.2|Haystack|
+5.32500|162.98200|FM|18.2|Kosrae Island|
+-48.46019|-74.34578|CL|18.2|Isla Farquhar|
+71.88561|-55.57256|GL|18.1|Skalø|
+51.80167|-176.35778|US|18.1|Kagalaska Island|
+37.42241|126.43531|KR|18.1|Daemaedorang|
+4.64070|118.47440|MY|18.1|Pulau Timbun Mata|
+4.66170|118.54210|MY|18.1|Pulau Tatagan Tatagan|
+-55.18595|-66.45496|CL|18.1|Islote Señal|
+-55.22697|-66.55885|CL|18.1|Isla Nueva|
+9.74512|100.02489|TH|18.1|Koh Phangan|
+11.24441|-15.72435|GW|18.1|Roxa|
+-44.65508|-74.53283|CL|18.0|Isla Stokes|
+24.49715|118.13272|CN|18.0|Mu Yu|
+24.48067|-110.33927|MX|18.0|Isla Espíritu Santo|
+-7.70000|108.85000|ID|18.0|Nusa Patkujang|
+-7.73131|108.90333|ID|18.0|Pulau Nusakambangan|
+59.06337|150.64189|RU|18.0|Ostrov Zav’yalova|
+55.86667|10.61667|DK|18.0|Samsø|
+-2.06540|134.36760|ID|18.0|Pulau Mioswaar|
+7.20005|116.89026|MY|17.9|Pulau Mandasiang Besar|
+36.97582|26.98105|GR|17.9|Kalymnos Island|
+69.38438|-81.66555|CA|17.9|Igloolik Island|
+68.46549|51.20554|RU|17.9|Ostrov Sengeyskiy|
+34.71553|11.19040|TN|17.9|Îles de Kerkenah|
+12.21925|98.04013|MM|17.9|Knap Island|
+18.04762|-87.92290|BZ|17.9|Ambergris Cay|
+65.86667|-36.65000|GL|17.9|Qiianarteq|
+9.06006|79.82151|LK|17.8|Mannar Island|
+11.43157|92.65182|IN|17.8|Rutland Island|
+11.56010|124.84580|PH|17.8|Oacon Islands|
+11.66667|124.78333|PH|17.8|Mandagaran Daco Island|
+50.77604|-126.74124|CA|17.8|Davidson Islet|
+-1.50559|135.19309|ID|17.8|Pulau Num|
+73.15056|76.46528|RU|17.8|Ostrov Neupokoyeva|
+15.35370|42.59436|YE|17.8|Kamaran Island|
+67.54589|-63.89925|CA|17.8|Broughton Island|
+68.81491|17.29475|NO|17.7|Andørja|
+-54.88021|-70.55778|CL|17.7|Isla O’Brien|
+40.61972|27.61694|TR|17.7|Marmara Adası|
+11.66222|102.56915|TH|17.7|Ko Kut|
+40.65667|27.54806|TR|17.7|Anataş Adacık|
+-47.07297|-74.35408|CL|17.7|Isla Javier|
+55.83333|-5.10000|GB|17.7|Isle of Bute|
+-58.41667|-26.33333|GS|17.7|Montagu Island|
+41.48000|-71.32000|US|17.7|Little Ida Lewis Rock|
+-10.11556|142.14471|AU|17.7|Badu Island|
+-47.83364|-74.55973|CL|17.6|Isla Porcia|
+64.88867|11.24027|NO|17.6|Inner-Vikna|
+64.89599|10.97634|NO|17.6|Mellom-Vikna|
+-21.66278|35.46778|MZ|17.6|Ilha do Bazaruto|
+3.52475|117.81354|ID|17.6|Pulau Bunyu|
+-17.30420|179.40326|FJ|17.6|Koro|
+65.66225|-37.06138|GL|17.6|Apusiaajik Island|
+73.58458|-107.88714|CA|17.6|Kilian Island|
+9.57139|106.27000|VN|17.6|Cù Lao Dung|
+9.59703|106.18166|VN|17.6|Cù Lao Tròn|
+9.66667|106.13333|VN|17.5|Cù Lao Nai|
+65.70000|-37.00000|GL|17.5|Ammassalik Archipelago|
+-11.68320|132.57109|AU|17.5|Endyalgout Island|
+36.65681|25.37061|GR|17.5|Nisída Porí|
+0.68874|127.41141|ID|17.5|Pulau Tidore|
+-46.68206|-75.23000|CL|17.5|Isla Aramís|
+-46.69746|-75.33566|CL|17.5|Isla Término|
+81.13417|50.68361|RU|17.5|Ostrov Artura|
+55.12444|-161.74417|US|17.5|Dolgoi Island|
+36.49992|126.36314|KR|17.5|Lindsay Island|
+-2.94152|150.87601|PG|17.5|Dyaul Island|
+11.25000|-16.21667|GW|17.5|Ilha de Uno|
+-36.77192|175.04686|NZ|17.5|Nani Island|
+-50.72400|-75.02338|CL|17.4|Isla Doñas|
+-54.11319|-70.37921|CL|17.4|Isla Wickham|
+68.21667|-29.91667|GL|17.3|Søkongen Ø|
+54.90439|8.33819|DE|17.3|Sylt|
+23.43357|117.05296|CN|17.3|Nan’ao Dao|
+23.44414|116.98492|CN|17.3|Nan’ao Haidao|
+15.86630|94.79997|MM|17.3|Pyinzalu Kyun|
+57.00000|-6.25000|GB|17.3|The Small Isles|
+57.00000|-6.33333|GB|17.3|Rùm|
+11.34187|103.00655|KH|17.3|Koh Kong|
+50.40108|-125.43108|CA|17.3|East Thurlow Island|
+68.00137|13.23121|NO|17.3|Kunna|
+59.00528|23.24639|EE|17.2|Vormsi|
+43.95000|47.80000|RU|17.2|Ostrov Lopatin|
+-17.67945|178.79115|FJ|17.2|Ovalau Island|
+-17.70695|178.75448|FJ|17.2|Naivimila Island|
+53.45007|-55.74794|CA|17.2|Fish Island|
+53.46678|-55.88125|CA|17.2|Island of Ponds|
+11.41550|119.85570|PH|17.2|Bogsok Island|
+-40.68000|145.03999|AU|17.2|Marys Island|
+67.41751|-107.96895|CA|17.1|Kanuyak Island|
+61.80041|-65.79759|CA|17.1|Lower Savage Islands|
+34.73595|139.40286|JP|17.1|Ō Shima|
+74.09758|82.60223|RU|17.0|Ostrov Zapadnyy Kamennyy|
+50.21931|-124.68967|CA|17.0|East Redonda Island|
+16.74040|-62.18983|MS|17.0|Montserrat|
+6.31197|120.55924|PH|17.0|Pangutaran Island|
+22.00000|90.51667|BD|17.0|Char Agasti|
+-19.68333|63.40000|MU|17.0|Diamond Island|
+42.99972|131.83278|RU|17.0|Russkiy Ostrov|
+76.62694|96.17417|RU|16.9|Ostrov Petersena|
+21.78053|-72.24554|TC|16.9|Providenciales Island|
+-1.81760|123.14260|ID|16.9|Pulau Tobunan|
+37.39704|24.42597|GR|16.9|Nisí Kýthnos|
+21.93128|-71.91484|TC|16.8|Major Hill Cay|
+-51.30851|-73.79467|CL|16.8|Isla Owen|
+47.37704|-122.42985|US|16.8|Maury Island|
+37.94183|23.50433|GR|16.8|Nisí Salamína|
+73.46667|-55.65000|GL|16.8|Anarusuk|
+47.42899|-122.47818|US|16.8|Vashon Island|
+-2.52959|-79.80827|EC|16.8|Isla Cabeza de Mate|
+-2.30323|147.81962|PG|16.8|Rambutyo Island|
+-10.59765|150.86460|PG|16.8|Sideia Island|
+73.55000|-55.98333|GL|16.8|Nuuluk|
+14.15400|145.20200|MP|16.8|Rota Island|
+9.65340|79.89010|LK|16.8|Kayts|
+1.63660|98.51070|ID|16.8|Pulau Musala|
+15.99834|40.07026|ER|16.8|Nora|
+77.28083|107.52833|RU|16.7|Ostrov Bol’shoy|
+69.78626|-83.76450|CA|16.7|Amherst Island|
+54.88333|10.33333|DK|16.7|Ærø|
+9.04981|98.30672|TH|16.7|Ko Bang Pilang|
+18.86870|121.36240|PH|16.7|Fuga Island|
+68.92217|16.46286|NO|16.7|Grytøya|
+60.09917|-148.15306|US|16.7|Bainbridge Island|
+9.13490|-60.91003|VE|16.6|Isla Siaguani|
+61.10972|4.81500|NO|16.6|Hogneskjela|
+69.55522|-67.54698|CA|16.6|Aulitiving Island|
+55.32055|-160.40657|US|16.6|Popof Island|
+-8.74563|158.21871|SB|16.6|Ndovele Island|
+53.78333|-166.19139|US|16.6|Sedanka Island|
+3.16667|106.25000|ID|16.6|Pulau Siantan|
+-9.40740|142.68861|AU|16.6|Saibai Island|
+-48.40997|-74.09441|CL|16.6|Isla Ofhidro|
+74.55639|79.45389|RU|16.6|Ostrov Sverdrupa|
+4.67232|119.45777|PH|16.6|Puh Puh Island|
+68.82371|17.00352|NO|16.5|Rálli|
+36.57580|26.36221|GR|16.5|Nisí Astypálaia|
+36.60407|26.39042|GR|16.5|Nisída Vági|
+58.32532|-67.59009|CA|16.5|Qikirtajuaq Island|
+47.64995|-55.99834|CA|16.5|Long Island|
+-10.61433|150.98469|PG|16.5|Basilaki Island|
+-7.67900|131.03390|ID|16.5|Pulau Seira|
+11.56667|-15.55000|GW|16.5|Ilha de Bolama|
+55.13694|-159.54944|US|16.5|Big Koniuji Island|
+45.25698|-74.10753|CA|16.5|La Petite Île|
+45.27398|-74.08453|CA|16.5|Île Brisebois|
+26.53740|53.96820|IR|16.5|Kish Island|
+39.12917|23.68639|GR|16.5|Nisí Skópelos|
+3.82399|-159.27073|KI|16.4|Te Nupa|
+9.54362|138.16936|FM|16.4|Gagil-Tamil Island|
+65.66898|11.85687|NO|16.4|Vega|
+63.20637|8.02432|NO|16.4|Holmen|
+-5.94109|124.01633|ID|16.4|Pulau Binongko|
+60.33100|21.94863|FI|16.4|Liikamaa|
+67.93413|-109.00243|CA|16.4|Lewes Island|
+60.34825|21.89801|FI|16.4|Raumansuunkari|
+-1.95460|123.81010|ID|16.4|Pulau Bokan|
+3.79444|126.79167|ID|16.3|Pulau Kaburuang|
+18.03100|-63.04486|SX|16.3|Pond Island|
+17.33333|-87.91667|BZ|16.3|Douglas Cay|
+-33.61787|-78.88707|CL|16.3|Islote Juanango|
+-45.25000|166.91667|NZ|16.3|Secretary Island|
+10.64680|124.34220|PH|16.3|Pacijan Island|
+43.04500|16.15167|HR|16.3|Otok Vis|
+38.69467|1.46919|ES|16.2|Isla de Formentera|
+5.31667|115.21667|MY|16.2|Pulau Labuan|
+0.78889|103.83611|ID|16.2|Pulau Binga|
+0.83333|103.78333|ID|16.2|Pulau Sugi|
+18.11000|145.77300|MP|16.2|Pagan Island|
+55.61667|12.61667|DK|16.2|Amager|
+56.55722|-157.16917|US|16.2|Sutwik Island|
+55.67907|12.59844|DK|16.2|Christiansholm|
+20.76253|121.83769|PH|16.2|Itbayat Island|
+38.33483|20.74897|GR|16.1|Nisída Perapigádi|
+-55.03333|-66.95000|CL|16.1|Isla Picton|
+31.69613|129.71772|JP|16.1|Shimokoshiki Jima|
+9.59639|123.80861|PH|16.1|Panglao Island|
+-54.36559|-72.46405|CL|16.1|Isla Kempe|
+62.26600|-6.53038|FO|16.1|Borðoy|
+-7.93559|-14.30715|SH|16.1|Boatswainbird Island|
+29.72536|122.13209|CN|16.1|Liuheng Dao|
+-12.04420|136.22070|AU|16.1|Inglis Island|
+10.73861|125.71806|PH|16.1|Homonhon Island|
+-25.41639|-48.30250|BR|16.1|Ilha das Peças|
+-25.41674|-48.29309|BR|16.1|Ilha das Peças|
+12.88444|92.68787|IN|16.1|Interview Island|
+10.41291|-62.72786|VE|16.1|Isla Antica|
+51.36797|0.84847|GB|16.0|Dutchman's Island|
+17.15249|-62.58673|KN|16.0|Nevis|
+50.75002|-55.58132|CA|16.0|Bell Island|
+68.51756|-110.85275|CA|16.0|Edinburgh Island|
+-5.61530|132.77802|ID|16.0|Pulau Kaidulah|
+42.73333|17.65000|HR|16.0|Otočić Borovac|
+42.79444|17.34556|HR|16.0|Otočić Pomeštak|
+37.44931|25.38075|GR|16.0|Mykonos|
+69.83446|-91.56676|CA|16.0|Astronomical Society Islands|
+69.85116|-91.45005|CA|16.0|South Island|
+46.28333|49.80000|KZ|16.0|Ostrov Dzhambaysk|
+76.01667|97.00000|RU|15.9|Ostrov Kolchaka|
+23.68116|-74.86139|BS|15.9|Rum Cay|
+45.36444|141.03306|JP|15.9|Rebun Tō|
+45.44903|140.98760|JP|15.9|Gome Jima|
+66.73471|42.55331|RU|15.9|Ostrov Morzhovets|
+-10.47971|-138.64265|PF|15.9|Fatu Hiva|
+7.50000|99.08333|TH|15.8|Ko Kam Yai|
+13.25270|123.99910|PH|15.8|Batan Island|
+31.42384|-81.26204|US|15.8|Hog Hammock|
+31.50606|-81.21176|US|15.8|Little Bay Hammock|
+76.56496|-69.73510|GL|15.8|Saunders Island|
+31.70539|-114.68250|MX|15.7|Isla Gore|
+26.00556|119.34028|CN|15.7|Nantai Dao|
+27.38391|128.61062|JP|15.7|Okinoerabujima Island|
+34.30472|126.71167|KR|15.7|Nojŏk-to|
+-7.44714|157.77026|SB|15.7|Vaghena Island|
+57.46702|-79.83303|CA|15.7|Sleeper Islands|
+11.96667|93.00000|IN|15.7|Havelock Island|
+74.48583|84.67444|RU|15.7|Ostrov Podkova|
+-16.59657|11.70168|AO|15.7|Ilha dos Tigres|
+57.55034|-79.74971|CA|15.7|Kidney Island|
+-17.88525|-178.30686|FJ|15.6|Late-i-Viti Island|
+33.11166|139.79452|JP|15.6|Hachijō Jima|
+44.91313|50.03977|KZ|15.6|Ostrov Kulaly|
+61.88386|-93.08338|CA|15.6|Bibby Island|
+73.99549|84.13113|RU|15.6|Ostrov Rastorguyeva|
+70.51667|-26.25000|GL|15.6|Ujuaakajiip Nunaa|
+54.09667|-165.05750|US|15.6|Tigalda Island|
+56.57633|-169.59295|US|15.6|Saint George Island|
+-0.32830|122.11490|ID|15.6|Pulau Kalia Kecil|
+47.33306|-3.18700|FR|15.6|Belle-Île|
+45.55761|47.96895|RU|15.6|Ostrov Zyudev|
+53.30022|-80.00001|CA|15.5|North Twin Island|
+26.81080|53.25000|IR|15.5|Jazīreh-ye Lāvān|
+38.01762|-75.26602|US|15.5|Pitts Island|
+-1.66318|-49.47031|BR|15.5|Ilha Tucupi|
+28.13333|129.23333|JP|15.5|Kakeroma Jima|
+36.78333|12.00000|IT|15.5|Isola di Pantelleria|
+36.97382|24.70360|GR|15.5|Nisí Sífnos|
+30.84218|-81.47787|US|15.5|Flood Island|
+24.32589|52.60128|AE|15.5|Sir Bani Yas Island|
+22.71952|-79.49287|CU|15.5|Cayo Fragoso|
+48.42288|-122.85018|US|15.5|Aleck Rocks|
+53.40807|5.36489|NL|15.4|Terschelling|
+49.14298|-125.86122|CA|15.4|Ducking Island|
+73.86028|124.52472|RU|15.4|Ostrov Dunay-Aryta|
+49.20212|-125.85543|CA|15.4|Columbia Islet|
+18.32523|-64.84764|VI|15.4|Jack Rock|
+70.05229|18.72251|NO|15.4|Ruobbá|
+78.33516|-88.19979|CA|15.4|Ulvingen Island|
+22.23451|114.18564|HK|15.4|Tong Po Chau|
+-8.90399|-139.55187|PF|15.4|Ua Huka|
+69.58530|161.81432|RU|15.4|Ostrov Sukharnyy|
+39.05412|-28.01188|PT|15.4|Ilha Graciosa|
+20.87093|106.78294|VN|15.4|Bãi Nhà Mạc|
+67.10351|14.07606|NO|15.3|Sandhornøya|
+37.44145|24.91922|GR|15.3|Nisí Sýros|
+78.72538|-74.42963|CA|15.3|Pim Island|
+56.45531|-6.92340|GB|15.2|Carnan Mor|
+56.51642|-6.76414|GB|15.2|Soa Island|
+55.87944|-134.24611|US|15.2|Coronation Island|
+36.40572|25.45682|GR|15.2|Santorini Island|
+37.72363|23.49267|GR|15.2|Aegina|
+-37.10573|-12.28284|SH|15.2|Tristan da Cunha|
+-7.17639|115.82361|ID|15.2|Pulau Sepanjang|
+0.32278|127.39727|ID|15.2|Pulau Makian|
+50.64707|-126.99423|CA|15.1|Malcolm Island|
+-21.37951|-174.93482|TO|15.1|‘Eua|
+-22.10632|149.89883|AU|15.1|Allendale Island|
+-49.64500|178.81917|NZ|15.1|Bollons Island|
+69.35250|34.16778|RU|15.1|Ostrov Kil’din|
+-49.66667|178.76667|NZ|15.1|Antipodes Island Group|
+44.76944|14.77417|HR|15.1|Otok Rab|
+-3.59389|123.11250|ID|15.1|Pulau Menui|
+59.99013|20.13087|AX|15.1|Äspholm|
+56.85018|-79.84975|CA|15.1|Split Island|
+80.27852|55.31344|RU|15.0|Ostrov Breydi|
+69.26944|59.07556|RU|15.0|Ostrov Dolgiy|
+-55.56528|-67.66125|CL|15.0|Isla Grevy|
+-45.49326|-74.49269|CL|15.0|Isla Garrido|
+-8.47634|113.34182|ID|15.0|Pulau Nusabarung|
+64.91306|10.76306|NO|15.0|Hesttangskjæran|
+56.71690|-79.53299|CA|15.0|Johnson Island|
+-44.60516|-74.76306|CL|15.0|Isla Ipún|
+69.98328|20.82908|NO|15.0|Gávvir|
+69.76779|-82.66585|CA|15.0|Ormonde Island|
+70.00000|21.05000|NO|15.0|Lille Hakstein|
+31.35194|121.75639|CN|14.9|Yuanyuan Sha|
+63.05051|-66.91018|CA|14.9|Chase Island|
+49.12000|154.53083|RU|14.9|Ostrov Kharimkotan|
+-22.28028|150.50778|AU|14.9|Townshend Island|
+7.01070|118.48040|PH|14.9|Mapun Island|
+7.01667|118.50000|PH|14.9|Cagayan Sulu Islands|
+7.53612|-81.15719|PA|14.9|Isla Cébaco|
+69.16353|-101.55487|CA|14.9|Taylor Island|
+-13.27244|-176.14749|WF|14.9|Île Luaniva|
+76.14036|152.70981|RU|14.8|Ostrov Zhokhova|
+38.96027|53.04812|TM|14.8|Ogurja Ada|
+60.40738|5.12686|NO|14.8|Færøyna|
+-40.53000|148.17000|AU|14.8|Clarke Island|
+-2.72246|-42.08087|BR|14.8|Ilha do Caju|
+20.95734|107.50773|VN|14.8|Đảo Trà Bản|
+51.94426|178.51856|US|14.8|Little Sitkin Island|
+59.36504|-153.44601|US|14.8|Augustine Island|
+44.58611|14.39694|HR|14.8|Otok Lošinj|
+44.59167|14.41833|HR|14.8|Veli Osir|
+69.86194|20.61643|NO|14.7|Ulisuolu|
+54.42320|137.83487|RU|14.7|Ostrov Belichiy|
+62.71386|6.78683|NO|14.7|Otrøya|
+54.71710|8.49647|DE|14.7|Föhr|
+-8.06112|127.18200|ID|14.7|Pulau Kisar|
+50.43293|-125.85297|CA|14.7|Hardwicke Island|
+16.24533|119.97766|PH|14.7|Pusong Island|
+-15.11135|128.14490|AU|14.7|Adolphus Island|
+-0.67719|-47.92262|BR|14.7|Ilha Mutucal|
+-16.62311|-151.49759|PF|14.6|Tahaa|
+-16.63333|-151.50000|PF|14.6|Îles Sous le Vent|
+-2.41623|-43.81838|BR|14.6|Ilha Cararaim|
+-2.44799|-43.77490|BR|14.6|Ilha Cangata|
+25.40724|36.87476|SA|14.6|Shaybārā|
+49.69964|-124.13608|CA|14.6|Nelson Island|
+49.46858|-123.38563|CA|14.6|Alexandra Island|
+11.72676|98.04117|MM|14.6|Bentinck Island|
+54.46972|137.60944|RU|14.6|Ostrov Malyy Shantar|
+13.25000|123.86667|PH|14.6|Poro Island|
+1.40875|125.25737|ID|14.6|Pulau Mandolang|
+1.52340|125.28640|ID|14.6|Pulau Kakole|
+47.33583|152.47583|RU|14.6|Ostrov Ketoy|
+-8.04951|143.61984|PG|14.6|Uapumba Island|
+55.90330|-60.79959|CA|14.6|Ukasiksalik Island|
+44.17397|-68.70586|US|14.6|Rabbit Island|
+-40.30571|-9.99687|SH|14.6|Gough Island|
+43.93252|-59.92802|CA|14.6|Sable Island|
+37.50060|130.86059|KR|14.5|Ulleung-do|
+56.60965|-6.58359|GB|14.5|Anlaimh Eilean|
+-53.30000|-74.16667|CL|14.5|Isla Recalada|
+61.33333|-48.65000|GL|14.5|Toornaarsuk|
+34.71572|-76.46603|US|14.5|Horse Island|
+34.81405|-76.37297|US|14.5|Inner Grass Lump|
+-1.37702|-89.67343|EC|14.5|Isla Española|
+14.79556|122.18611|PH|14.5|Patnanongan Island|
+2.60525|-77.87082|CO|14.5|Isla Chamón|
+29.14028|121.93778|CN|14.4|Nantian Dao|
+44.97417|50.29472|KZ|14.4|Ostrov Morskoy|
+51.94173|-55.35667|CA|14.4|Belle Isle|
+37.16486|24.48119|GR|14.4|Nisí Sérifos|
+20.42135|121.96047|PH|14.4|Batan Island|
+47.74802|153.01323|RU|14.4|Ostrov Rasshua|
+55.93547|-79.03570|CA|14.4|Innetalling Island|
+-9.94319|-139.08743|PF|14.4|Tahuata|
+34.43153|127.21919|KR|14.4|Monyeodo|
+34.46121|127.17686|KR|14.4|Geogeumdo|
+-11.26360|166.52922|SB|14.4|Utupua|
+19.08930|121.22680|PH|14.3|Dalupiri Island|
+10.72218|103.24351|KH|14.3|Koh Rong|
+-44.28333|-176.21667|NZ|14.3|Pitt Island|
+-17.07878|177.23486|FJ|14.3|Nanuyanikucuve Island|
+67.50081|-108.40231|CA|14.3|Algak Island|
+-17.11130|177.23924|FJ|14.3|Naviti Island|
+-11.23026|153.15696|PG|14.3|Pana Tinani Island|
+25.49871|119.31053|CN|14.3|Jiangyin Dao|
+59.97750|-43.43611|GL|14.3|Qernertoq|
+62.93333|-41.55000|GL|14.3|Griffenfeld Ø|
+-4.07714|145.03770|PG|14.2|Manam Island|
+65.35000|-39.75000|GL|14.2|Simîtakajâ|
+19.96667|92.98333|MM|14.2|Myengun Kyun|
+63.11667|-50.80000|GL|14.2|Mannisaat|
+-6.86411|156.05784|SB|14.2|Shortland Islands|
+12.52293|122.25581|PH|14.2|Ginablan Island|
+-4.08093|153.62148|PG|14.2|Ambitle Island|
+67.94902|15.00026|NO|14.2|Engeløya|
+-3.95710|134.10980|ID|14.1|Pulau Aiduma|
+-0.21890|122.26420|ID|14.1|Pulau Takuhak|
+60.40000|18.41667|SE|14.1|Gräsö|
+56.96615|-7.46825|GB|14.1|Heabhal [Sheabhal] [Heaval]|
+2.51450|109.04485|ID|14.1|Pulau Serasan|
+-17.16495|-179.00930|FJ|14.1|Vonota Island|
+-13.45000|136.16667|AU|14.1|Isle Woodah|
+-42.05944|-72.52917|CL|14.0|Isla Cabras|
+-42.10938|-72.60168|CL|14.0|Isla Abel|
+60.26388|22.13623|FI|14.0|Getingen|
+0.28289|-50.15498|BR|14.0|Ilha de Jurupari|
+70.31764|-112.03704|CA|14.0|George Island|
+-3.98422|131.39940|ID|14.0|Pulau Gorom (Goran) Laut|
+-2.47064|133.55633|ID|14.0|Pulau Amutu Besar|
+-40.43097|144.83851|AU|14.0|Bears Island|
+-40.44000|144.91000|AU|13.9|Three Hummock Island|
+43.50000|146.16667|RU|13.9|Habomai Islands|
+67.91755|-108.11903|CA|13.9|Fishers Island|
+34.60806|127.79778|KR|13.9|Pam-sŏm|
+69.39778|67.11000|RU|13.9|Ostrov Ngonyartso|
+23.54103|119.53191|TW|13.9|Jilong Yu|
+-2.69443|-42.23890|BR|13.9|Ilha da Melancieira|
+48.08333|153.21667|RU|13.9|Ostrov Matua|
+49.48519|-124.28970|CA|13.9|Lasqueti Island|
+13.71224|42.72557|YE|13.9|Jazīrat al Ḩanīsh al Kabīr|
+-6.72569|131.55440|ID|13.9|Pulau Molu|
+-9.78566|161.97052|SB|13.9|Ulawa Island|
+-51.34439|-59.67508|FK|13.9|Broken Island|
+-51.35185|-59.75023|FK|13.9|Golding Island|
+25.63456|36.50328|SA|13.9|Mashābih|
+21.46205|-106.42598|MX|13.9|Isla María Magdalena|
+35.39862|26.92363|GR|13.9|Kasos Island|
+35.42333|26.94222|GR|13.9|Vrachonisída Nisáki|
+11.84926|-64.60171|VE|13.8|Isla Blanquilla|
+56.63739|-61.13443|CA|13.8|Dog Island|
+26.51591|-82.10648|US|13.8|Galt Island|
+-16.47512|-179.93768|FJ|13.8|Tivativa Island|
+36.59547|27.83310|GR|13.8|Nisí Sými|
+11.01811|98.52536|MM|13.8|Kau-ye Kyun|
+36.38833|27.37902|GR|13.8|Nisída Ágios Konstantínos|
+-18.59211|179.89404|FJ|13.7|Moala|
+-40.53000|144.75000|AU|13.7|Fleurieu Group|
+-46.09137|50.22666|TF|13.7|Île aux Cochons|
+-41.18333|174.31667|NZ|13.7|Arapawa Island|
+36.04944|14.25000|MT|13.7|Gozo|
+-21.23509|-159.78035|CK|13.7|Rarotonga|
+2.34831|128.15803|ID|13.6|Pulau Rau|
+37.14453|-75.87163|US|13.6|Smith Island|
+37.23847|-75.88798|US|13.6|Mockhorn Island|
+5.70190|95.07690|ID|13.6|Pulau Breueh|
+59.51944|18.60250|SE|13.6|Norra Ljusterö|
+18.42556|-64.61778|VG|13.6|Little Wickham’s Cay|
+68.01191|15.78519|NO|13.6|Dirvik|
+-42.96107|-73.46826|CL|13.6|Isla Tranqui|
+-49.40659|-75.50080|CL|13.6|Isla Kalau|
+25.42502|-108.89679|MX|13.6|Isla San Ignacio|
+6.92556|-58.41603|GY|13.6|Leguan Island|
+24.43780|54.40779|AE|13.6|Jazīrat Abū Z̧aby|
+-14.28801|-178.12511|WF|13.6|Futuna Island|
+-5.53190|123.76490|ID|13.6|Pulau Kaledupa|
+73.32583|71.24861|RU|13.6|Ostrov Bezymyannyy|
+-2.37430|134.55130|ID|13.6|Pulau Roon|
+69.69389|170.06806|RU|13.5|Ostrov Malyy Routan|
+69.71667|170.16667|RU|13.5|Ostrova Rautan|
+8.95833|98.30000|TH|13.5|Ko Kho Khao|
+50.88292|-127.75321|CA|13.5|Nigei Island|
+3.30000|106.26667|ID|13.5|Pulau Matak|
+18.74500|145.66900|MP|13.5|Agrihan|
+-4.91910|151.17404|PG|13.5|Lolobau Island|
+55.61701|-77.28273|CA|13.5|Castle Island|
+63.15000|-50.61667|GL|13.5|Qeqertarsuatsiaq|
+55.84639|-133.27944|US|13.4|Tuxekan Island|
+-7.37250|121.79440|ID|13.4|Pulau Kalaotoa|
+49.45853|-2.57870|GG|13.4|Guernsey|
+61.06825|-48.22105|GL|13.4|Tallorutit|
+-14.86540|129.55580|AU|13.4|Quoin Island|
+19.53060|121.94926|PH|13.4|Babuyan Island|
+2.34583|125.41667|ID|13.4|Wanua Tagulandang|
+65.05006|11.56831|NO|13.4|Lekamøya|
+-16.72032|177.57205|FJ|13.4|Nanuyakotalau Island|
+-16.80617|177.47577|FJ|13.4|Devoi Island|
+54.15600|-130.72769|CA|13.3|Stephens Island|
+9.18281|-60.80346|VE|13.3|Isla Canaima|
+26.35000|126.73333|JP|13.3|Munin Tō|
+70.52834|57.00064|RU|13.3|Ostrov Kusova Zemlya|
+16.45000|-85.91667|HN|13.3|Sheen Cay|
+8.24106|-82.39760|PA|13.3|Isla Sevilla|
+70.56910|56.95815|RU|13.3|Ostrov Chetvërtaya Luda|
+78.27927|-19.55695|GL|13.3|Hammeren|
+17.50000|56.00000|OM|13.3|Jazā’ir Khurīyā Murīyā|
+27.94892|34.55132|SA|13.3|Jazīrat Tīrān|
+-7.75593|-34.85000|BR|13.2|Ilha de Itamaracá|
+32.25001|-64.84003|BM|13.2|Five Star Island|
+32.30222|-64.75944|BM|13.2|Main Island|
+-44.35239|-73.23637|CL|13.2|Isla Atilio|
+33.24947|-119.50038|US|13.2|San Nicolas Island|
+62.51667|-42.23333|GL|13.2|Uttorsiutit|
+2.06667|97.11667|ID|13.2|Pulau Bangkaru|
+60.46472|-151.93083|US|13.2|Kalgin Island|
+-25.05624|113.10280|AU|13.2|Dorre Island|
+60.33086|-145.22587|US|13.2|Castle Island|
+60.33731|-145.13789|US|13.2|Storey Island|
+-7.36409|155.56040|SB|13.2|Mono Island|
+14.84873|-24.70525|CV|13.2|Ilha Brava|
+71.78460|-95.36729|CA|13.1|Gibson Island|
+60.31472|-148.07167|US|13.1|Chenega Island|
+77.81852|-77.83073|CA|13.1|Easter Island|
+8.69778|106.60189|VN|13.1|Côn Sơn Island|
+21.57441|88.86703|IN|13.1|Bāngaduni Island|
+-52.03281|-58.45458|FK|13.1|Gull Island|
+34.24907|133.01672|JP|13.1|Ōmi Shima|
+59.22443|-2.64937|GB|13.0|The Wart|
+-0.16639|121.61417|ID|13.0|Pulau Unauna|
+5.53700|120.85790|PH|13.0|Siasi Island|
+10.77723|-63.93120|VE|13.0|Coche Island|
+9.39635|-82.27371|PA|13.0|Isla Colón|
+59.34194|-150.74278|US|13.0|Berger Island|
+22.03418|113.34446|CN|13.0|Sanzao Dao|
+-5.66210|122.52550|ID|13.0|Pulau Siumpu|
+60.11776|21.73108|FI|13.0|Stångörarna|
+29.44056|48.33472|KW|13.0|Jazīrat Faylakā|
+-1.40633|127.34161|ID|13.0|Pulau Obilatu|
+-9.26028|142.21361|AU|13.0|Boigu Island|
+80.26019|54.27016|RU|13.0|Ostrov Li Smita|
+12.23228|121.07812|PH|12.9|Ilin Island|
+68.10504|-109.95677|CA|12.9|Jameson Islands|
+80.41139|54.63528|RU|12.9|Ostrov Pritchetta|
+30.44417|122.35222|CN|12.9|Qushan Dao|
+-0.99735|128.35592|ID|12.9|Pulau Damar|
+49.77609|154.43685|RU|12.9|Ostrov Makanrushi|
+-23.95000|-46.36667|BR|12.9|Ilha de São Vicente|
+46.99226|-2.25828|FR|12.9|Île de Noirmoutier|
+-42.61908|-73.64908|CL|12.9|Isla Lemuy|
+-18.21131|-178.79856|FJ|12.9|Lakeba Island|
+64.61602|-172.57750|RU|12.9|Ostrov Yttygran|
+59.66723|-80.26621|CA|12.9|Perley Island|
+43.94861|15.35194|HR|12.9|Otok Pašman|
+74.31667|116.10000|RU|12.8|Ostrov Peschanyy|
+-0.44313|129.88082|ID|12.8|Pulau Gag|
+51.79444|-178.80806|US|12.8|Gareloi Island|
+-1.81385|-49.58733|BR|12.8|Ilha Conceição|
+39.21667|23.91667|GR|12.8|Nisí Alónnisos|
+-41.79961|-73.03634|CL|12.8|Isla Puluqui|
+-3.45350|132.68836|ID|12.8|Pulau Karas|
+58.93333|17.65000|SE|12.8|Eriksö|
+27.33424|49.55766|SA|12.8|Abu Ali|
+59.00000|17.70000|SE|12.7|Egelsholm|
+53.44762|5.79256|NL|12.7|Ameland|
+5.40250|125.38889|PH|12.7|Balut Island|
+77.40917|106.73917|RU|12.7|Ostrov Samuila|
+70.70000|-51.75000|GL|12.7|Storøen|
+63.06667|-41.43333|GL|12.7|Uiivaq|
+-11.61845|133.40416|AU|12.7|South Goulburn Island|
+-44.37848|-73.70783|CL|12.6|Isla Garrao|
+62.41528|6.13374|NO|12.6|Sula|
+9.26956|-82.13233|PA|12.6|Cayo Jack Analy|
+9.30844|-82.14416|PA|12.6|Isla Bastimentos|
+-52.33283|-59.74289|FK|12.6|George Island|
+-52.37743|-59.69171|FK|12.6|Barren Island|
+43.38111|16.29111|HR|12.6|Šolta|
+76.69528|95.15278|RU|12.6|Ostrov Lemeshok|
+4.46446|118.66998|MY|12.6|Pulau Bumbun|
+36.05038|133.00069|JP|12.5|Kokatsura Shima|
+39.14106|8.27593|IT|12.5|Isola di San Pietro|
+70.58349|-128.17206|CA|12.5|Baillie Islands|
+-15.58333|167.16667|VU|12.5|Aoré|
+-18.71667|146.61667|AU|12.5|Great Palm Island|
+31.34028|121.83889|CN|12.5|Hengsha Dao|
+6.01680|121.85420|PH|12.5|Tongkil Island|
+6.22131|99.76893|MY|12.5|Pulau Simpang Tiga Kechil|
+-13.13333|166.55000|VU|12.5|Hiw|
+64.11667|-52.05000|GL|12.5|Kangeq|
+10.85050|121.04110|PH|12.5|Cuyo Island|
+10.29194|123.96806|PH|12.4|Mactan Island|
+35.88267|-75.65545|US|12.4|Roanoke Island|
+46.02434|32.93826|UA|12.4|Ostriv Dzharylhach|
+-37.83333|77.51667|TF|12.4|Île Amsterdam|
+74.66546|-18.45085|GL|12.4|Lille Pendulum|
+53.78266|-56.94586|CA|12.4|Huntingdon Island|
+-51.36480|-74.40069|CL|12.4|Isla Cortez|
+59.29850|-2.95704|GB|12.4|Westray|
+-19.71667|163.65000|NC|12.3|Art Island|
+60.06214|5.18296|NO|12.3|Drøna|
+65.85709|-36.31906|GL|12.3|Leifs Ø|
+69.05111|17.44365|NO|12.3|Dyrøya|
+39.55972|124.88778|KP|12.3|Sinmi-do|
+59.00889|18.38667|SE|12.3|Ängsholmen|
+-5.31357|147.58928|PG|12.2|Tolokiwa Island|
+49.16633|-123.80270|CA|12.2|Gabriola Island|
+10.26667|106.63333|VN|12.2|Cù Lao Lợi Quán|
+37.97250|124.67278|KR|12.2|Pengyong To|
+60.86667|-42.80000|GL|12.2|Iluileq|
+28.33171|129.98337|JP|12.2|Kikai Shima|
+37.32453|23.44002|GR|12.2|Hydra|
+-42.70078|-73.02081|CL|12.2|Islas Desertores|
+51.08342|-58.58151|CA|12.2|Îles Mack|
+51.13342|-58.49820|CA|12.2|Île de la Grande Passe|
+58.76667|-2.96667|GB|12.1|South Ronaldsay|
+49.54964|-124.80280|CA|12.1|Denman Island|
+-19.13861|146.83453|AU|12.1|Magnetic Island|
+69.11647|-136.15549|CA|12.1|Olivier Islands|
+59.26409|6.03147|NO|12.1|Ombo|
+0.58501|-90.75502|EC|12.1|Isla Pinta|
+34.08536|139.52122|JP|12.1|Miyake Jima|
+52.75075|-170.11678|US|12.0|Herbert Island|
+3.01564|101.30918|MY|12.0|Pulau Kelang|
+27.50556|33.98195|EG|12.0|Jazīrat Shākir|
+-4.67609|149.49208|PG|12.0|Garove Island|
+-34.99544|136.15059|AU|12.0|Thistle Island|
+-11.68720|135.99989|AU|12.0|Drysdale Island|
+69.34983|-135.33886|CA|12.0|Niglintgak Island|
+40.72945|13.90572|IT|12.0|Isola d'Ischia|
+81.29094|60.19559|RU|12.0|Ostrov Gofmana|
+6.81667|-58.53333|GY|12.0|Hog Island|
+-7.08889|114.00000|ID|12.0|Pulau Poteran|
+76.65465|97.46033|RU|12.0|Ostrov Tyrtova|
+-38.76347|146.55347|AU|12.0|Snake Island|
+66.24646|12.71571|NO|12.0|Tomma|
+-2.62706|151.98640|PG|12.0|Simberi Island|
+66.30752|12.79894|NO|12.0|Lomøya|
+60.30278|28.61109|RU|11.9|Ostrov Bol’shoy Berëzovyy|
+-2.73333|110.10000|ID|11.9|Pulau Bawal|
+62.71361|18.07472|SE|11.9|Hemsön|
+37.11667|137.00000|JP|11.9|Noto-jima|
+13.33861|-87.62806|HN|11.9|Isla Zacate Grande|
+22.05111|121.54083|TW|11.9|Lan Yu|
+34.64806|11.04528|TN|11.9|Île Gharbi|
+55.41417|8.41022|DK|11.9|Fanø|
+-32.27948|133.58088|AU|11.9|Ile Eugene|
+18.08134|-67.89130|PR|11.8|Isla de Mona|
+24.30000|54.21667|AE|11.8|Bū Khushayshah|
+12.05006|121.38974|PH|11.8|Semirara Island|
+60.63333|-45.90000|GL|11.8|Kangeq|
+15.01472|40.31444|ER|11.8|Beka’e|
+5.81583|121.21750|PH|11.8|Kamawi Island|
+5.81598|121.16575|PH|11.8|Pata Island|
+54.43900|-130.78391|CA|11.8|Coast Mound|
+80.49639|54.90472|RU|11.8|Ostrov Bromvicha|
+-42.27056|-73.08694|CL|11.8|Isla Butachauques|
+-42.30144|-73.10027|CL|11.8|Isla Butachauques|
+-24.84818|113.13890|AU|11.8|Bernier Island|
+55.87611|-158.81556|US|11.8|Mitrofania Island|
+42.75278|16.87502|HR|11.7|Otok Lastovo|
+-8.14606|129.86512|ID|11.7|Pulau Masela|
+-44.26349|-74.31641|CL|11.7|Isla Forsyth|
+35.09524|126.09651|KR|11.7|Imjado|
+35.10763|126.12422|KR|11.7|Jageungaeguriseom|
+53.06677|-55.83126|CA|11.7|Hawke Island|
+41.05178|8.25042|IT|11.7|Islotti Candelliere|
+53.08337|-55.76466|CA|11.7|Greens Island|
+44.03814|-68.83364|US|11.7|Lane Island|
+63.25176|22.13207|FI|11.7|Kontholmen|
+59.26215|18.55632|SE|11.7|Hanskrokaholmen|
+63.28708|22.22852|FI|11.7|Bentasholm|
+-55.86606|-67.12873|CL|11.7|Isla Deceit|
+63.30649|22.24446|FI|11.7|Södra Heplotan|
+63.30935|22.07724|FI|11.7|Krusgrund|
+18.07171|-73.64153|HT|11.7|Île-à-Vache|
+64.18552|-73.34540|CA|11.7|Hobart Island|
+19.71667|-79.81667|KY|11.7|Cayman Brac Island|
+60.10604|21.50930|FI|11.6|Furuskär|
+-4.16478|152.46260|PG|11.6|Duke of York Island|
+11.05333|119.60139|PH|11.6|Maytiguid Island|
+-3.34711|143.55847|PG|11.6|Kairiru Island|
+20.94388|-79.12066|CU|11.6|Cayo Grande|
+-52.87507|-70.70004|CL|11.6|Isla Isabel|
+22.50000|91.18333|BD|11.6|Bairagya Char|
+31.84163|129.87648|JP|11.5|Kamikoshiki Jima|
+37.78778|126.27168|KR|11.5|Gyodongdo|
+44.93333|50.70000|KZ|11.5|Ostrov Novyy|
+-5.79112|134.21741|ID|11.5|Pulau Wamar|
+-38.37160|-73.91229|CL|11.5|Isla Mocha|
+65.14528|36.09639|RU|11.5|Ostrov Anzerskiy|
+20.90932|110.59496|CN|11.5|Naozhou Dao|
+55.89278|-133.89278|US|11.5|Warren Island|
+-1.03333|131.10000|ID|11.5|Pulau Warir|
+-10.60711|142.28418|AU|11.5|Horn Island|
+58.35581|-135.63206|US|11.5|Pleasant Island|
+-3.45000|122.44790|ID|11.4|Pulau Batuasahan|
+25.20802|119.50724|CN|11.4|Nanri Dao|
+39.61040|-74.21153|US|11.4|Daniel Island|
+16.10000|-86.93333|HN|11.4|Isla de Utila|
+57.91664|-152.41806|US|11.4|Spruce Island|
+-15.25165|124.42490|AU|11.4|Cymo Island|
+10.10270|124.55540|PH|11.4|Lapinig Island|
+-15.58660|136.86830|AU|11.4|North Island|
+64.35278|35.94778|RU|11.3|Ostrov Myagostrov|
+21.91344|88.12966|IN|11.3|Ghorāmāra Island|
+25.64987|-110.78156|MX|11.3|Isla Santa Catalina|
+12.15000|93.08333|IN|11.3|Henry Lawrence Island|
+-8.45000|122.36667|ID|11.3|Pulau Pulubesar|
+70.32160|21.73984|NO|11.3|Silda|
+79.94388|58.64862|RU|11.3|Ostrov Vil’cheka|
+47.23176|-122.88625|US|11.3|Harstine Island|
+-59.03844|-26.56837|GS|11.3|Bristol Island|
+34.68044|-76.99272|US|11.3|Bean Island|
+34.70238|-76.73132|US|11.3|Money Island|
+65.73398|-67.48080|CA|11.3|Kaigosuiyat Islands|
+44.88896|-66.92270|CA|11.3|Campobello Island|
+33.07054|-16.34508|PT|11.3|Ilha de Porto Santo|
+-46.63246|37.94386|ZA|11.3|Prince Edward Island|
+76.69056|95.45694|RU|11.2|Ostrov Truvor|
+-5.80180|104.82140|ID|11.2|Pulau Tabuhan|
+34.86212|126.30958|KR|11.2|Amhaedo|
+63.53395|-90.81652|CA|11.2|Hanbury Island|
+-9.60530|151.00080|PG|11.2|Sanaroa Island|
+36.68291|25.12221|GR|11.2|Nisí Síkinos|
+12.60231|109.36340|VN|11.2|Hòn Lớn|
+34.74417|125.94278|KR|11.1|Tae-sŏm|
+60.36969|-44.99546|GL|11.1|Amitsoq|
+52.48861|-171.25833|US|11.1|Amukta Island|
+25.64462|50.76765|BH|11.1|Hawar Islands|
+60.48788|21.42317|FI|11.1|Langholm|
+58.21556|-151.83972|US|11.1|Marmot Island|
+49.59994|-55.58148|CA|11.1|Southern Head Island|
+66.95077|-107.85218|CA|11.1|Quadyuk Island|
+8.29034|117.22569|PH|11.1|Pandanan Island|
+-26.01707|32.94482|MZ|11.1|Ilha da Inhaca|
+29.66105|-85.15519|US|11.1|Saint Vincent Island|
+60.57959|-0.78877|GB|11.1|Grassy Holm|
+38.57140|25.58610|GR|11.1|Nisí Psará|
+-27.56667|-144.33333|PF|11.1|Aturopa|
+-27.60000|-144.33333|PF|11.1|Tapui|
+-7.99226|-140.68714|PF|11.0|Eiao|
+-4.30000|55.68333|SC|11.0|Les Parisiennes|
+-19.74306|-175.06685|TO|11.0|Tofua Island|
+52.99306|-169.71194|US|11.0|Kagamil Island|
+-5.60052|134.30183|ID|11.0|Pulau Ujir|
+55.22194|-161.62000|US|11.0|Ukolnoi Island|
+-7.90527|129.54122|ID|10.9|Pulau Wetan|
+-15.59404|-175.64969|TO|10.9|Motu Molemole|
+-15.60103|-175.64690|TO|10.9|Niuas|
+-29.03333|167.95000|NF|10.9|Norfolk Island|
+66.42018|12.93273|NO|10.9|Stigen|
+-51.50955|-74.94214|CL|10.9|Isla Virtudes|
+12.15631|53.04525|YE|10.9|Jazīrat Samḩah|
+79.40806|92.25583|RU|10.9|Ostrov Figurnyy|
+39.79284|26.07313|TR|10.9|Zorlu Adası|
+39.51980|25.00688|GR|10.9|Nisí Ágios Efstrátios|
+34.74000|126.13000|KR|10.8|Anjwa-do|
+34.46878|-77.49302|US|10.8|Permuda Island|
+-7.39522|158.25951|SB|10.8|Ghebira Island|
+59.99642|22.38720|FI|10.8|Lindholmen|
+8.11056|98.57792|TH|10.8|Ko Tai|
+37.95429|-75.99716|US|10.8|Horse Hammock|
+4.71426|107.97649|ID|10.8|Pulau Laut|
+-14.22944|-169.51889|AS|10.8|Maafee Island|
+-14.23081|-169.46322|AS|10.8|Ta‘ū Island|
+30.24965|-88.18389|US|10.8|Dauphin Island|
+67.93408|-113.08629|CA|10.8|Lawford Islands|
+9.50000|79.70000|LK|10.8|Delft Island|
+-14.96914|124.92600|AU|10.7|Coronation Islands|
+18.61464|-73.75253|HT|10.7|Grande Cayemite|
+28.70149|-112.57650|MX|10.7|Isla San Esteban|
+-8.46695|143.75630|PG|10.7|Umuda Island|
+-13.54458|167.31591|VU|10.7|Ureparapara|
+-14.86670|135.73331|AU|10.7|Maria Island|
+-8.32247|121.71034|ID|10.7|Pulau Palu|
+2.25243|127.79158|ID|10.7|Pulau Doi|
+34.15000|133.05000|JP|10.7|Ō Shima|
+60.88250|-147.20444|US|10.7|Glacier Island|
+-12.50488|177.08917|FJ|10.7|Rotuma Island|
+26.09545|119.59306|CN|10.7|Langqi Dao|
+26.11667|119.61667|CN|10.7|Wuzhu Zhou|
+-0.04799|130.12313|ID|10.7|Pulau Kawe|
+34.03972|-120.37543|US|10.7|San Miguel Island|
+-29.24561|-177.87773|NZ|10.7|Meyer Island|
+-29.28148|-177.90378|NZ|10.7|Milne Islets|
+-49.34818|68.71060|TF|10.7|Île de l'Ouest|
+20.55296|-78.34052|CU|10.6|Cayo Cabeza del Este|
+-12.10000|134.90000|AU|10.6|Millingimbi Island|
+71.06079|24.68613|NO|10.6|Hjelmsøy|
+-55.34515|-70.01388|CL|10.6|Isla Waterman|
+59.97464|-148.08410|US|10.6|Elrington Island|
+11.55731|92.24119|IN|10.6|North Sentinel Island|
+10.09990|-85.15147|CR|10.6|Isla Chira|
+-21.92715|-157.91867|CK|10.6|Mangaia|
+30.45814|130.21580|JP|10.6|Kuchinoerabu-jima|
+-13.66667|167.66667|VU|10.6|Mota Lava Island|
+57.13368|-76.68271|CA|10.6|Davieau Island|
+-24.37368|-128.32615|PN|10.6|Henderson Island|
+-12.10000|132.38330|AU|10.6|Field Island|
+26.70340|-113.20304|MX|10.5|Isla Ana|
+53.67542|-57.11934|CA|10.5|Earl Island|
+58.30047|-77.81617|CA|10.5|Île Ujarasutjulik|
+-57.78333|-26.45000|GS|10.5|Saunders Island|
+11.46667|-15.68333|GW|10.5|Ilha das Galinhas|
+51.88806|-176.04139|US|10.5|Umak Island|
+16.76667|-24.75000|CV|10.5|Ilha de Santa Luzia|
+39.39512|-74.41237|US|10.5|Sunflower Island|
+39.45012|-74.33931|US|10.5|Elder Island|
+67.90081|-110.93593|CA|10.5|Hepburn Island|
+24.64264|-81.51147|US|10.5|Sugarloaf Key|
+-49.50000|69.86667|TF|10.5|Îlots Dumet|
+54.89778|-159.26667|US|10.5|Simeonof Island|
+63.58396|-91.41659|CA|10.5|Big Island|
+63.61736|-91.48319|CA|10.4|Deer Island|
+68.78278|67.32833|RU|10.4|Ostrov Levdiyev|
+57.35039|-76.78271|CA|10.4|Broughton Island|
+70.78307|161.59312|RU|10.4|Ostrov Leont’yeva|
+-4.12972|121.41472|ID|10.4|Pulau Padamarang|
+-16.15234|-146.35711|PF|10.4|Niau|
+59.09071|5.71632|NO|10.4|Rennesøya|
+16.92667|41.68583|SA|10.4|Ad Dissān|
+11.84948|121.47011|PH|10.4|Sibay Island|
+76.36846|113.29317|RU|10.4|Ostrov Yuzhnyy|
+-4.82270|123.08220|ID|10.4|Pulau Witamemea|
+22.98073|-80.27224|CU|10.4|Cayo Las Picúas|
+17.57517|-71.51707|DO|10.4|Isla Beata|
+65.70069|-65.81393|CA|10.4|Kekerten Island|
+27.06490|56.46440|IR|10.4|Jazīreh-ye Hormoz|
+62.88378|-66.48096|CA|10.4|Gabriel Island|
+0.77583|104.60028|ID|10.4|Pulau Senjolong|
+11.79584|-66.13812|VE|10.3|Isla La Orchila|
+29.85000|129.86667|JP|10.3|Nakano Shima|
+53.28006|-4.58574|GB|10.3|Ynys Leurad|
+49.43323|-54.71483|CA|10.3|Chapel Island|
+61.65000|-49.16667|GL|10.3|Qeqertarsuaq|
+58.92556|-152.26333|US|10.3|Ushagat Island|
+7.23966|134.37314|PW|10.3|Olkeriil|
+-3.66687|128.78600|ID|10.3|Nusa Lau|
+68.29048|54.27915|RU|10.2|Ostrov Zelënyy|
+34.23827|132.89667|JP|10.2|Ōsakikami Jima|
+-4.79875|115.81553|ID|10.2|Pulau Matasiri|
+-4.80000|115.81667|ID|10.2|Pulau Condong|
+45.02185|-66.95822|CA|10.2|English Island|
+-16.90000|168.55000|VU|10.2|Tongoa Island|
+-4.50000|131.66667|ID|10.2|Pulau Kisyui|
+53.49142|6.22868|NL|10.2|Schiermonnikoog|
+54.30652|-130.38697|CA|10.2|Grindstone Island|
+5.44194|125.47583|PH|10.2|Sarangani Island|
+39.27611|122.58306|CN|10.2|Dachangshan Dao|
+50.56931|-59.32770|CA|10.2|Île du Petit Mécatina|
+60.65733|-147.40979|US|10.2|Naked Island|
+53.27443|4.97960|NL|10.2|Vlieland|
+-7.34060|131.25400|ID|10.2|Pulau Wotap|
+59.09392|-2.54496|GB|10.1|Burgh Hill|
+-33.71367|134.49686|AU|10.1|La Basse Terre|
+63.48915|-51.29723|GL|10.1|Saneraata Timaa|
+53.99528|11.43129|DE|10.1|Poel|
+59.81667|18.95000|SE|10.1|Vätö|
+48.94403|153.95757|RU|10.1|Ostrov Ekarma|
+14.38662|-82.76515|NI|10.1|Miskitnata Cays|
+78.18209|93.73211|RU|10.1|Ostrov Voronina|
+38.48333|14.93333|IT|10.1|Isola Lipari|
+-10.62060|121.58075|ID|10.1|Pulau Raijua|
+58.56719|-78.53282|CA|10.1|Moore Island|
+58.60330|-78.63702|CA|10.1|McCormack Island|
+29.69882|-84.79574|US|10.1|Goose Island|
+29.74271|-84.72157|US|10.1|Marsh Island|
+50.89735|-127.85108|CA|10.1|Kalect Island|
+37.33199|26.54803|GR|10.1|Nisí Pátmos|
+4.16667|73.51667|MV|10.1|Keane Island|
+4.17365|73.48449|MV|10.1|Vilin’gili|
+4.21216|73.54011|MV|10.1|Hulhumaale|
+39.70184|-31.10530|PT|10.1|Ilha do Corvo|
+80.63825|-66.82311|GL|10.1|Franklin Ø|
+13.93861|123.63778|PH|10.1|Quinalasag Island|
+10.89922|97.92065|MM|10.1|Clara Island|
+58.98472|18.14806|SE|10.0|Vimmerskären|
+23.14011|-80.90289|CU|10.0|Cayos de las Cinco Leguas|
+-18.86205|178.51932|FJ|10.0|Vurolevu Island|
+-18.92098|178.51064|FJ|10.0|Lanitua Island|
+-5.34593|131.99239|ID|10.0|Pulau Namsar|
+63.74214|22.79010|FI|10.0|Svartgrundet|
+63.74658|22.80866|FI|10.0|Kubborna|
+63.30054|-67.86448|CA|10.0|Brook Island|
+68.33595|53.93141|RU|10.0|Ostrov Lovetskiy|
+66.96747|-108.01890|CA|10.0|Young Islands|
+23.08178|-73.73866|BS|10.0|Samana Cay|
+5.62340|95.15210|ID|10.0|Pulau Peunasu|
+6.58660|121.61030|PH|10.0|Tuguilabun Island|
+6.60830|121.60940|PH|10.0|Tinutungan Island|
+12.47329|-61.45426|GD|10.0|Carriacou Island|
+18.73129|-64.32873|VG|10.0|Anegada Island|
+65.96739|-66.96412|CA|10.0|Imigen Island|
+12.21201|109.28266|VN|10.0|Hòn Tre|
+2.09104|96.64651|ID|10.0|Pulau Babi|
+66.00210|-67.04743|CA|9.9|Saunik Island|
+-4.79355|146.22808|PG|9.9|Bagabag Island|
+-37.02453|-73.52338|CL|9.9|Isla Santa María|
+81.56251|62.02487|RU|9.9|Ostrov Fredena|
+-8.99973|143.41603|PG|9.9|Parama Island|
+-23.80972|151.35806|AU|9.9|Facing Island|
+10.03333|-62.26667|VE|9.9|Isla Cotorra|
+-22.38000|149.73000|AU|9.9|Rosewood Island|
+43.46686|-65.59883|CA|9.9|Cape Sable Island|
+-1.66613|149.96714|PG|9.9|Emirau Island|
+54.20514|-133.01396|CA|9.9|Cox Island|
+10.48055|103.77211|KH|9.9|Kaôh Thmei|
+-3.55840|122.31290|ID|9.9|Pulau Bahubulu|
+34.18361|126.88917|KR|9.9|Cheongsando|
+73.12243|-21.34804|GL|9.9|Bontekoe Ø|
+20.30982|121.86592|PH|9.9|Sabtang Island|
+52.97808|-129.60146|CA|9.9|Peatt Islets|
+22.07683|113.48202|CN|9.8|Xiang Zhou|
+11.23106|98.25199|MM|9.8|Owen Island|
+76.46840|-83.99911|CA|9.8|Landslip Island|
+20.79990|37.26370|SD|9.8|Jazīrat Magarsam|
+-20.10000|164.20000|NC|9.8|Île Oupe|
+68.31768|-100.11788|CA|9.8|Hat Island|
+12.64630|125.05990|PH|9.8|Batag Island|
+18.46202|-64.42649|VG|9.8|Virgin Gorda|
+16.36200|145.64200|MP|9.8|Anatahan Island|
+38.50164|124.87913|KP|9.8|Tol-sŏm|
+60.98738|-69.97303|CA|9.8|Diana Island|
+-34.17058|-58.32739|AR|9.8|Isla Lucía|
+-34.20699|-58.30461|AR|9.8|Isla Cyarvide|
+0.99306|107.55972|ID|9.8|Pulau Tambelan|
+28.63259|-112.82058|MX|9.8|Isla San Lorenzo|
+60.88437|21.27880|FI|9.8|Antorkari|
+60.89256|21.31991|FI|9.8|Korkiakari|
+60.91209|21.29794|FI|9.8|Lammunkarta|
+60.92198|21.35845|FI|9.8|Uikko|
+69.10531|-90.18309|CA|9.8|Haglirjuaq Island|
+60.30325|22.43587|FI|9.7|Siggnäsholm|
+30.26603|122.40752|CN|9.7|Jiucai Shan|
+51.36500|-178.94722|US|9.7|Ulak Island|
+-20.60784|116.52130|AU|9.7|Enderby Island|
+60.98915|4.70973|NO|9.7|Sula|
+34.15324|126.54160|KR|9.7|Bogildo|
+37.56536|26.49200|GR|9.7|Nisiá Foúrnoi|
+36.59050|27.16819|GR|9.7|Nisí Nísyros|
+27.22218|-112.06940|MX|9.7|Isla San Marcos|
+36.36836|25.77770|GR|9.7|Nisí Anáfi|
+5.96405|169.68427|MH|9.7|Aineman|
+10.44795|97.92038|MM|9.7|Lord Loughborough Island|
+55.19388|-161.37961|US|9.7|Wosnesenski Island|
+60.83528|-146.76556|US|9.6|Bligh Island|
+-54.47163|-73.02286|CL|9.6|Isla Noir|
+68.03429|-99.00099|CA|9.6|O'Reilly Island|
+-22.42617|166.80394|NC|9.6|Île Ouen|
+52.97661|-132.33582|CA|9.6|Rogers Island|
+39.12140|2.94245|ES|9.6|Es Estells|
+7.24688|99.39108|TH|9.6|Ko Ta Libong|
+63.30125|21.32919|FI|9.6|Fluguskatbådan|
+63.30277|21.28821|FI|9.6|Tippagrund|
+-13.24658|166.62486|VU|9.6|Tegua|
+26.28750|54.51639|IR|9.6|Jazīreh-ye Forūr|
+79.41732|92.86969|RU|9.6|Ostrov Vostochnyy|
+60.89393|4.88883|NO|9.6|Byrknesøyna|
+-1.63363|128.33113|ID|9.6|Pulai Tobalai|
+5.76700|117.96660|MY|9.6|Pulau Timbang|
+44.33345|-66.26558|CA|9.6|Long Island|
+60.95000|-46.48333|GL|9.6|Maniitsoq|
+43.57649|145.32084|JP|9.6|Kinachausu|
+13.64350|120.89350|PH|9.6|Maricaban Island|
+24.02039|-76.35501|BS|9.6|Great Guana Cay|
+30.24020|-88.68780|US|9.6|Horn Island|
+60.00009|20.42603|AX|9.5|Föglö|
+66.20000|-35.53333|GL|9.5|Storø|
+-18.94660|-179.84743|FJ|9.5|Nayanuyanu Island|
+47.62641|-52.96505|CA|9.5|Bell Island|
+54.52007|8.65202|DE|9.5|Pellworm|
+21.60444|-82.02455|CU|9.5|Cayo Cantiles|
+26.66851|142.15412|JP|9.5|Haha Jima|
+-5.42282|39.59430|TZ|9.5|Matumbini|
+10.77170|124.53000|PH|9.5|Ponson Island|
+44.05175|-68.60030|US|9.5|Battery Island|
+7.37553|151.59869|FM|9.5|Anakun|
+47.40195|-70.38357|CA|9.5|Ile aux Coudres|
+24.37117|-111.58887|MX|9.5|Isla Creciente|
+-3.21953|144.09783|PG|9.5|Vokeo Island|
+54.78601|-159.55190|US|9.4|Chernabura Island|
+-25.50836|-48.34415|BR|9.4|Ilha do Mel|
+-2.39472|147.34206|PG|9.4|Lou Island|
+-9.12147|143.24153|PG|9.4|Bristow Island|
+51.26222|-179.10861|US|9.4|Amatignak Island|
+-49.18740|69.60367|TF|9.4|Île du Port|
+20.62889|110.45444|CN|9.4|Xinliao Dao|
+2.99673|107.78015|ID|9.4|Pulau Midai|
+59.19400|5.42203|NO|9.4|Vestre Bokn|
+41.17871|-71.57200|US|9.4|Fort Island|
+-10.67784|152.36821|PG|9.4|Panaete Island|
+34.44678|127.50077|KR|9.3|Oenarodo|
+9.90000|106.48333|VN|9.3|Cù Lao Cổ Chiên|
+11.76667|-66.66667|VE|9.3|Cayo Nube Verde|
+-10.23266|161.72716|SB|9.3|Uki Ni Massi Island|
+51.79833|178.30833|US|9.3|Hawadax Island|
+64.20630|-81.46601|CA|9.3|Caribou Island|
+57.48444|-153.84444|US|9.3|Amook Island|
+67.43669|14.37142|NO|9.3|Landegode|
+46.78125|-56.19447|PM|9.3|Île Saint-Pierre|
+6.56145|99.21869|TH|9.3|Ko Ra Wi|
+12.58050|125.02190|PH|9.3|Laoang Island|
+-18.54385|177.62859|FJ|9.3|Vatulele Island|
+44.46675|47.51459|RU|9.3|Ostrov Tyuleniy|
+-2.19908|133.72686|ID|9.3|Pulau Muturi|
+6.53961|99.30096|TH|9.3|Ko Adang|
+69.48669|-135.71686|CA|9.3|Garry Island|
+-8.43090|119.29140|ID|9.3|Gili Banta|
+54.65974|8.33969|DE|9.3|Amrum|
+63.61667|-40.76667|GL|9.2|Igdluluarssuk|
+57.30036|-78.41631|CA|9.2|Driftwood Island|
+12.93210|122.07282|PH|9.2|Banton Island|
+53.12889|-9.71111|IE|9.2|Inishmore|
+-16.77784|-151.03424|PF|9.2|Vaiorea|
+60.22554|25.63998|FI|9.2|Boviksören|
+60.61691|-64.66524|CA|9.2|Lawson Island|
+-19.12744|179.77730|FJ|9.2|Mavai Island|
+-36.44819|174.87019|NZ|9.2|Little Markham Island|
+42.85861|132.42885|RU|9.2|Ostrov Putyatina|
+1.01290|103.75960|ID|9.2|Pulau Panjang|
+34.84184|24.08434|GR|9.2|Nisí Gávdos|
+-23.36653|-149.48032|PF|9.2|Tubuaï|
+-0.52642|166.93527|NR|9.1|Nauru Island|
+13.80340|120.30140|PH|9.1|Ambil Island|
+-51.83901|-61.27255|FK|9.1|Beaver Island|
+11.92140|121.56020|PH|9.1|Caluya Island|
+48.05204|-122.72544|US|9.1|Indian Island|
+62.68391|-91.13313|CA|9.1|Marble Island|
+39.17750|122.34417|CN|9.1|Guanglu Dao|
+15.71237|42.43089|YE|9.1|Tiqfāsh|
+-4.88731|149.14162|PG|9.1|Unea Island|
+81.60219|58.47487|RU|9.1|Ostrov Gogenloe|
+-5.50281|119.28436|ID|9.1|Pulau Tanakeke|
+21.76029|-97.62222|MX|9.1|Isla Pérez|
+34.27252|132.30398|JP|9.1|Itsuku Shima|
+80.01493|94.18940|RU|9.1|Ostrov Bol’shoy Izvestnikovyy|
+-56.71496|-27.14361|GS|9.0|Visokoi Island|
+-36.19818|175.09019|NZ|9.0|Hauturu/Little Barrier Island|
+63.23384|-68.09781|CA|9.0|Pugh Island|
+-15.26470|124.81880|AU|9.0|Uwins Island|
+59.30556|18.70000|SE|9.0|Långholmen|
+45.70528|48.59222|RU|9.0|Ostrov Malyy Setnoy|
+6.93218|125.69872|PH|9.0|Talikud Island|
+11.16940|119.59360|PH|9.0|Batas Island|
+-16.12415|123.73990|AU|9.0|Koolan Island|
+39.51667|122.98333|CN|9.0|Shicheng Dao|
+58.31750|-152.86250|US|9.0|Ban Island|
+36.23030|27.57043|GR|9.0|Nisí Chálki|
+-20.05000|163.96667|NC|9.0|Île Baaba|
+-42.31671|148.27897|AU|9.0|Schouten Island|
+-1.17964|127.42279|ID|8.9|Pulau Tapat|
+-16.50000|168.35000|VU|8.9|Lopévi|
+58.36680|19.25000|SE|8.9|Gotska Sandön|
+58.28444|-136.08472|US|8.9|Lemesurier Island|
+0.61300|103.05920|ID|8.9|Pulau Serapung|
+11.78680|124.32360|PH|8.9|Maripipi Island|
+-43.20436|-73.69913|CL|8.9|Isla Coldita|
+23.10620|-80.20381|CU|8.9|Cayo Piedra del Obispo|
+18.54945|122.13696|PH|8.9|Palaui Island|
+24.51099|52.30893|AE|8.9|Dalmā Island|
+-5.55436|132.33693|ID|8.9|Pulau Tayandu|
+-13.88885|126.53040|AU|8.9|Sir Graham Moore Island|
+34.37523|139.26462|JP|8.8|Nii Jima|
+43.03196|9.79667|IT|8.8|La Peraiola|
+76.32778|96.55250|RU|8.8|Ostrov Pilota Alekseyeva|
+-48.85949|69.43856|TF|8.8|Île Howe|
+59.05845|11.03356|NO|8.8|Kirkøy|
+18.30635|-65.29544|PR|8.8|Cayo Pirata|
+49.52463|-124.66950|CA|8.8|Hornby Island|
+50.01447|-127.27232|CA|8.8|Union Island|
+53.58114|6.69127|DE|8.8|Borkum|
+53.71417|7.24150|DE|8.8|Norderney|
+12.06435|124.19051|PH|8.8|Tagapul-an Island|
+8.50000|93.61667|IN|8.8|Tillanchāng Dwīp|
+12.06136|121.94021|PH|8.7|Carabao Island|
+58.33333|16.88333|SE|8.7|Ramsholmen|
+24.78580|141.31627|JP|8.7|Iwo Jima|
+59.36667|18.16667|SE|8.7|Lidingön|
+38.50447|26.71464|TR|8.7|Uzunada|
+-4.55000|129.87000|ID|8.7|Pulau-pulau Banda|
+-4.55410|129.91050|ID|8.7|Pulau Banda Besar|
+40.44944|50.33944|AZ|8.7|Svyatoi Island|
+27.83333|121.14252|CN|8.7|Tongtou Dao|
+63.63622|9.03716|NO|8.7|Aksetøya|
+-1.28333|109.16667|ID|8.7|Pulau Pelapis Airtiris|
+-17.74706|-179.31272|FJ|8.7|Cicia Island|
+12.93706|42.92234|ER|8.7|Halib|
+13.89417|121.79222|PH|8.7|Pagbilao Chica Island|
+41.45011|-70.82725|US|8.7|Pasque Island|
+25.84027|131.23975|JP|8.7|Minamidaitō Jima|
+2.76667|106.23333|ID|8.6|Pulau Airabu|
+-5.56306|114.42333|ID|8.6|Pulau Masalembu|
+33.27011|129.11171|JP|8.6|Uku Jima|
+12.41270|124.26390|PH|8.6|Dalupirit Island|
+59.17054|5.82779|NO|8.6|Finnøy|
+-13.16524|130.04036|AU|8.6|North Peron Island|
+26.65591|119.69966|CN|8.6|Sandu Dao|
+34.20608|126.58476|KR|8.6|Nohwado|
+25.33722|-112.11306|MX|8.6|Isla Magdalena|
+30.70944|122.46444|CN|8.6|Sijiao Shan|
+65.78053|-169.05968|RU|8.6|Big Diomede Island|
+2.09730|125.34460|ID|8.6|Wanua Apengminuni|
+2.10556|125.37500|ID|8.6|Pulau Biaro|
+-20.48667|149.07556|AU|8.6|Shaw Island|
+6.00000|121.66667|PH|8.6|Sipak Island|
+-11.77500|136.57710|AU|8.6|Wigram Island|
+42.34979|10.88243|IT|8.6|Isola della Cappa|
+24.45543|122.99069|JP|8.5|Yonaguni-jima|
+-3.37727|153.30258|PG|8.5|Summiul Island|
+77.62687|91.96840|RU|8.5|Ostrov Kirova|
+26.64470|55.88240|IR|8.5|Jazīreh-ye Hengām|
+9.87404|-62.33444|VE|8.5|Isla Remediadora|
+49.65378|-126.52378|CA|8.5|Bligh Island|
+-43.17010|-73.55520|CL|8.5|Isla Cailín|
+-8.98459|160.08222|SB|8.5|Mbokonumbeta Island|
+65.51667|22.23333|SE|8.5|Sandön|
+-2.95610|135.74970|ID|8.5|Pulau Utama|
+33.85990|-77.98943|US|8.5|Bald Head Island|
+56.70841|11.56333|DK|8.5|Anholt|
+-9.13087|159.81249|SB|8.4|Savo Island|
+17.89697|-62.83065|BL|8.4|Île Saint-Barthélemy|
+21.09639|-79.32810|CU|8.4|Cayos Cinco Balas|
+60.18333|18.76667|SE|8.4|Singö|
+9.58620|79.82730|LK|8.4|Pungudutivu|
+23.17556|-80.49250|CU|8.4|Cayos Falcones|
+25.82066|-81.40175|US|8.4|Sandfly Island|
+51.90833|-10.37194|IE|8.4|Valentia Island|
+7.82975|98.98851|TH|8.4|Ko To Lang|
+66.77005|13.34094|NO|8.3|Åmnøya|
+60.60110|28.58445|RU|8.3|Ostrov Vysotskiy|
+70.30093|-113.07058|CA|8.3|Linaluk Island|
+37.73538|125.27918|KP|8.3|Sunwi-do|
+59.44222|-150.36694|US|8.3|Ragged Island|
+2.93935|-78.21193|CO|8.3|Isla Gorgonilla|
+29.24962|-13.51054|ES|8.3|Graciosa Island|
+79.10140|92.51139|RU|8.3|Ostrov Dlinnyy|
+-1.83535|127.60933|ID|8.3|Pulau Gommu|
+1.32577|126.38691|ID|8.3|Pulau Mayu|
+-5.94710|105.48760|ID|8.3|Pulau Sebesi|
+34.66628|125.41369|KR|8.3|Seiso To|
+20.70693|-78.50192|CU|8.2|Cayos Los Chinos|
+68.15080|-112.81968|CA|8.2|Nanukton Island|
+47.38591|-54.17667|CA|8.2|Red Island|
+66.26237|13.04089|NO|8.2|Handnesøya|
+-3.46455|153.21493|PG|8.2|Malendok Island|
+10.35621|-75.57234|CO|8.2|Isla Tierra Bomba|
+-0.04616|129.61849|ID|8.2|Pulau Yu|
+-20.29306|-40.32475|BR|8.2|Ilha de Vitória|
+38.62800|20.90853|GR|8.2|Nisí Kálamos|
+59.58389|18.90361|SE|8.2|Storö|
+-42.64142|-73.29304|CL|8.2|Isla Chaulinec|
+76.16842|-81.36514|CA|8.2|Smith Island|
+0.30261|129.89399|ID|8.2|Pulau Sain|
+12.42861|124.16306|PH|8.2|Capul Island|
+0.99477|104.82715|ID|8.2|Pulau Mapur|
+-6.43431|-80.85473|PE|8.2|Isla Lobos de Tierra|
+-6.73910|129.50980|ID|8.2|Pulau Nila|
+5.76667|103.03333|MY|8.2|Pulau Paku Kechil|
+-18.95565|-178.95419|FJ|8.2|Kabara|
+41.41678|-70.45364|US|8.1|Natick Island (historical)|
+29.79000|121.99694|CN|8.1|Meishan Dao|
+58.12361|23.96389|EE|8.1|Kihnu|
+-21.65645|150.26857|AU|8.1|Middle Island|
+48.69566|-122.67073|US|8.1|Lummi Island|
+-1.71194|108.73681|ID|8.1|Pulau Serutu|
+10.55832|97.99566|MM|8.1|Kyun Pila|
+-15.93915|124.57070|AU|8.1|Storr Island|
+52.73338|-55.81467|CA|8.1|East Island|
+40.47611|27.61861|TR|8.1|Paşalimanı Adası|
+13.65527|120.37026|PH|8.1|Golo Island|
+17.33333|-87.81667|BZ|8.1|Blackbird Cay|
+-4.48333|55.23333|SC|8.1|Silhouette|
+61.86715|-72.04907|CA|8.1|Wales Island|
+60.39317|26.54828|FI|8.1|Burholmen|
+-18.38377|178.14925|FJ|8.1|Taligani Island|
+29.24583|50.31583|IR|8.1|Kharg Island|
+0.28680|102.88080|ID|8.0|Pulau Muda|
+60.59554|4.78280|NO|8.0|Hjartøyna|
+71.31482|53.28684|RU|8.0|Ostrov Sobachiy|
+-20.01521|148.45722|AU|8.0|Gloucester Island|
+60.61335|4.78666|NO|8.0|Langøyna|
+6.99300|134.23200|PW|8.0|Peleliu|
+60.19351|21.28378|FI|8.0|Rödgrund|
+-1.84630|137.01690|ID|8.0|Pulau Kurudu|
+-16.80889|178.33055|FJ|8.0|Ruarua Islands|
+22.83912|-79.67340|CU|8.0|Cayo Marcos|
+60.14569|-152.59179|US|8.0|Chisik Island|
+-17.97780|-179.05366|FJ|8.0|Nayau Island|
+-18.00067|-179.02982|FJ|8.0|Yanuca Island|
+0.77667|104.71444|ID|8.0|Pulau Gin Besar|
+43.91036|-69.71282|US|8.0|Harper Island|
+7.33163|134.45201|PW|8.0|Malakal Island|
+76.18412|95.14884|RU|8.0|Ostrov Bonevi|
+70.56058|-115.92224|CA|8.0|Investigator Island|
+56.61706|-76.64941|CA|8.0|Gillies Island|
+50.21661|-55.74818|CA|8.0|Eastern Island|
+68.07318|16.26462|NO|8.0|Hulløya|
+10.98170|119.27860|PH|8.0|Tuluran Island|
+-14.84100|129.60710|AU|8.0|Clump Island|
+27.06899|142.21407|JP|8.0|Chichijima|
+70.24175|20.22704|NO|8.0|Nord-Fugløya|
+67.78412|-109.08573|CA|8.0|Marcet Island|
+9.83411|98.45066|TH|8.0|Ko Chang|
+1.04167|120.38333|ID|8.0|Pulau Simatang|
+-15.84700|-148.25477|PF|8.0|Makatea|
+63.71667|20.91667|SE|8.0|Ängesön|
+46.45204|-123.96877|US|7.9|Long Island|
+70.02059|21.63114|NO|7.9|Spildra|
+-16.22443|123.46910|AU|7.9|Hidden Island|
+65.73333|23.73333|SE|7.9|Seittenkaari|
+80.16440|60.06643|RU|7.9|Ostrov Khokhshtettera Yuzhnyy|
+37.23512|126.12046|KR|7.9|Deokjeokdo|
+68.60151|-113.85269|CA|7.9|Camping Island|
+20.98995|107.76591|VN|7.9|Đảo Cô Tô|
+65.71667|22.91667|SE|7.9|Rånön|
+60.05441|26.98513|RU|7.9|Ostrov Gogland|
+64.20071|-76.53198|CA|7.9|Dorset Island|
+22.63955|-78.98241|CU|7.9|Cayo Róbalo|
+9.98703|-62.40690|VE|7.8|Isla Venado|
+54.39667|-162.43417|US|7.8|Caton Island|
+34.50876|127.45947|KR|7.8|Naerarodo|
+-59.45000|-27.16667|GS|7.8|Cook Island|
+38.39332|14.97453|IT|7.8|Isola Vulcano|
+-2.45744|133.34827|ID|7.8|Pulau Asap|
+12.98051|-61.24116|VC|7.8|Saint Elairs Cay|
+62.95164|21.19875|FI|7.8|Rännilsgrund|
+12.92638|121.70975|PH|7.8|Maestre de Campo Island|
+-14.31667|126.00000|AU|7.8|Osborne Islands|
+39.32806|24.07250|GR|7.8|Nisí Kyrá Panagiá|
+27.31501|-110.58766|MX|7.7|Isla Lobos|
+48.54989|-122.62502|US|7.7|Guemes Island|
+4.22795|100.56026|MY|7.7|Pulau Pangkor|
+26.94725|120.34781|CN|7.7|Dayu Shan|
+-19.99167|-158.11944|CK|7.7|Atiu Island|
+22.91770|-79.82939|CU|7.7|Cayo Monte Seco|
+-5.80744|105.27724|ID|7.7|Pulau Pertapaan|
+45.20444|48.02444|RU|7.7|Ostrov Chistoy Banki|
+-0.49755|122.59185|ID|7.7|Pulau Buaya|
+11.48361|123.21639|PH|7.7|Calagnaan Island|
+39.20014|20.18906|GR|7.7|Nisída Ágios Nikólaos|
+44.30463|15.06232|HR|7.7|Otok Vir|
+33.04062|129.61061|JP|7.7|Ō Shima|
+12.54159|-81.70186|CO|7.7|Cayo Rocoso|
+-2.70040|134.83000|ID|7.7|Pulau Angrameos|
+37.25970|23.13489|GR|7.7|Nisí Spétses|
+59.16815|149.04422|RU|7.7|Ostrov Spafar’yeva|
+27.04078|128.43256|JP|7.7|Yoronjima|
+58.22470|6.57872|NO|7.7|Hidra|
+-11.93470|135.07910|AU|7.7|Mooroongga Island|
+-54.49000|-37.07861|GS|7.6|Annenkov Island|
+53.75201|7.53772|DE|7.6|Langeoog|
+33.97332|132.61324|JP|7.6|Naka-jima|
+56.34088|-157.84677|US|7.6|Nakchamik Island|
+-19.11260|-178.56511|FJ|7.6|Vatunisapai Island|
+54.54063|13.10123|DE|7.6|Hiddensee|
+-1.85000|124.01667|ID|7.6|Pulau Timpaus|
+4.97040|118.34620|MY|7.6|Pulau Sakar|
+68.98610|54.62411|RU|7.6|Ostrov Gulyayevskaya Koshka Nomer Odin|
+-40.85500|174.91500|NZ|7.6|Kapiti Island|
+-3.85004|-32.41499|BR|7.6|Arquipélago de Fernando de Noronha|
+39.05461|123.17597|CN|7.6|Haiyang Dao|
+60.49062|21.26585|FI|7.6|Petäikari|
+51.07074|-127.55573|CA|7.6|Bramham Island|
+-32.00528|115.51250|AU|7.5|Rottnest Island|
+39.23472|122.71972|CN|7.5|Xiaochangshan Dao|
+54.99155|-8.52530|IE|7.5|Aran Island|
+56.13364|-76.74940|CA|7.5|Bélanger Island|
+21.67133|-72.45621|TC|7.5|West Caicos Island|
+46.22379|141.22893|RU|7.5|Ostrov Poyasnoy|
+41.21667|9.41667|IT|7.5|Isola Chiesa|
+50.21684|-63.89865|CA|7.5|La Grande Île|
+46.70973|-2.35079|FR|7.5|Île d'Yeu|
+52.43350|-78.78284|CA|7.5|Cape Hope Islands|
+39.55583|124.65383|KP|7.5|Ka-do|
+21.50766|-71.52051|TC|7.5|South Caicos Island|
+-21.73430|150.31743|AU|7.5|Howard Islet|
+56.70389|-154.05528|US|7.5|Aiaktalik Island|
+10.09166|99.83774|TH|7.5|Ko Tao|
+24.57292|-81.68814|US|7.5|Boca Chica Key|
+38.16401|-76.08049|US|7.5|Pone Island|
+-16.82611|139.11112|AU|7.5|Forsyth Island|
+-9.07040|39.58288|TZ|7.5|Songa Mnara Island|
+-43.38835|-74.26288|CL|7.5|Isla Quilán|
+35.03649|128.83048|KR|7.5|Gadeokdo|
+52.35574|175.91688|US|7.5|Buldir Island|
+6.03583|121.40725|PH|7.4|Capual Island|
+27.39088|-82.64177|US|7.4|Longboat Key|
+-17.44823|-179.15996|FJ|7.4|Mago Island|
+50.81677|-57.23150|CA|7.4|St. John Island|
+22.02637|-81.38796|CU|7.4|Cayos Blancos del Sur|
+25.70132|-79.27571|BS|7.4|South Bimini Cay|
+25.72870|-77.84028|BS|7.4|Great Harbour Cay|
+2.19321|100.65562|ID|7.4|Pulau Halang|
+65.73333|22.76667|SE|7.4|Bergön|
+-1.82046|99.27235|ID|7.4|Pulau Masokut|
+37.70165|24.12523|GR|7.4|Nisí Makrónisos|
+-19.71451|-174.27358|TO|7.4|Nukunamu Island|
+1.71389|124.75833|ID|7.4|Pulau Mantehage|
+37.53069|-75.64465|US|7.4|Little Beach|
+22.40000|113.63333|CN|7.4|Zhouzai|
+12.65692|43.42013|YE|7.4|Perim Island|
+9.81257|98.03410|MM|7.4|Than Kyun|
+20.73325|-78.77501|CU|7.4|Cayos Las Cruces|
+65.03817|35.96021|RU|7.4|Ostrov Bol’shaya Muksalma|
+7.44000|151.88200|FM|7.3|Weno Island|
+-22.35037|40.35953|TF|7.3|Île Europa|
+44.48147|-67.58971|US|7.3|Great Wass Island|
+46.15539|-123.33513|US|7.3|Whites Island|
+-4.75000|131.75000|ID|7.3|Pulau Teor|
+23.48194|120.05889|TW|7.3|Waisanding Zhou|
+47.27055|-55.89887|CA|7.3|Brunette Island|
+-17.80826|179.41056|FJ|7.3|Nairai|
+1.00897|173.00428|KI|7.3|Tebikerai|
+43.79917|15.61944|HR|7.3|Otok Murter|
+33.43528|129.75917|JP|7.3|Taka Shima|
+12.80441|122.05031|PH|7.3|Simara Island|
+36.49215|22.96459|GR|7.3|Nisí Elafónisos|
+-12.08429|-77.22203|PE|7.3|Isla San Lorenzo|
+-5.85000|110.45000|ID|7.2|Pulau Karimunjawa|
+9.44880|97.87661|TH|7.2|Ko Surin Nuea|
+67.67780|12.66400|NO|7.2|Værøya|
+60.34018|28.48175|RU|7.2|Ostrov Zapadnyy Berëzovyy|
+25.68303|-111.03433|MX|7.2|Isla Monserrat|
+11.86936|97.65764|MM|7.2|Kunthi Kyun|
+37.61108|24.71743|GR|7.2|Nisí Gýaros|
+70.16065|-125.03609|CA|7.2|Booth Islands|
+60.83333|-47.13333|GL|7.2|Qaarusuarsuk|
+-36.61667|175.80000|NZ|7.2|Great Mercury Island|
+5.98330|117.70000|MY|7.2|Pulau Kanawi|
+48.91632|-125.08610|CA|7.2|Tzartus Island|
+-8.89219|120.28420|ID|7.2|Pulau Mules|
+13.35000|-81.35000|CO|7.1|Cayos del Valle|
+63.88398|-93.00008|CA|7.1|Primrose Island|
+63.91039|-92.99178|CA|7.1|Lemming Island|
+34.21254|139.14754|JP|7.1|Kōzu Shima|
+37.30125|26.75810|GR|7.1|Nisí Leipsoí|
+36.76679|24.63670|GR|7.1|Nisí Polýaigos|
+-2.19717|130.26081|ID|7.1|Pulau Yetpelle|
+-23.10224|-134.96703|PF|7.1|Île Mangareva|
+58.68694|-160.29056|US|7.1|Crooked Island|
+51.63583|-9.88139|IE|7.1|Bear Island|
+71.37769|-175.63671|RU|7.1|Herald Island|
+10.50892|98.21844|MM|7.1|Pulo Buda|
+32.28333|130.23333|JP|7.1|Shishi-shima|
+11.28270|123.16670|PH|7.1|Pan De Azucar Island|
+-11.85000|136.47490|AU|7.0|Cotton Island|
+-7.19500|113.90861|ID|7.0|Pulau Giligenting|
+33.87680|139.60354|JP|7.0|Mikura-jima|
+21.63387|-81.88333|CU|7.0|Cayo del Rosario|
+24.23075|-76.50103|BS|7.0|Kemp Cay|
+44.80000|50.56667|KZ|7.0|Ostrov Podgornyy|
+5.72343|-57.16324|SR|7.0|Lange Eiland|
+6.73130|121.96320|PH|7.0|Malamaui Island|
+41.26427|-72.00841|US|7.0|Goose Island|
+41.27315|-71.98174|US|7.0|Fishers Island|
+25.06827|119.12354|CN|7.0|Meizhou Dao|
+52.25578|-79.43278|CA|7.0|Trodely Island|
+19.31312|-110.80556|MX|7.0|Isla San Benedicto|
+5.00610|120.01290|PH|7.0|Bellatan Island|
+59.95572|-44.55729|GL|7.0|Nunarsuaq|
+65.67689|12.34975|NO|7.0|Hamnøya|
+10.53086|108.94276|VN|7.0|Đảo Phú Quý|
+-2.04991|147.76890|PG|7.0|Tong Island|
+-7.07900|134.50747|ID|7.0|Pulau Enu|
+52.56133|-131.38378|CA|7.0|Ramsay Island|
+33.38269|129.42110|JP|6.9|Ikitsuki Shima|
+51.94361|-175.82056|US|6.9|Chugul Island|
+69.38431|-80.13165|CA|6.9|Tangle Island|
+-6.81571|120.79909|ID|6.9|Pulau Kayuadi|
+-45.73333|166.83333|NZ|6.9|Cooper Island|
+66.58085|12.59860|NO|6.9|Sør-Hjartøya|
+9.70944|125.64389|PH|6.9|Masapelid Island|
+65.45000|22.18333|SE|6.9|Germandön|
+8.40173|-79.10551|PA|6.9|Isla Pedro González|
+-16.48934|-151.77535|PF|6.9|Motu Ahuna|
+-2.92997|116.16853|ID|6.9|Pulau Suren|
+26.59770|-77.87231|BS|6.9|Lightbourn’s Cay|
+22.66208|121.49041|TW|6.9|Lyudao Island|
+76.45733|-89.51349|CA|6.9|Calf Island|
+63.99858|9.90079|NO|6.9|Vågsøya|
+64.00944|9.86157|NO|6.9|Raudøya|
+60.00475|27.83418|RU|6.9|Ostrov Moshchnyy|
+26.74535|33.98712|EG|6.9|Jazīrat Safājā|
+6.41780|120.68920|PH|6.9|Kulassian Island|
+-11.60000|132.13330|AU|6.9|Greenhill Island|
+-28.43889|113.72750|AU|6.9|East Wallabi Island|
+-28.46667|113.68830|AU|6.9|West Wallabi Island|
+59.11213|10.86416|NO|6.9|Papper|
+-14.46636|125.53350|AU|6.9|Katers Island|
+64.21889|36.63806|RU|6.9|Ostrov Kondostrov|
+35.86672|23.30413|GR|6.9|Nisí Antikýthira|
+68.80930|54.29775|RU|6.9|Ostrov Dolgiy|
+-2.28444|133.89916|ID|6.9|Pulau Maniai|
+0.91575|9.31828|GQ|6.9|Corisco Island|
+35.51667|12.58333|IT|6.9|Isola di Lampedusa|
+33.79744|132.22318|JP|6.8|Heigun-tō|
+24.65000|124.70000|JP|6.8|Tarama Shima|
+-1.16341|129.32551|ID|6.8|Pulau Boo Besar|
+-0.07809|97.86478|ID|6.8|Pulau Simuk|
+42.71682|17.89307|HR|6.8|Elaphiti Islands|
+57.85095|11.58959|SE|6.8|Vannholmarna|
+27.04464|127.96531|JP|6.8|Iheya-shima|
+48.45938|-5.08615|FR|6.8|Île d'Ouessant|
+56.10000|15.66667|SE|6.8|Sturkö|
+40.32648|50.59583|AZ|6.8|Zhiloy Island|
+50.80000|-0.96667|GB|6.8|Hayling Island|
+-16.40582|123.18850|AU|6.8|Sunday Island|
+10.57150|119.14480|PH|6.8|Boayan Island|
+-1.21040|136.59730|ID|6.8|Pulau Bromsi|
+22.03993|114.26718|CN|6.8|Dangan Dao|
+-39.46000|147.33000|AU|6.8|Kent Group|
+34.47959|134.07416|JP|6.8|Te Shima|
+5.54127|-87.07973|CR|6.8|Roca Pan de Azúcar|
+35.01933|-76.11713|US|6.8|Whalebone Island|
+25.88149|-81.69398|US|6.8|Kice Island|
+30.22659|-89.10309|US|6.8|Cat Island|
+13.19083|-87.71139|SV|6.8|Isla Meanguera|
+0.30000|104.36667|ID|6.8|Pulau Batang|
+67.06208|-174.68880|RU|6.8|Ostrov Yuzhnyy|
+-48.03333|166.58333|NZ|6.7|Broughton Island|
+-11.29825|159.79253|SB|6.7|Bellona Island|
+26.72333|127.78750|JP|6.7|Iejima Island|
+46.01044|-59.73546|CA|6.7|Scatarie Island|
+50.56631|-126.73637|CA|6.7|Hanson Island|
+12.96333|92.97292|IN|6.7|Sound Island|
+-10.83200|162.46686|SB|6.7|Santa Ana Island|
+37.99644|24.25731|GR|6.7|Megalónisos Petalión|
+13.65750|93.01008|IN|6.7|Landfall Island|
+77.09137|156.55380|RU|6.7|Henrietta Island|
+13.55110|121.07650|PH|6.7|Verde Island|
+21.04653|109.11595|CN|6.7|Weizhou Dao|
+10.19250|124.22944|PH|6.7|Mahanay Island|
+-56.29940|-27.56847|GS|6.7|Zavodovski Island|
+-1.93370|136.34600|ID|6.7|Pulau Ambai|
+11.82027|102.48428|TH|6.7|Ko Mak|
+36.94016|27.14066|GR|6.7|Nisí Psérimos|
+-10.67575|165.80840|SB|6.7|Tömotu Neo|
+11.15290|120.96370|PH|6.7|Agutaya Island|
+-8.44167|116.90000|ID|6.7|Pulau Panjang|
+34.63333|128.28333|KR|6.6|Ok-to|
+2.91865|101.24730|MY|6.6|Pulau Pintu Gedung|
+12.66806|124.37694|PH|6.6|Biri Island|
+60.25572|20.84247|AX|6.6|Södholm|
+65.37500|21.76667|SE|6.6|Trundön|
+37.93333|12.31667|IT|6.6|Isola Favignana|
+38.51344|26.21474|GR|6.6|Pateróniso|
+55.78861|-159.30889|US|6.6|Paul Island|
+-5.74249|132.18724|ID|6.6|Pulau Taam|
+30.83111|129.93379|JP|6.6|Kuro Shima|
+-15.96298|-173.76337|TO|6.6|Tafuna|
+26.67390|53.63210|IR|6.6|Jazīreh-ye Hendowrābī|
+15.95562|108.51574|VN|6.6|Cù Lao Chàm|
+-15.73105|-179.92922|FJ|6.6|Cikobia-i-Ra|
+-7.56160|129.68770|ID|6.6|Pulau Dai|
+-12.11024|136.81266|AU|6.6|Bremer Island|
+42.99496|6.20877|FR|6.6|Île de Porquerolles|
+11.93402|-83.72955|NI|6.6|Isla del Venado|
+20.88333|107.36667|VN|6.6|Île Dao Trao|
+75.12139|82.09361|RU|6.6|Ostrov Sidorova|
+55.08153|-161.57466|US|6.6|Poperechnoi Island|
+-3.22267|107.53045|ID|6.6|Pulau Seliu|
+-3.27497|113.38250|ID|6.6|Pulau Damar|
+43.42526|145.88801|RU|6.6|Gome Shima|
+12.70119|100.78673|TH|6.6|Ko Khram|
+-51.28228|-60.55769|FK|6.6|Carcass Island|
+-2.55817|147.28372|PG|6.5|Baluan Island|
+-23.17887|150.95936|AU|6.5|Great Keppel Island|
+24.70792|-81.11619|US|6.5|Hog Key|
+26.19056|127.35306|JP|6.5|Tokashiki Jima|
+-6.15275|105.44391|ID|6.5|Pulau Krakatau|
+-1.60730|138.72670|ID|6.5|Pulau Liki|
+-18.86142|-159.78713|CK|6.5|Aitutaki|
+-25.30083|152.96860|AU|6.5|Big Woody Island|
+54.25660|-57.33251|CA|6.5|George Island|
+-46.74842|168.59010|NZ|6.5|Seal Rocks|
+14.15964|97.80612|MM|6.5|Maungmagan Islands|
+14.16909|97.79886|MM|6.5|North Island|
+56.23997|-5.63988|GB|6.5|Luing|
+17.46792|-88.07997|BZ|6.5|Drowned Cays|
+36.89126|25.64872|GR|6.5|Nisída Kéros|
+61.15944|-150.19861|US|6.5|Fire Island|
+41.59000|-69.99028|US|6.5|Monomoy Island (historical)|
+55.32534|-160.07185|US|6.5|Andronica Island|
+-3.16730|100.51700|ID|6.5|Pulau Simalepet|
+45.81643|-62.55412|CA|6.5|Pictou Island|
+65.77709|12.44409|NO|6.4|Mindlandet|
+0.94889|104.16528|ID|6.4|Pulau Subangmas|
+2.30140|104.12040|MY|6.4|Pulau Tinggi|
+62.76975|6.44156|NO|6.4|Harøya|
+-31.55281|159.08579|AU|6.4|Lord Howe Island|
+-1.43391|5.63697|GQ|6.4|Isla de Annobón|
+56.03361|-156.70167|US|6.4|Chowiet Island|
+65.75963|34.96013|RU|6.4|Ostrov Nikonov|
+-51.05783|-61.09229|FK|6.4|Grand Jason|
+-23.85860|-147.69953|PF|6.4|Motu Tuitui|
+14.46510|122.93430|PH|6.4|Tinaga Island|
+-7.90116|160.62547|SB|6.4|Dai|
+0.15000|104.30000|ID|6.4|Pulau Gentung|
+26.29273|-77.54958|BS|6.4|Moore’s Island|
+34.82000|128.23055|KR|6.4|Saryangdo|
+21.46863|-71.13922|TC|6.4|Grand Turk|
+59.56641|24.51793|EE|6.4|Naissaar|
+54.46589|-57.22408|CA|6.4|Mundy Island|
+60.66208|-173.08617|US|6.3|Hall Island|
+33.95000|131.85167|JP|6.3|Kasado Shima|
+29.96975|129.92130|JP|6.3|Kuchino-shima|
+71.02208|24.97902|NO|6.3|Måsøya|
+58.38378|-78.09950|CA|6.3|Hopewell Islands|
+26.77229|-82.26621|US|6.3|Gasparilla Island|
+-34.49567|137.35524|AU|6.3|Wauraltee Island|
+-51.79390|-59.58510|FK|6.3|Swan Island|
+53.20485|-132.07232|CA|6.3|Maude Island|
+65.84954|12.24331|NO|6.3|Hestøy|
+-16.57277|123.37130|AU|6.3|Long Island|
+-4.11000|152.07282|PG|6.3|Watom Island|
+51.96222|-175.72000|US|6.3|Tagalak Island|
+-14.35833|125.95080|AU|6.3|South West Osborn Island|
+63.25660|21.67195|FI|6.3|Korpskatrevet|
+52.72221|174.11223|US|6.3|Shemya Island|
+63.30312|21.69470|FI|6.3|Hallongrund|
+5.67750|121.04470|PH|6.3|Kabingaan Island|
+26.93524|127.93866|JP|6.2|Izena Jima|
+24.81986|-80.82173|US|6.2|Long Key|
+-48.59031|68.79175|TF|6.2|Île du Roland|
+55.41659|-163.14195|US|6.2|Amak Island|
+6.15120|120.43760|PH|6.2|North Ubian Island|
+37.10656|25.81385|GR|6.2|Nisí Donoúsa|
+5.95643|121.57902|PH|6.2|Simisa Island|
+56.18000|-156.78778|US|6.2|Aghiyuk Island|
+8.08693|134.71959|PW|6.2|Kayangel Island|
+2.44969|104.52109|MY|6.2|Pulau Aur|
+44.38037|14.69550|HR|6.2|Otok Silba|
+27.46667|121.08333|CN|6.2|Nanji Liedao|
+-51.60602|-74.58051|CL|6.2|Isla Lledo|
+-7.72040|130.00483|ID|6.2|Pulau Dawera|
+35.99383|133.02798|JP|6.2|Kan-jima|
+-14.16695|144.25027|AU|6.2|Flinders Group|
+59.15694|-151.82917|US|6.2|Elizabeth Island|
+60.33678|20.75399|AX|6.1|Enklinge|
+60.00888|29.73361|RU|6.1|Ostrov Kotlin|
+52.55017|-79.59961|CA|6.1|Weston Island|
+-46.76843|167.68008|NZ|6.1|High Rock|
+-35.14888|136.45874|AU|6.1|Gambier Islands|
+30.79125|130.29442|JP|6.1|Iō-jima|
+25.28496|-110.71842|MX|6.1|Isla Santa Cruz|
+70.27603|25.29970|NO|6.1|Reinøya|
+70.68986|25.83865|NO|6.1|Tamsøya|
+68.63980|-114.09439|CA|6.1|Lambert Island|
+55.75619|10.29956|DK|6.1|Endelave|
+-40.31000|147.86999|AU|6.1|Badger Island|
+7.10037|99.58131|TH|6.1|Ko Sukon|
+-7.12951|56.28262|SC|6.1|Coëtivy|
+-20.16105|-157.34067|CK|6.1|Mauke|
+-11.15000|132.88330|AU|6.1|Grant Island|
+-12.18540|136.13409|AU|6.0|Mallison Island|
+35.59611|126.28528|KR|6.0|Wi-do|
+25.68500|-80.17386|US|6.0|Mashta Island|
+46.46306|150.80694|RU|6.0|Ostrov Brat Chirpoyev|
+-17.62170|179.00613|FJ|6.0|Wakaya Island|
+68.88814|-114.40613|CA|6.0|Liston Island|
+35.44836|25.21862|GR|6.0|Nisí Día|
+-12.06670|131.10001|AU|6.0|East Vernon Island|
+37.92361|120.74250|CN|6.0|Nanchangshan Dao|
+34.07143|125.11373|KR|6.0|Gageodo|
+55.34167|-162.87833|US|6.0|Kudiakof Islands|
+55.29989|-6.21225|GB|6.0|Rathlin Island|
+-1.76001|124.16324|ID|6|Pulau Masoni|
+3.05528|105.97583|ID|6|Pulau Telaga|
+-6.97173|129.14428|ID|6|Pulau Teun|
+26.57846|120.14051|CN|6|Fuying Dao|
+57.61472|16.72028|SE|6|Södra Tängsholmen|
+22.58750|-82.51694|CU|6|Cayería Las Cayamas|
+38.79357|15.21533|IT|6|Isola Stromboli|
+15.72998|95.04600|MM|6|Kaingthaung Island|
+0.41250|104.52361|ID|6|Pulau Mesanak|
+22.39750|-84.41028|CU|6|Cayo de Buenavista|
+57.53370|-76.88271|CA|6|McTavish Island|
+13.84243|97.92912|MM|6|Kama Kyun|
+34.12545|-77.85804|US|6|Masonboro Island|
+-5.37969|117.93746|ID|6|Pulau Doangdoangan Besar|
+21.72508|-82.54198|CU|6|Cayo San Juan|
+12.79322|97.85065|MM|6|Kabosa Island|
+-18.80287|-174.64609|TO|6|Late|
+32.52170|-16.50867|PT|6|Deserta Grande|
+13.95722|124.33250|PH|6|Panay Island|
+0.32905|-89.95522|EC|6|Isla Genovesa|
+-13.83200|136.35519|AU|6|Connexion Island|
+29.24078|-89.98813|US|6|Grand Isle|
+-16.25915|123.90430|AU|6|Molema Island|
+23.37361|119.50250|TW|6|Wang’an Dao|
+25.87500|55.03000|IR|6|Abu Musa Island|
+24.97778|37.08361|SA|6|Al Ḩasānī|
+68.34853|16.10756|NO|6|Barøya|
+54.21222|-164.82083|US|6|Ugamak Island|
+47.24993|-54.81497|CA|6|Jude Island|
+70.35864|21.41390|NO|6|Láhppi|
+21.01527|107.83058|VN|6|Đảo Thanh Lam|
+10.99210|125.63720|PH|6|Manicani Island|
+37.97002|12.05700|IT|6|Isola di Marettimo|
+15.05488|42.17823|YE|6|Jabal Zubayr|
+37.92540|-75.35381|US|6|Piney Island|
+36.96707|-7.91120|PT|6|Ilha da Barreta|
+29.07065|-90.49833|US|6|Timbalier Island|
+-12.04630|131.03481|AU|6|North West Vernon Island|
+9.80819|104.63791|VN|6|Hòn Rái|
+63.66781|9.40704|NO|6|Storfosna|
+50.79960|-128.60329|CA|6|Cox Island|
+60.13815|-2.07446|GB|6|Foula|
+0.51667|103.60000|ID|6|Pulau Durai|
+-15.94225|124.20068|AU|6|Yawajaba Island|
+-46.11667|166.63333|NZ|6|Coal Island|
+66.31333|33.71444|RU|6|Ostrov Keret’|
+37.71667|-0.75000|ES|6|Islote La Galera|
+-4.69230|122.35250|ID|6|Pulo Bangkomalampe|
+56.66705|-78.78298|CA|6|Loaf Island|
+-17.54351|-142.62275|PF|6|Akenga|
+68.95478|16.69577|NO|6|Sandsøya|
+21.86455|113.15914|CN|6|Hebao Dao|
+25.23305|54.21810|AE|6|Şīr Bū Nu‘ayr|
+54.80306|-133.52722|US|6|Forrester Island|
+25.90833|54.53167|IR|6|Jazīreh-ye Sīrrī|
+34.37456|133.70750|JP|6|Hiro Shima|
+43.03079|6.46932|FR|6|Île du Levant|
+-4.35942|55.83621|SC|6|La Digue|
+35.08173|129.06406|KR|6|Yeongdo|
+-8.66374|143.38977|PG|6|Moroge Island|
+62.63391|-91.59989|CA|6|Crane Island|
+1.04889|120.66667|ID|6|Pulau Buol|
+32.72877|132.55628|JP|6|Okino Shima|
+-7.21944|113.78056|ID|6|Pulau Giliraja|
+-51.96676|-59.69850|FK|6|Great Island|
+0.11986|107.22228|ID|6|Pulau Pejantan|
+52.64322|-129.43997|CA|6|Whitmore Islands|
+59.11500|-151.68083|US|6|Perl Island|
+60.76726|-78.11604|CA|6|Ile Gobin|
+-20.86889|149.60611|AU|6|Scawfell Island|
+11.16746|166.89631|MH|6|Rongelap|
+27.06470|-109.98270|MX|6|Isla Huivulai|
+55.91972|-160.83194|US|6|Deer Island|
+-10.28116|151.01917|PG|6|Nuakata Island|
+80.14833|36.76667|RU|6|Ostrov Viktoriya|
+59.66723|-80.43282|CA|6|Pattee Island|
+20.59744|-16.46267|MR|6|Île d’Arguin|
+21.98590|113.75848|CN|6|Baili Dao|
+62.03194|-165.99139|US|6|Krekatok Island|
+57.80023|23.24389|EE|6|Ruhnu Saar|
+26.26389|55.30500|IR|6|Greater Tunb|
+58.74167|17.45000|SE|6|Arholmen|
+62.20861|17.71028|SE|6|Brämön|
+22.19352|-75.72878|BS|6|Ragged Island|
+-3.31808|130.78488|ID|6|Pulau Parang|
+59.93333|20.96667|AX|6|Hellsö|
+63.05000|18.55000|SE|6|Önnskäret|
+61.28774|4.71638|NO|6|Sølvøyna|
+2.16777|96.63698|ID|6|Pulau Lasia|
+5.90615|102.75805|MY|6|Pulau Perhentian Besar|
+54.97583|11.53517|DK|6|Femø|
+62.05057|-92.66673|CA|6|Morso Islands|
+11.21639|119.35333|PH|6|Cadlao Island|
+2.30833|101.00833|ID|6|Pulau Sinaboi|
+58.20220|-77.60867|CA|6|Leonard Island|
+68.92879|54.96822|RU|6|Ostrov Gulyayevskaya Koshka Nomer Dva|
+65.67297|24.57250|FI|6|Ajos|
+59.53240|-1.63001|GB|6|Fair Isle|
+42.58474|10.08154|IT|6|Isola Pianosa|
+51.60194|-178.64917|US|6|Ogliuga Island|
+11.98013|121.91932|PH|6|Boracay Island|
+36.14300|29.58189|GR|6|Nisí Megísti|
+33.45409|135.83299|JP|6|Kamome Jima|
+-16.09582|124.08100|AU|6|Kingfisher Islands|
+59.12778|-151.47139|US|6|East Chugach Island|
+25.64833|119.69080|CN|6|Dalian Dao|
+-16.07600|123.53662|AU|6|Irvine Island|
+75.98762|92.64597|RU|6|Ostrov Gavrilova|
+65.22226|11.98990|NO|6|Kvaløya|
+24.23662|52.01234|AE|6|Al Yāsāt al ‘Ulyā|
+36.73090|21.76671|GR|6|Nisída Schíza|
+59.33058|155.55892|RU|6|Ostrov Matykil’|
+-20.72401|166.42991|NC|6|Île Mouly|
+58.14714|22.50738|EE|6|Abruka|
+43.44389|16.14417|HR|6|Otok Veli Drvenik|
+38.29360|141.56848|JP|6|Kinkasan|
+36.97575|27.46012|TR|6|Kara Ada|
+3.03315|108.85657|ID|6|Pulau Subi Kecil|
+65.48333|22.53333|SE|6|Storbrändön|
+-19.14398|-178.40607|FJ|6|Ogea Levu Island|
+26.14974|119.93641|TW|6|Nangan Dao|
+33.75696|-118.24813|US|6|Terminal Island|
+10.45990|122.70480|PH|6|Inampulungan Island|
+27.44157|-111.88017|MX|6|Isla Tortuga|
+40.54997|14.22652|IT|6|Isola di Capri|
+24.05448|123.78351|JP|6|Hateruma Jima|
+61.54694|17.41167|SE|6|Agön|
+-38.71667|77.51667|TF|6|Île Saint-Paul|
+19.68200|145.40000|MP|6|Asuncion Island|
+62.66250|18.06472|SE|6|Lungön|
+-1.47404|130.22799|ID|6|Pulau Babi|
+-14.68453|-145.25650|PF|6|Okukina|
+39.99403|128.19569|KP|6|Mayang-do|
+26.62007|119.78399|CN|6|Qingshan Dao|
+-14.66666|145.44392|AU|6|Osprey Island|
+45.40619|12.35919|IT|6|Lazzaretto Vecchio|
+8.24241|93.23616|IN|6|Bompoka Island|
+63.43036|-20.27450|IS|6|Heimaey|
+-5.06944|114.60139|ID|6|Pulau Karamian|
+-48.63814|68.64256|TF|6|Île de Croy|
+38.46378|139.24208|JP|6|Awa Shima|
+-51.03681|-61.20904|FK|6|Steeple Jason|
+9.59059|121.22951|PH|6|Calalong Island|
+21.23194|-86.73193|MX|6|Isla Mujeres|
+-13.83849|-76.44902|PE|6|Isla Sangayán|
+-10.03222|142.84860|AU|6|Sassie Island|
+-14.27674|-76.20028|PE|6|Isla Independencia|
+-17.26472|-179.15299|FJ|6|Kanacea Island|
+-9.28165|150.75211|PG|6|Wawiwa Island|
+50.80011|-58.86494|CA|6|Île du Gros Mécatina|
+-0.85500|169.53900|KI|6|Banaba Island|
+65.40085|-89.03297|CA|6|Paliak Islands|
+9.22367|118.44320|PH|6|Rasa Island|
+61.20546|21.37420|FI|6|Aikonmaa|
+38.86031|141.61710|JP|6|Ō Shima|
+39.85111|19.39722|GR|6|Nisí Othonoí|
+34.89068|127.71516|KR|6|Myodo|
+40.54111|28.53250|TR|6|İmralı Adası|
+66.68664|13.07693|NO|6|Rødøya|
+59.96488|23.89469|FI|6|Orslandet|
+33.03961|-79.34839|US|6|Cape Island|
+5.45229|119.12416|MY|6|Pulau Tambisan|
+-51.64042|-60.68122|FK|6|First Island|
+56.75036|-76.64941|CA|6|Taylor Island|
+41.51183|139.35861|JP|6|O Shima|
+-3.22760|143.30066|PG|6|Walis Island|
+24.23867|124.00955|JP|6|Kuro-shima|
+5.14230|120.33260|PH|6|Tandubas Island|
+-1.24400|136.20970|ID|6|Pulau Owi|
+27.87343|-115.18321|MX|6|Isla Natividad|
+-8.80870|119.78680|ID|6|Gili Motang|
+60.21667|18.51667|SE|6|Tvärnö|
+-8.52517|39.50357|TZ|6|Songo Songo Island|
+-11.08396|152.56817|PG|6|Moturina Island|
+49.85858|-124.65478|CA|6|Harwood Island|
+13.88272|120.04059|PH|6|Cabra Island|
+60.33612|26.19094|FI|6|Kejvsalö|
+13.02528|42.84889|ER|6|Fatuma Desēt|
+-10.81464|122.66477|ID|6|Pulau Ndao|
+28.51667|121.61667|CN|6|Langji Shan|
+40.91137|12.95691|IT|6|Isola di Ponza|
+34.03215|127.29290|KR|6|San To|
+-11.87720|135.95740|AU|6|Alger Island|
+-9.85472|142.91806|AU|6|Zagai Island|
+11.29489|98.54087|MM|6|Ale-man Kyun|
+-3.88519|130.93147|ID|6|Pulau Seram Laut|
+2.58333|104.33333|MY|6|Pulau Pemanggil|
+-9.56000|142.28221|AU|6|Turnagain Island|
+29.68806|122.26528|CN|6|Tongluoshuai|
+-9.87474|167.17880|SB|6|Taumako|
+0.04194|104.76278|ID|6|Pulau Kentar|
+15.38156|109.11785|VN|6|Cù Lao Ré|
+-16.38415|124.23710|AU|6|Wulalam Island|
+46.22928|-123.45624|US|6|Tenasillahe Island|
+21.87006|113.02722|CN|6|Dajin Dao|
+53.48853|-130.61017|CA|6|Bonilla Island|
+10.30019|-64.73790|VE|6|Isla La Borracha|
+26.20814|120.01228|TW|6|Beng Shan|
+34.33778|125.99306|KR|6|Sangjo-do|
+37.52602|8.92889|TN|6|La Galite|
+-34.13623|122.24710|AU|6|Mondrain Island|
+26.66952|-82.24648|US|6|Cayo Costa|
+44.60869|-67.29138|US|6|Cross Island|
+66.05082|-83.58213|CA|6|Sturges Bourne Islands|
+38.57056|14.56343|IT|6|Isola Filicudi|
+29.93270|-89.23754|US|6|Turtle Pen Isle|
+21.94616|-83.40178|CU|6|Cayo del Perro|
+34.26912|133.21289|JP|6|Yuge Shima|
+35.75790|120.16733|CN|6|Lingshan Dao|
+-18.65018|-178.50665|FJ|6|Moce|
+38.84746|-9.05549|PT|6|Mouchão da Póvoa|
+51.90611|-177.44639|US|6|Bobrof Island|
+49.46517|-123.96114|CA|6|Bertha Island|
+56.11667|15.53333|SE|6|Aspö|
+67.11962|32.40573|RU|6|Ostrov Malyy|
+-18.16667|146.17084|AU|6|Goold Island|
+66.45086|-85.91585|CA|6|Iglukjuaqtalik Island|
+25.43313|141.28171|JP|6|Kitaiō Jima|
+10.86450|72.19674|IN|6|Agatti Island|
+12.13429|97.72809|MM|6|Bailey Island|
+64.97086|-168.06576|US|6|King Island|
+36.27487|27.70962|GR|6|Nisída Alimiá|
+-8.38869|119.85563|ID|6|Pulau Seraya-besar|
+25.51794|-76.82904|BS|6|Royal Island|
+12.12044|53.27641|YE|6|Darsah|
+37.09070|-75.94743|US|6|Adams Island|
+37.80541|125.16575|KP|6|Ch’angnin-do|
+62.53082|21.08508|FI|6|Norkbådan|
+2.74639|108.91139|ID|6|Pulau Panjang|
+32.60000|130.50000|JP|6|Tobase Island|
+-5.67660|105.21810|ID|6|Pulau Puhawang|
+-45.09687|-66.00032|AR|6|Isla Tova|
+-45.11005|-65.95400|AR|6|Isla Tovita|
+-7.00700|105.54677|ID|6|Pulau Deli|
+60.39179|27.06769|FI|6|Reitaviikinkarit|
+62.10343|-7.60423|FO|6|Mykines|
+12.71608|-61.32581|VC|6|Canouan Island|
+34.43740|127.80192|KR|6|Yeondo|
+24.34201|123.98071|JP|6|Kohama-jima|
+66.13170|12.28476|NO|6|Austøya|
+47.79453|-61.46524|CA|6|Île Brion|
+38.70479|13.17512|IT|6|Isola di Ustica|
+11.22610|72.77713|IN|6|Kadmat Island|
+-11.08333|133.00000|AU|6|McCluer Island|
+29.06809|-113.50930|MX|6|Isla Coronado|
+59.87648|23.37144|FI|6|Kogrundet|
+59.88333|23.40000|FI|6|Elge Landet|
+58.83380|-78.91620|CA|6|Elsie Island|
+63.70000|-17.76667|IS|6|Máfabót|
+10.15850|97.97875|MM|6|Macleod Island|
+57.54573|-5.97457|GB|6|Meall Acairseid|
+-4.70218|115.73057|ID|6|Pulau Kadapongan|
+34.69194|125.20111|KR|6|Hongdo|
+-23.80309|-45.14128|BR|6|Ilha dos Búzìos|
+67.65206|15.06640|NO|6|Hjartøya|
+53.72089|8.15023|DE|6|Alte Mellum|
+27.10574|35.76597|SA|6|Jazīrat an Nu‘man|
+-10.63722|142.65166|AU|6|Mount Adolphus Island|
+52.57222|-171.14139|US|6|Chagulak Island|
+63.57286|8.41799|NO|6|Olderøya|
+40.90594|9.71230|IT|6|Isola Tavolara|
+33.72833|131.66639|JP|6|Hime Shima|
+9.93100|125.07440|PH|6|Limasawa Island|
+62.77889|17.99778|SE|6|Åbordsön|
+33.78111|131.97250|JP|6|Iwai Shima|
+30.71750|122.77139|CN|6|Gouqi Dao|
+-5.95504|105.85479|ID|6|Pulau Sangiang|
+-5.19805|117.66682|ID|6|Pulau Kalukalukuang|
+34.63986|134.48099|JP|6|Ōyake Jima|
+58.81721|-78.58278|CA|6|Staff Island|
+4.13509|107.85510|ID|6|Pulau Seluan|
+21.57253|-82.30657|CU|6|Cayo Campos|
+-17.94370|146.15669|AU|6|Dunk Island|
+22.60007|-73.60448|BS|6|Plana Cays|
+-20.85000|-138.51667|PF|6|Tekaruga|
+58.93424|-152.04795|US|6|West Amatuli Island|
+5.89005|-162.07905|UM|6|Cooper Island|
+30.74247|130.85385|JP|6|Mage Shima|
+-11.13455|152.69045|PG|6|Bagaman Island|
+65.99741|-18.37830|IS|6|Hrísey|
+66.00000|-18.40000|IS|6|Hrisey|
+63.09056|-164.60944|US|6|Nunaktuk Island|
+67.26161|13.95270|NO|6|Hjelmøya|
+3.89672|107.90757|ID|6|Pulau Salor|
+66.24792|-166.09715|US|6|Sarichef Island|
+-2.88903|106.73550|ID|6|Pulau Burung|
+-20.24710|-174.78833|TO|6|Puho’ava|
+51.75019|-79.24943|CA|6|Jacob Island|
+48.39825|-68.86718|CA|6|Ile du Bic|
+-12.62903|130.37811|AU|6|Dum In Mirrie Island|
+25.41393|-77.89638|BS|6|Chub Cay|
+34.77448|131.14302|JP|6|Mi Shima|
+14.11280|123.31310|PH|6|Butauanan Island|
+24.53635|-76.78293|BS|6|Shroud Cay|
+55.91004|12.69878|SE|6|Ven|
+-18.86699|-178.90646|FJ|6|Vuaqava Island|
+-51.57651|-60.77233|FK|6|Second Island|
+-3.47400|100.65190|ID|6|Pulau Sanding|
+40.32703|23.91508|GR|6|Nisída Ammoulianí|
+64.67532|35.55717|RU|6|Ostrov Bol’shoy Zhuzhmuy|
+67.81369|40.51202|RU|6|Ostrov Lumbovskiy|
+9.09681|-81.55794|PA|6|Isla Escudo de Veraguas|
+34.75667|119.46389|CN|6|Dongxi Liandao|
+59.43179|-146.33041|US|6|Middleton Island|
+24.88417|53.07222|AE|6|Zirkūh|
+3.10491|105.65392|ID|6|Pulau Mubur|
+60.49248|27.81988|RU|6|Ostrov Bol’shoy Pogranichnyy|
+30.31944|121.96472|CN|6|Dayu Shan|
+26.12465|-111.27376|MX|6|Isla Coronados|
+22.34045|120.37151|TW|6|Liuqiu Yu|
+50.19993|-55.84817|CA|6|Western Island|
+49.71582|-2.19816|GG|6|Alderney|
+44.91387|13.76445|HR|6|Veliki Brijun|
+-14.74579|128.30431|AU|6|Lacrosse Island|
+5.41480|120.57520|PH|6|Bubuan Island|
+-0.12660|98.18968|ID|6|Pulau Sigata|
+11.30610|120.68840|PH|6|Manamoc Island|
+59.34656|18.92067|SE|6|Vargholmen|
+39.08095|24.11057|GR|6|Nisída Skántzoura|
+26.58861|127.22639|JP|6|Aguni Jima|
+32.92988|129.60905|JP|6|Matsu Shima|
+32.94363|129.59639|JP|6|Kushi-jima|
+57.81601|-8.58448|GB|6|Saint Kilda|
+22.26667|36.65000|EG|6|Jazīrat Ḩalā’ib al Kabīrah|
+59.85095|27.19611|RU|6|Ostrov Bol’shoy Tyuters|
+-1.04407|104.22737|ID|6|Pulau Tengah|
+-2.02920|134.73400|ID|6|Pulau Maransabadi|
+22.35908|114.31452|HK|6|Kau Sai Chau|
+-8.41260|117.01330|ID|6|Pulau Saringi|
+-21.98372|150.17371|AU|6|Marble Island|
+29.46074|129.60283|JP|6|Akuseki-shima|
+37.81997|125.02979|KP|6|Kirin-do|
+4.75139|127.12806|ID|6|Pulau Marampit|
+39.44268|123.07161|CN|6|Dawangjia Dao|
+11.58900|123.33530|PH|6|South Gigante Island|
+68.37148|38.46451|RU|6|Ostrov Nokuyev|
+62.98333|18.63333|SE|6|Södra Ulvön|
+33.00416|131.92787|JP|6|Ōnyū Jima|
+60.02108|-144.37923|US|6|Wingham Island|
+-34.15829|172.13708|NZ|6|Great Island|
+51.44056|-9.49611|IE|6|Clear Island|
+36.18139|29.87639|TR|6|Kekova Adası|
+57.37778|-152.28028|US|6|Ugak Island|
+9.52828|99.68459|TH|6|Ko Phaluai|
+0.49731|108.85638|ID|6|Pulau Temayu|
+8.78957|-79.55767|PA|6|Isla Taboga|
+-14.50775|124.99150|AU|6|Berthier Island|
+-10.31582|120.19745|ID|6|Pulau Salura|
+54.05817|8.68923|DE|6|Trischen|
+-6.96235|105.79210|ID|6|Pulau Tinjil|
+33.90222|130.42414|JP|6|Ō Shima|
+60.19951|25.84979|FI|6|Svärtesholmen|
+-12.57718|130.41823|AU|6|Grose Island|
+53.92941|-133.17902|CA|6|Frederick Island|
+11.37556|120.10139|PH|6|Cabulauan Island|
+29.14801|129.20959|JP|6|Takara Jima|
+67.50471|12.08081|NO|6|Kårøya|
+59.40000|18.40000|SE|6|Rindö|
+27.16238|142.18999|JP|6|Otōto Jima|
+11.89054|123.66765|PH|6|Naro Island|
+57.63833|11.74528|SE|6|Krokholmen|
+61.03333|17.23333|SE|6|Kusön|
+57.16667|16.55000|SE|6|Runnö|
+44.42508|141.31602|JP|6|Teuri Tō|
+40.49646|19.27832|AL|6|Ishulli i Sazanit|
+47.20202|-60.15109|CA|6|St. Paul Island|
+26.36667|127.98333|JP|6|Miyagi Jima|
+33.50500|126.95472|KR|6|U-do|
+-45.05085|-65.60448|AR|6|Isla Leones|
+53.78923|7.89558|DE|6|Insel Wangerooge|
+58.10000|16.81667|SE|6|Trässholmen|
+59.30746|4.88392|NO|6|Utsira|
+11.37108|-63.11668|VE|6|Isla Testigo Grande|
+-20.80786|149.27337|AU|6|Brampton Island|
+-51.20423|-60.88317|FK|6|South Jason|
+34.87104|25.70655|GR|6|Nisí Chrysí|
+1.32177|103.42804|MY|6|Pulau Kukup|
+28.76971|-82.69232|US|6|Shell Island|
+34.52255|136.88322|JP|6|Tōshi-jima|
+-16.81205|-153.92933|PF|6|Motu Maupihaa|
+59.06384|10.44339|NO|6|Krøkle|
+77.30815|106.39755|RU|6|Ostrov Uzbekistan|
+23.61077|36.19611|EG|6|Jazīrat Zabarjad|
+69.86815|30.05455|NO|6|Kjelmøya|
+14.38573|120.58596|PH|6|Corregidor Island|
+39.80301|124.23777|KP|6|Chang-do|
+70.10824|21.33168|NO|6|Rávdá|
+34.49172|136.89370|JP|6|Suga-shima|
+65.57395|23.74873|SE|6|Sandskär|
+8.65251|97.64503|TH|6|Ko Similan|
+40.85857|29.12073|TR|6|Prinkipo|
+61.61982|21.50647|FI|6|Kuninkaankari|
+66.91667|13.45000|NO|6|Støtt|
+14.42417|122.03722|PH|6|Balesin Island|
+16.69400|145.78250|MP|6|Sarigan Island|
+29.97147|-114.40803|MX|6|Isla San Luis|
+64.52627|10.80303|NO|6|Kvernøya|
+53.53346|-132.97622|CA|6|Hippa Island|
+37.67417|125.69611|KR|6|Teyonpyon To|
+64.90000|21.26667|SE|6|Romelsön|
+35.82249|126.45896|KR|6|Sinsido|
+63.61669|22.37926|FI|6|Torsön|
+8.43451|104.83275|VN|6|Hòn Khoai|
+53.54115|6.47344|NL|6|Rottumerplaat|
+33.16989|132.28638|JP|6|Hiburi-shima|
+58.84056|-160.20694|US|6|Summit Island|
+60.79447|17.35211|SE|6|Klubben|
+-9.58500|143.77100|AU|6|Darnley Island|
+64.93625|35.12750|RU|6|Ostrov Russkiy Kuzov|
+60.34679|20.36049|AX|6|Simskäla|
+43.02676|15.75056|HR|6|Otok Svetac|
+35.86667|12.86667|IT|6|Linosa Island|
+18.40281|-75.01321|UM|6|Navassa Island|
+65.38333|22.00000|SE|6|Mannön|
+43.92980|-69.43449|US|6|Louds Island|
+-3.50607|144.60422|PG|6|Blup Blup Island|
+10.36809|-64.42257|VE|6|Isla Caraca del Este|
+65.76247|24.49174|FI|6|Kuivanuoro|
+38.30389|120.81556|CN|6|Daqin Dao|
+28.30547|-115.59137|MX|6|Isla San Benito Oeste|
+10.69315|-61.68604|TT|6|Monos|
+-2.24846|130.59746|ID|6|Pulau Warakaraket|
+7.60033|98.36562|TH|6|Ko Racha Yai|
+13.15111|122.87389|PH|6|Templo Island|
+70.04179|18.54678|NO|6|Sandøya|
+54.71377|138.21516|RU|6|Ostrov Kusova|
+5.93118|119.98980|PH|6|Laparan Island|
+9.67894|104.35381|VN|6|Đảo Nam Du|
+27.96699|-111.37751|MX|6|Isla San Pedro Nolasco|
+42.65908|131.46025|RU|6|Ostrov Bol’shoy Pelis|
+18.18333|-87.88333|MX|6|Cayo Chelem|
+-14.39644|124.97884|AU|6|Maret Island|
+60.38413|19.72424|AX|6|Lökö|
+58.51667|16.91667|SE|6|Gränsö|
+42.76726|16.51593|HR|6|Otok Sušac|
+37.47547|23.92621|GR|6|Nisís Áyios Yeóryios|
+42.16023|130.27617|KP|6|Taech’o-do|
+23.83467|-75.11440|BS|6|Conception Island|
+11.43407|120.83501|PH|6|Quiniluban Island|
+22.80733|-83.80083|CU|6|Cayo Inés de Soto|
+-21.60501|149.80020|AU|6|Curlew Island|
+1.06363|131.26489|ID|6|Pulau Fani|
+-9.25088|150.90488|PG|6|Wamena Island|
+-23.07278|150.89806|AU|6|North Keppel Island|
+5.80640|120.39980|PH|6|Dammi Island|
+61.56278|17.28000|SE|6|Innerstön|
+62.55500|-164.90528|US|6|Munson Island|
+67.46177|-174.60915|RU|6|Ostrov Kolyuchin|
+37.28917|27.08557|GR|6|Farmakonísi|
+21.81640|-83.20218|CU|6|Cayos los Indios|
+-4.00000|101.03333|ID|6|Pulau Mega|
+24.82986|-110.57355|MX|6|Isla San Francisco|
+17.74215|-88.02898|BZ|6|Cay Corker|
+26.51799|-76.97308|BS|6|Joes Cay|
+37.05056|126.43556|KR|6|Taenanji-do|
+2.67833|108.57389|ID|6|Pulau Seraya|
+26.09071|-77.53160|BS|6|Gorda Cay|
+60.35840|26.76541|FI|6|Kaunissaari|
+-21.31665|149.68183|AU|6|Prudhoe Island|
+34.00440|-119.39091|US|6|Anacapa Island|
+34.01056|-119.42512|US|6|West Anacapa Island|
+39.88781|19.58389|GR|6|Nisí Ereikoússa|
+60.01955|28.38052|RU|6|Ostrov Seskar|
+52.78314|-169.20091|US|6|Samalga Island|
+37.12682|10.80430|TN|6|Zembra Island|
+51.99989|-79.19944|CA|6|Carey Island|
+29.14913|-83.04457|US|6|Way Key|
+36.66934|28.91888|TR|6|Tersane Adası|
+26.37613|120.48103|TW|6|Zhongzhu Dao|
+19.37125|105.92547|VN|6|Hòn Mê|
+34.93817|26.13923|GR|6|Koufonísi|
+51.59750|-178.58806|US|6|Skagul Island|
+34.51048|127.11979|KR|6|Sorok-to|
+70.37900|31.08700|NO|6|Vardøya|
+29.11773|-90.35314|US|6|Casse-tete Island|
+64.03618|36.77915|RU|6|Ostrov Khedostrov|
+11.44950|120.17770|PH|6|Nangalao Island|
+18.29048|-62.94222|AI|6|Scrub Island|
+-20.67944|149.15361|AU|6|Goldsmith Island|
+19.28002|166.64623|UM|6|Wake Island|
+-14.28333|125.30000|AU|6|East Montalivet Islands|
+80.49457|-67.21685|GL|6|Crozier Ø|
+66.54419|-18.00038|IS|6|Grímsey|
+29.90303|129.54032|JP|6|Gaja-shima|
+13.52990|122.12230|PH|6|Maniuaya Island|
+37.17625|126.09764|KR|6|Munkap|
+-16.34165|123.61430|AU|6|Aveling Island|
+33.21140|132.37392|JP|6|Tojima|
+39.34951|24.32436|GR|6|Nisída Pipéri|
+-13.94608|125.62960|AU|6|Cassini Island|
+42.33225|10.30868|IT|6|Isola di Montecristo|
+23.74472|119.60833|TW|6|Jibei Yu|
+37.86225|-122.43046|US|6|Angel Island|
+2.39690|73.36241|MV|6|Kalhufahalafushi|
+21.89050|-77.73684|CU|6|Cayo Cucubao|
+60.14639|25.05139|FI|6|Sandhamn|
+60.39103|20.09963|AX|6|Boxö|
+11.84984|123.12816|PH|6|Jintotolo Island|
+24.84194|121.95194|TW|6|Guishan Dao|
+52.96694|-78.91635|CA|6|Île Wamistikusu Maki Aytakuch|
+21.09982|-78.72032|CU|6|Cayo Algodón Grande|
+-8.10847|117.74713|ID|6|Pulau Satonda|
+17.44557|-87.50370|BZ|6|Northern Cay|
+-7.12417|114.77806|ID|6|Pulau Guagua|
+54.59222|139.24833|RU|6|Ostrov Men’shikova|
+-5.33654|124.33822|ID|6|Pulau Runduma|
+64.19287|23.63141|FI|6|Pappilankari|
+38.87316|121.82817|CN|6|Dasanshan Dao|
+14.40803|97.77525|MM|6|Heinze Bok|
+65.07981|-22.47298|IS|6|Brokey|
+24.58397|-82.11405|US|6|Marquesas Keys|
+22.36685|-75.81460|BS|6|Raccoon Cay|
+8.70593|-83.87959|CR|6|Isla del Caño|
+49.92026|-6.29871|GB|6|Saint Mary’s|
+49.92871|-6.30408|GB|6|Higher Newford|
+-6.93887|116.24908|ID|6|Pulau Sakala|
+33.97895|126.92332|KR|6|Taro To|
+25.54318|-76.77662|BS|6|Russel Island|
+13.34470|122.71890|PH|6|Alibijaban Island|
+61.35096|4.83368|NO|6|Tvibyrge|
+-11.69920|135.15750|AU|6|North West Crocodile Island|
+66.50011|12.03803|NO|6|Sørsanna|
+68.94036|50.04961|RU|6|Ostrova Paarchikha|
+-11.17078|152.91843|PG|6|Kuanak Island|
+37.50407|122.18482|CN|6|Liugong Dao|
+-10.61042|151.24266|PG|6|Skelton Island|
+37.77500|124.75278|KR|6|Soichong Do|
+-19.26736|-158.92509|CK|6|Te Au Otu|
+37.08535|125.95027|KR|6|Paega-do|
+32.66431|131.82178|JP|6|Shimanoura-shima|
+6.08333|171.73333|MH|6|Mili|
+65.36909|22.42924|SE|6|Sandgrönnorna|
+9.79379|-75.84297|CO|6|Isla Tintipán|
+36.67564|126.07118|KR|6|Gauido|
+12.30403|-61.58584|GD|6|Ronde Island|
+58.60528|-159.97639|US|6|Round Island|
+51.16725|-4.67281|GB|6|Beacon Hill (Lundy)|
+-25.07075|-130.10834|PN|6|Pitcairn Island|
+64.48729|-166.20975|US|6|Sledge Island|
+-9.76517|142.63333|AU|6|Gabba Island|
+-11.67030|136.82350|AU|6|Truant Island|
+-2.40000|105.78333|ID|6|Kepulauan Nangka|
+66.16403|-17.85844|IS|6|Flatey|
+52.87137|-131.52090|CA|6|Reef Island|
+65.72897|23.50396|SE|6|Halsön|
+-16.04111|123.29518|AU|6|Caffarelli Island|
+33.62070|130.30435|JP|6|Nokono Shima|
+11.01900|119.73690|PH|6|Debangan Island|
+-16.93202|145.99414|AU|6|Fitzroy Island|
+42.46711|130.92204|RU|6|Ostrov Furugel’ma|
+68.80996|37.33624|RU|6|Ostrov Kharlov|
+34.38556|125.31556|KR|6|Tara-do|
+37.65079|23.94974|GR|6|Nisída Patróklou|
+37.05373|21.55204|GR|6|Nisída Próti|
+59.82831|21.60087|FI|6|Jurmo|
+51.73750|-5.29667|GB|6|Skomer Island|
+65.10015|25.21446|FI|6|Kotakari|
+28.23164|-177.36989|UM|12.0|Midway Atoll|
+23.75638|-166.21145|US|12.0|French Frigate Shoals|
+20.68333|116.80000|TW|12.0|Pratas Reef|
+16.72828|-169.53428|UM|12.0|Johnston Atoll|
+15.15047|117.76494|PH|12.0|Scarborough Shoal|
+14.61722|168.96943|MH|12.0|Bokak Atoll|
+14.38299|-80.20160|CO|12.0|Cayos de Serrana|
+13.53977|-80.05068|CO|12.0|Cayos de Roncador|
+12.25000|170.10000|MH|12.0|Bikar Atoll|
+11.58333|165.38333|MH|12.0|Bikini Atoll|
+11.55420|72.16430|IN|12.0|Bitrā|
+11.48918|162.22889|MH|12.0|Enewetak Atoll|
+11.35097|167.44160|MH|12.0|Rongrik Atoll|
+11.26832|169.80417|MH|12.0|Utrik Atoll|
+11.17318|169.58848|MH|12.0|Taka Atoll|
+11.13343|166.40176|MH|12.0|Ailinginae Atoll|
+10.28553|169.92725|MH|12.0|Ailuk Atoll|
+10.28333|-109.21667|FR|12.0|Clipperton|
+10.10315|165.98299|MH|12.0|Wotho Atoll|
+10.08333|72.28333|IN|12.0|Suheli Par|
+9.94550|139.64085|FM|12.0|Ulithi Atoll|
+9.92719|115.53398|CN|12.0|Mischief Reef|
+9.92200|139.82900|FM|12.0|Turtle Atoll|
+9.88498|169.14345|MH|12.0|Likiep Atoll|
+9.81648|160.91434|MH|12.0|Ujelang Atoll|
+9.51340|170.02358|MH|12.0|Wotje Atoll|
+9.18200|167.30900|MH|12.0|Kwajalein Atoll|
+9.17500|116.46250|PH|12.0|Investigator Northeast Shoal|
+9.12583|169.99695|MH|12.0|Erikub Atoll|
+9.08735|165.62525|MH|12.0|Ujae Atoll|
+8.98500|150.12700|FM|12.0|Makur Municipality - Namonuito Atoll NorthEast Tip|
+8.93408|166.23181|MH|12.0|Lae Atoll|
+8.75242|171.03928|MH|12.0|Maloelap Atoll|
+8.75000|150.34050|FM|12.0|Unanu Municipality - Namonuito Atoll East Rim Center South|
+8.70186|152.23480|FM|12.0|Murilo Atoll|
+8.69200|152.34300|FM|12.0|Murilo Municipality - Murilo Atoll East Tip|
+8.58800|144.50700|FM|12.0|Faraulep Atoll|
+8.57500|149.68650|FM|12.0|Onoun Municipality - Namonuito Atoll West Tip|
+8.56900|150.41900|FM|12.0|Piherarh Municipality - Namonuita Atoll SouthEast Tip|
+8.53333|151.78333|FM|12.0|Nomwin Atoll|
+8.45000|137.48200|FM|12.0|Ngulu Atoll|
+8.34000|134.59000|PW|12.0|Velasco Reef mostly sunken Atoll|
+8.18685|171.13695|MH|12.0|Aur Atoll|
+8.14350|140.39300|FM|12.0|Sorol Atoll|
+8.11200|154.27500|FM|12.0|Minto Reef|
+8.07700|134.69600|PW|12.0|Kayangel Atoll|
+8.07300|146.71100|FM|12.0|West Fayu Atoll|
+7.99974|168.17064|MH|12.0|Namu Atoll|
+7.68900|145.86600|FM|12.0|Olimarao Atoll|
+7.63843|149.43123|FM|12.0|Pollap Municipality - Pulap Atoll North Tip|
+7.51600|155.30100|FM|12.0|Oroluk Atoll|
+7.50200|146.16400|FM|12.0|Elato Atoll|
+7.49100|146.30400|FM|12.0|Lamotrek Atoll|
+7.38085|168.77403|MH|12.0|Ailinglaplap Atoll|
+7.37387|113.82342|MY|12.0|Swallow Reef|
+7.35500|149.18300|FM|12.0|Puluwat Atoll|
+7.34500|143.85800|FM|12.0|Woleai Atoll|
+7.25000|144.44350|FM|12.0|Ifalik Atoll|
+7.12102|171.19388|MH|12.0|Majuro Atoll|
+7.06154|171.78240|MH|12.0|Arno Atoll|
+7.06000|157.79500|FM|12.0|Pakin Atoll|
+7.03000|151.93900|FM|12.0|Neoch|
+7.02144|72.91932|MV|12.0|Ihavandhippolhu Atholhu|
+6.89400|152.73950|FM|12.0|Losap Municipality - Losap Atoll North Tip|
+6.88400|152.69100|FM|12.0|Losap Atoll|
+6.78000|157.96100|FM|12.0|Ant Atoll|
+6.68800|159.75800|FM|12.0|Mokil Atoll|
+6.68700|143.03650|FM|12.0|Eauripik Atoll|
+6.66667|73.00000|MV|12.0|Thiladhunmathi Atholhu|
+6.40000|-162.39900|UM|12.0|Kingman Reef|
+6.33333|72.58333|MV|12.0|Makunudhoo Atholhu|
+6.21500|160.70600|FM|12.0|Pingelap Atoll|
+6.13373|171.92471|MH|12.0|Mili Atoll|
+6.00000|73.16667|MV|12.0|Miladummadulu Atoll|
+5.91500|153.13700|FM|12.0|Namoluk Atoll|
+5.91129|172.14735|MH|12.0|Narikrik Atoll|
+5.81500|157.28100|FM|12.0|Sapwuafik Atoll|
+5.61667|72.91667|MV|12.0|Maalhosmadulu Atholhu Uthuruburi|
+5.59997|168.11773|MH|12.0|Namdrik Atoll|
+5.59200|153.56100|FM|12.0|Ettal Atoll|
+5.52400|153.74500|FM|12.0|Lukunor Atoll|
+5.38333|73.48333|MV|12.0|Faadhippolhu Atholhu|
+5.33400|153.73750|FM|12.0|Satowan Municipality - Satowan Atoll East Side|
+5.33333|73.00000|MV|12.0|Fasdhoo Dheythere Atholhu|
+4.96667|73.46667|MV|12.0|Kaashidhoo Atholhu|
+4.88624|72.90062|MV|12.0|Goidhoo Atholhu|
+4.75000|73.43333|MV|12.0|Gaafaru Atholhu|
+4.68884|-160.38546|KI|12.0|Teraina Island|
+4.63298|168.71927|MH|12.0|Ebon Atoll|
+4.29597|72.97526|MV|12.0|Rasdhoo Atholhu|
+3.88333|72.83333|MV|12.0|Ari Atoll|
+3.87727|-159.33746|KI|12.0|Tabuaeran Island|
+3.84100|154.93100|FM|12.0|Nukuoro Atoll|
+3.48333|73.48333|MV|12.0|Felidhu Atholhu|
+3.38851|173.00016|KI|12.0|Makin Atoll|
+3.25432|73.43039|MV|12.0|Vattaru Atholhu|
+3.23333|72.93333|MV|12.0|Nilandhe Atholhu Uthuruburi|
+3.16486|172.79194|KI|12.0|Butaritari Atoll|
+3.00000|73.50000|MV|12.0|Mulaku Atholhu|
+2.91300|131.77200|PW|12.0|Helen Reef|
+2.86667|72.95000|MV|12.0|Nilandhe Atholhu Dhekunuburi|
+2.38437|73.10852|MV|12.0|Kolhumadulu Atoll|
+2.01129|173.27431|KI|12.0|Marakei Atoll|
+1.94000|-157.47400|KI|12.0|Kiritimati Island|
+1.93333|73.41667|MV|12.0|Hadhdhunmathi Atholhu|
+1.85293|172.94369|KI|12.0|Abaiang Atoll|
+1.41900|172.98500|KI|12.0|Tarawa Island|
+1.12240|97.18440|ID|12.0|Merapi|
+1.06700|154.76100|FM|12.0|Kapingamarangi Atoll|
+0.50536|73.30147|MV|12.0|Huvadhu Atoll|
+0.39980|173.86414|KI|12.0|Abemama Island|
+0.26522|173.38881|KI|12.0|Kuria Island|
+0.16428|173.61025|KI|12.0|Aranuka Island|
+-0.63882|73.16208|MV|12.0|Addu Atoll|
+-0.65500|174.31839|KI|12.0|Nonouti|
+-1.12448|144.49223|PG|12.0|Heina Atoll|
+-1.27225|144.26491|PG|12.0|Ninigo Atoll|
+-1.32957|175.98072|KI|12.0|Beru Island|
+-1.36406|176.46120|KI|12.0|Nikunau Island|
+-1.40707|174.86027|KI|12.0|Tabiteuea|
+-1.64691|144.01690|PG|12.0|Awin Atoll|
+-1.87879|175.55785|KI|12.0|Onotoa|
+-2.50126|175.98690|KI|12.0|Tamana Island|
+-2.63939|176.82598|KI|12.0|Arorae|
+-2.81000|-171.67700|KI|12.0|Kanton Island|
+-3.12760|-171.08583|KI|12.0|Enderbury Island|
+-3.58350|-171.51619|KI|12.0|Birnie Island|
+-3.59562|-174.12292|KI|12.0|McKean Island|
+-3.71667|-170.71667|KI|12.0|Rawaki Island temp LatLon|
+-3.86417|-33.80596|BR|12.0|Atol das Rocas|
+-4.01873|-154.92954|KI|12.0|Malden Island|
+-4.45569|-171.24295|KI|12.0|Manra Island|
+-4.51192|-172.17927|KI|12.0|Orona Island|
+-4.53119|159.42934|PG|12.0|Nukumanu Atoll|
+-4.67327|-174.52486|KI|12.0|Nikumaroro Island|
+-4.75368|155.38410|PG|12.0|Kilinailau Atoll|
+-5.32889|72.24461|IO|12.0|Salomon Islands|
+-5.33249|71.85020|IO|12.0|Peros Banhos|
+-5.36446|159.37042|SB|12.0|Ontong Java Atoll|
+-5.65579|176.09076|TV|12.0|Nanumea Island|
+-6.17651|159.37223|SB|12.0|Roncador Reef|
+-7.23264|177.15334|TV|12.0|Nui Island|
+-7.31264|72.45161|IO|12.0|Diego Garcia|
+-7.47418|178.67413|TV|12.0|Vaitupu Island|
+-7.99471|178.37352|TV|12.0|Nukufetau|
+-8.50485|179.12266|TV|12.0|Funafuti|
+-9.00833|-157.95833|CK|12.0|Penrhyn|
+-9.28393|153.66982|PG|12.0|Laughlan Atoll|
+-9.33333|50.91667|SC|12.0|Atoll de Providence|
+-9.36357|151.91720|PG|12.0|Egum Atoll|
+-9.38166|179.83864|TV|12.0|Nukulaelae Island|
+-9.95854|-150.20855|KI|12.0|Caroline Island|
+-10.03510|-161.09095|CK|12.0|Rakahanga|
+-10.06318|-152.31068|KI|12.0|Vostok Island|
+-10.42500|-161.00417|CK|12.0|Manihiki|
+-10.74865|152.42927|PG|12.0|Deboyne Atoll|
+-10.88400|-165.85297|CK|12.0|Pukapuka Atoll|
+-11.05600|-171.08100|AS|12.0|Swains Island|
+-11.42863|-151.81973|KI|12.0|Flint Island|
+-12.21667|160.06667|SB|12.0|North Reef|
+-12.88333|160.50000|SB|12.0|South Reef|
+-13.25000|-163.08333|CK|12.0|Suwarrow Atoll|
+-14.40592|-145.95208|PF|12.0|Manihi Atoll|
+-14.45175|-144.96693|PF|12.0|Takaroa Atoll|
+-14.48060|-146.30279|PF|12.0|Ahé Atoll|
+-14.81667|-138.80000|PF|12.0|Atoll Pukapuka|
+-14.88370|-148.67166|PF|12.0|Mataiva|
+-15.00448|-148.17376|PF|12.0|Tikehau|
+-15.11648|-147.65115|PF|12.0|Rangiroa|
+-15.30000|-146.73333|PF|12.0|Arutua|
+-15.44139|-146.33267|PF|12.0|Apataki|
+-15.53333|-145.53333|PF|12.0|Aratika|
+-15.74434|-144.63324|PF|12.0|Taiaro|
+-15.74795|-146.69381|PF|12.0|Kaukura|
+-15.79926|-142.19886|PF|12.0|Takume|
+-15.81354|-154.52331|PF|12.0|Motu One|
+-15.82479|-140.86206|PF|12.0|Fangatau Atoll|
+-15.88225|-145.15408|PF|12.0|Kauehi|
+-15.90071|-146.03293|PF|12.0|Toau|
+-15.98333|-140.13333|PF|12.0|Fakahina Atoll|
+-16.17667|-144.89673|PF|12.0|Raraka|
+-16.25764|-151.81804|PF|12.0|Tupai|
+-16.29510|-145.61966|PF|12.0|Fakarava|
+-16.35243|-143.12868|PF|12.0|Taenga|
+-16.42763|-144.35414|PF|12.0|Katiu|
+-16.50000|-154.66667|PF|12.0|Atoll Manuae|
+-16.59836|-143.72349|PF|12.0|Makemo|
+-16.65194|-144.21442|PF|12.0|Tuanake|
+-16.70000|-142.83333|PF|12.0|Atoll Nihiru|
+-16.74879|-145.24158|PF|12.0|Faaite|
+-16.82067|-144.28104|PF|12.0|Tepoto|
+-16.83333|-141.91667|PF|12.0|Atoll Tehuata|
+-16.86619|-144.76985|PF|12.0|Tahanea|
+-17.00000|-143.16667|PF|12.0|Atoll Marutea|
+-17.00584|-149.56121|PF|12.0|Tetiaroa|
+-17.10000|119.60000|AU|12.0|Mermaid Reef|
+-17.10000|-144.36667|PF|12.0|Motutunga|
+-17.31286|-142.57301|PF|12.0|Tekotota|
+-17.34146|-138.40164|PF|12.0|Tatakoto Atoll|
+-17.36667|119.33333|AU|12.0|Clarke Reef|
+-17.36667|-141.50000|PF|12.0|Atoll Tauere|
+-17.41109|-145.49414|PF|12.0|Anaa|
+-17.46667|-143.45000|PF|12.0|Haraiki|
+-17.61694|118.96690|AU|12.0|Imperieuse Reef|
+-17.80000|-140.76667|PF|12.0|Atoll Amanu|
+-17.86667|-143.08333|PF|12.0|Atoll Reitoru|
+-18.05401|-142.27339|PF|12.0|Marokau|
+-18.05833|-163.15972|CK|12.0|Palmerston Atoll|
+-18.21270|-140.89920|PF|12.0|Hao|
+-18.23040|-142.14860|PF|12.0|Ravahere|
+-18.31248|-137.02183|PF|12.0|Atoll Pukarua|
+-18.51667|-136.38333|PF|12.0|Atoll Reao|
+-18.77355|-138.82324|PF|12.0|Vahitahi Atoll|
+-18.78333|-141.80000|PF|12.0|Atoll Nengo-Nengo|
+-19.15000|-140.71667|PF|12.0|Atoll Paraoa|
+-19.20000|-141.26667|PF|12.0|Atoll Manuhangi|
+-19.34937|-139.22167|PF|12.0|Atoll Vairaatea|
+-19.39489|-138.67497|PF|12.0|Pinaki|
+-19.63712|-140.41113|PF|12.0|Ahunui|
+-19.86708|-144.96108|PF|12.0|Hereheretue|
+-20.33333|166.16667|NC|12.0|Atoll Beautemps-Beaupré|
+-20.43568|-143.53627|PF|12.0|Anuanuraro|
+-20.58333|166.41667|NC|12.0|Ouvéa Atoll|
+-20.61451|-143.28650|PF|12.0|Anuanurunga|
+-20.69996|-143.05422|PF|12.0|Nukutepipi|
+-20.78333|-139.15000|PF|12.0|Atoll Vanavana|
+-21.30000|-136.75000|PF|12.0|Atoll Tenararo|
+-21.46667|-136.40000|PF|12.0|Atoll Maturei-Vavao|
+-21.47767|39.68021|TF|12.0|Bassas da India|
+-21.50000|-135.56667|PF|12.0|Atoll Marutea|
+-21.68333|-140.66667|PF|12.0|Atoll Tematagi|
+-21.80000|-154.68333|PF|12.0|Atoll Maria|
+-21.83281|-138.89049|PF|12.0|Moruroa|
+-22.00000|-136.16667|PF|12.0|Atoll Maria|
+-22.23333|-138.75000|PF|12.0|Atoll Fangataufa|
+-23.16667|-137.11667|PF|12.0|Atoll Morane|
+-23.92896|-130.74442|PN|12.0|Oeno Atoll|
+-24.67406|-124.77733|PN|12.0|Ducie Atoll|

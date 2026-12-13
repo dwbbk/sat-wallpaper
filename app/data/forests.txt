@@ -1,0 +1,492 @@
+1.22214|24.84506|CD|12|Congo Basin||Kotlina Konga
+49.28826|20.47251|SK|26|Tatra foothills||Podhale i Tatry
+-7.92086|-64.36918|BR|18|Amazon Rainforest||Puszcza Amazońska
+57.95117|90.38228|RU|12|Siberian taiga||Tajga syberyjska
+37.08098|138.99377|JP|18|Japanese forest||Lasy Japonii
+2.46127|16.21473|CF|18|Congo Basin||Kotlina Konga
+-42.22724|145.71448|AU|18|Tasmanian forest||Lasy Tasmanii
+-3.30092|-62.38238|BR|26|Amazon Rainforest||Puszcza Amazońska
+57.13435|25.44308|LV|12|Baltic forest||Lasy nadbałtyckie
+49.01229|19.86154|SK|18|Tatra foothills||Podhale i Tatry
+61.20350|56.80882|RU|12|Ural forest||Lasy Uralu
+-5.87365|144.79375|PG|18|Papuan rainforest||Las deszczowy Nowej Gwinei
+61.98295|57.93375|RU|12|Ural forest||Lasy Uralu
+3.70365|-55.23878|SR|26|Guiana Shield||Wyżyna Gujańska
+-6.37612|-58.20350|BR|12|Amazon Rainforest||Puszcza Amazońska
+62.83057|15.91918|SE|18|Scandinavian forest||Las skandynawski
+55.11626|-96.85343|CA|18|Boreal forest||Las borealny
+-42.24966|171.81396|NZ|26|New Zealand forest||Lasy Nowej Zelandii
+1.22748|18.86089|CD|12|Congo Basin||Kotlina Konga
+37.90390|-81.85319|US|12|Appalachian forest||Lasy Appalachów
+57.85603|59.57059|RU|12|Ural forest||Lasy Uralu
+2.37348|114.20413|MY|12|Borneo rainforest||Las deszczowy Borneo
+-4.82060|-55.29462|BR|18|Amazon Rainforest||Puszcza Amazońska
+45.84475|-122.47531|US|12|Pacific Northwest||Północno-zachodnie wybrzeże Pacyfiku
+0.59363|113.81030|ID|18|Borneo rainforest||Las deszczowy Borneo
+2.22661|26.81003|CD|18|Congo Basin||Kotlina Konga
+-4.67498|141.04245|PG|12|Papuan rainforest||Las deszczowy Nowej Gwinei
+37.25522|-82.83024|US|12|Appalachian forest||Lasy Appalachów
+37.25112|-78.98174|US|26|Appalachian forest||Lasy Appalachów
+63.85359|25.99864|FI|18|Scandinavian forest||Las skandynawski
+-10.67140|-63.25351|BR|26|Amazon Rainforest||Puszcza Amazońska
+43.80632|-122.77446|US|26|Cascadia||Góry Kaskadowe
+3.44957|-53.16115|FR|26|Guiana Shield||Wyżyna Gujańska
+-2.63727|21.34847|CD|26|Congo Basin||Kotlina Konga
+49.00617|22.41214|SK|26|Bieszczady||Bieszczady
+36.45325|-81.80661|US|12|Appalachian forest||Lasy Appalachów
+62.02363|102.83233|RU|26|Siberian taiga||Tajga syberyjska
+-42.33580|146.35205|AU|12|Tasmanian forest||Lasy Tasmanii
+-41.49657|146.63705|AU|26|Tasmanian forest||Lasy Tasmanii
+-9.69731|-59.59117|BR|18|Amazon Rainforest||Puszcza Amazońska
+50.46130|-79.27040|CA|12|Boreal forest||Las borealny
+-5.80594|-62.87098|BR|12|Amazon Rainforest||Puszcza Amazońska
+3.12104|114.76773|MY|12|Borneo rainforest||Las deszczowy Borneo
+-4.79680|-58.50568|BR|12|Amazon Rainforest||Puszcza Amazońska
+0.72981|102.38467|ID|26|Sumatra rainforest||Las deszczowy Sumatry
+49.50498|19.29254|SK|12|Tatra foothills||Podhale i Tatry
+58.35010|57.13493|RU|26|Ural forest||Lasy Uralu
+-2.78037|102.55790|ID|12|Sumatra rainforest||Las deszczowy Sumatry
+-5.35096|140.55095|ID|12|Papuan rainforest||Las deszczowy Nowej Gwinei
+60.59224|58.47105|RU|12|Ural forest||Lasy Uralu
+64.52787|15.87905|SE|26|Scandinavian forest||Las skandynawski
+-10.92105|-63.72021|BR|12|Amazon Rainforest||Puszcza Amazońska
+36.93943|-80.61470|US|18|Appalachian forest||Lasy Appalachów
+48.98049|23.09820|UA|12|Carpathians||Karpaty
+49.27663|19.07361|SK|18|Tatra foothills||Podhale i Tatry
+-8.61393|-58.28606|BR|12|Amazon Rainforest||Puszcza Amazońska
+-24.62781|-48.32134|BR|18|Atlantic Forest||Las atlantycki
+38.03579|-82.94045|US|26|Appalachian forest||Lasy Appalachów
+63.70922|106.14770|RU|18|Siberian taiga||Tajga syberyjska
+36.47704|-81.43408|US|26|Appalachian forest||Lasy Appalachów
+56.15910|57.32023|RU|26|Ural forest||Lasy Uralu
+37.16225|-79.21750|US|18|Appalachian forest||Lasy Appalachów
+46.27844|-122.93938|US|18|Pacific Northwest||Północno-zachodnie wybrzeże Pacyfiku
+-2.18542|101.49161|ID|12|Sumatra rainforest||Las deszczowy Sumatry
+-1.98716|101.68962|ID|12|Sumatra rainforest||Las deszczowy Sumatry
+-43.15603|170.30949|NZ|18|New Zealand forest||Lasy Nowej Zelandii
+49.37796|22.19720|PL|26|Bieszczady||Bieszczady
+-41.20598|145.93287|AU|12|Tasmanian forest||Lasy Tasmanii
+49.07916|22.62712|PL|18|Bieszczady||Bieszczady
+-3.38136|142.00848|PG|18|Papuan rainforest||Las deszczowy Nowej Gwinei
+-3.85584|142.17780|PG|26|Papuan rainforest||Las deszczowy Nowej Gwinei
+2.11440|22.71240|CD|26|Congo Basin||Kotlina Konga
+-6.27539|-58.64103|BR|26|Amazon Rainforest||Puszcza Amazońska
+58.20621|26.54603|EE|12|Baltic forest||Lasy nadbałtyckie
+-42.38470|146.48756|AU|26|Tasmanian forest||Lasy Tasmanii
+-5.07489|-64.29767|BR|12|Amazon Rainforest||Puszcza Amazońska
+2.40118|24.84407|CD|26|Congo Basin||Kotlina Konga
+-2.03327|102.65566|ID|26|Sumatra rainforest||Las deszczowy Sumatry
+37.06257|-83.86662|US|26|Appalachian forest||Lasy Appalachów
+60.08407|17.55249|SE|26|Scandinavian forest||Las skandynawski
+64.55549|21.17044|SE|18|Scandinavian forest||Las skandynawski
+36.55032|-81.62634|US|26|Appalachian forest||Lasy Appalachów
+-2.18167|103.58817|ID|26|Sumatra rainforest||Las deszczowy Sumatry
+49.13241|22.01854|SK|18|Bieszczady||Bieszczady
+0.03958|114.02332|ID|26|Borneo rainforest||Las deszczowy Borneo
+-42.07393|146.04180|AU|12|Tasmanian forest||Lasy Tasmanii
+4.72851|-57.46162|SR|18|Guiana Shield||Wyżyna Gujańska
+4.40774|-58.69797|GY|12|Guiana Shield||Wyżyna Gujańska
+49.58212|20.75313|PL|26|Tatra foothills||Podhale i Tatry
+36.83407|139.78025|JP|18|Japanese forest||Lasy Japonii
+1.74319|21.00584|CD|18|Congo Basin||Kotlina Konga
+-41.12111|146.98051|AU|12|Tasmanian forest||Lasy Tasmanii
+49.28537|22.14175|PL|26|Bieszczady||Bieszczady
+-2.91841|103.72121|ID|12|Sumatra rainforest||Las deszczowy Sumatry
+-1.56105|103.80989|ID|12|Sumatra rainforest||Las deszczowy Sumatry
+35.97089|137.54305|JP|12|Japanese forest||Lasy Japonii
+-7.52359|-62.07428|BR|12|Amazon Rainforest||Puszcza Amazońska
+-1.95065|101.54615|ID|26|Sumatra rainforest||Las deszczowy Sumatry
+47.44792|24.37914|RO|18|Carpathians||Karpaty
+60.42331|22.67161|FI|12|Scandinavian forest||Las skandynawski
+44.02980|-122.49221|US|26|Cascadia||Góry Kaskadowe
+47.33946|-123.39284|US|26|Pacific Northwest||Północno-zachodnie wybrzeże Pacyfiku
+62.29345|102.28895|RU|18|Siberian taiga||Tajga syberyjska
+59.22131|-109.48455|CA|12|Boreal forest||Las borealny
+2.99615|19.82685|CD|26|Congo Basin||Kotlina Konga
+62.02689|21.99312|FI|26|Scandinavian forest||Las skandynawski
+57.50823|59.73418|RU|18|Ural forest||Lasy Uralu
+1.50813|113.79402|MY|18|Borneo rainforest||Las deszczowy Borneo
+2.34564|20.34574|CD|18|Congo Basin||Kotlina Konga
+50.67911|-92.21507|CA|12|Boreal forest||Las borealny
+58.89319|56.91026|RU|12|Ural forest||Lasy Uralu
+56.88136|59.20067|RU|12|Ural forest||Lasy Uralu
+44.92495|-122.42792|US|26|Cascadia||Góry Kaskadowe
+5.49330|-56.07465|SR|12|Guiana Shield||Wyżyna Gujańska
+49.26029|22.34224|PL|18|Bieszczady||Bieszczady
+-4.27480|-56.13684|BR|26|Amazon Rainforest||Puszcza Amazońska
+1.11088|20.22201|CD|12|Congo Basin||Kotlina Konga
+54.41920|-93.87201|CA|12|Boreal forest||Las borealny
+-11.48621|-62.92573|BR|18|Amazon Rainforest||Puszcza Amazońska
+60.17475|92.59820|RU|12|Siberian taiga||Tajga syberyjska
+35.99180|139.26704|JP|26|Japanese forest||Lasy Japonii
+57.61047|108.12474|RU|26|Siberian taiga||Tajga syberyjska
+36.59837|-82.09428|US|12|Appalachian forest||Lasy Appalachów
+2.62574|113.33513|MY|26|Borneo rainforest||Las deszczowy Borneo
+-42.08382|172.27824|NZ|18|New Zealand forest||Lasy Nowej Zelandii
+49.63998|19.48361|PL|18|Tatra foothills||Podhale i Tatry
+-24.04680|-47.24219|BR|12|Atlantic Forest||Las atlantycki
+59.30366|-109.42993|CA|18|Boreal forest||Las borealny
+50.48942|6.10513|BE|26|Ardennes||Ardeny
+-1.52284|-68.63994|BR|26|Amazon Rainforest||Puszcza Amazońska
+36.81653|138.07887|JP|26|Japanese forest||Lasy Japonii
+-24.36562|-48.04130|BR|18|Atlantic Forest||Las atlantycki
+0.96307|114.80260|ID|26|Borneo rainforest||Las deszczowy Borneo
+1.44895|113.85632|MY|26|Borneo rainforest||Las deszczowy Borneo
+-41.28991|146.75736|AU|26|Tasmanian forest||Lasy Tasmanii
+49.37317|20.38751|SK|26|Tatra foothills||Podhale i Tatry
+-0.28194|-55.26710|BR|18|Amazon Rainforest||Puszcza Amazońska
+4.00056|-53.21823|FR|18|Guiana Shield||Wyżyna Gujańska
+58.33608|59.92390|RU|12|Ural forest||Lasy Uralu
+-6.87674|-63.66521|BR|26|Amazon Rainforest||Puszcza Amazońska
+3.11441|-53.63271|FR|12|Guiana Shield||Wyżyna Gujańska
+5.05966|-55.13230|SR|18|Guiana Shield||Wyżyna Gujańska
+53.57328|-96.31650|CA|12|Boreal forest||Las borealny
+49.32661|19.62054|SK|26|Tatra foothills||Podhale i Tatry
+49.48802|20.88206|PL|12|Tatra foothills||Podhale i Tatry
+4.60196|-54.75724|SR|12|Guiana Shield||Wyżyna Gujańska
+35.97069|138.82424|JP|18|Japanese forest||Lasy Japonii
+4.24671|-57.12331|SR|18|Guiana Shield||Wyżyna Gujańska
+0.59195|114.10718|ID|26|Borneo rainforest||Las deszczowy Borneo
+-7.87999|-67.63759|BR|18|Amazon Rainforest||Puszcza Amazońska
+57.85520|57.49372|RU|26|Ural forest||Lasy Uralu
+62.43382|23.77570|FI|26|Scandinavian forest||Las skandynawski
+46.74307|-123.68652|US|18|Pacific Northwest||Północno-zachodnie wybrzeże Pacyfiku
+36.19548|-79.88804|US|12|Appalachian forest||Lasy Appalachów
+0.12538|102.14339|ID|26|Sumatra rainforest||Las deszczowy Sumatry
+55.82538|-117.07311|CA|18|Boreal forest||Las borealny
+50.05500|5.11032|BE|12|Ardennes||Ardeny
+59.27569|58.77619|RU|18|Ural forest||Lasy Uralu
+-24.83724|-48.48971|BR|18|Atlantic Forest||Las atlantycki
+49.72143|20.23411|PL|18|Tatra foothills||Podhale i Tatry
+49.13256|22.38595|PL|18|Bieszczady||Bieszczady
+49.66710|20.72970|PL|12|Tatra foothills||Podhale i Tatry
+3.22162|115.45801|MY|26|Borneo rainforest||Las deszczowy Borneo
+-2.21053|22.86603|CD|12|Congo Basin||Kotlina Konga
+62.25386|73.12359|RU|26|Siberian taiga||Tajga syberyjska
+62.05664|108.65208|RU|12|Siberian taiga||Tajga syberyjska
+58.85688|24.75998|EE|18|Baltic forest||Lasy nadbałtyckie
+56.07048|27.36747|LV|18|Baltic forest||Lasy nadbałtyckie
+56.63402|26.19143|LV|26|Baltic forest||Lasy nadbałtyckie
+44.26028|-123.99086|US|12|Pacific Northwest||Północno-zachodnie wybrzeże Pacyfiku
+49.27884|22.57649|PL|18|Bieszczady||Bieszczady
+63.82808|25.94126|FI|18|Scandinavian forest||Las skandynawski
+-2.92574|101.82356|ID|26|Sumatra rainforest||Las deszczowy Sumatry
+52.48090|24.07435|BY|18|Bialowieza Forest||Puszcza Białowieska
+4.69145|-56.56542|SR|18|Guiana Shield||Wyżyna Gujańska
+63.40787|25.60564|FI|26|Scandinavian forest||Las skandynawski
+38.50071|-83.41790|US|12|Appalachian forest||Lasy Appalachów
+-4.51169|138.12452|ID|26|Papuan rainforest||Las deszczowy Nowej Gwinei
+45.29036|-123.43910|US|18|Pacific Northwest||Północno-zachodnie wybrzeże Pacyfiku
+49.24344|22.66023|PL|12|Bieszczady||Bieszczady
+56.75147|25.93683|LV|12|Baltic forest||Lasy nadbałtyckie
+-5.77470|-63.14005|BR|18|Amazon Rainforest||Puszcza Amazońska
+57.32860|92.81749|RU|18|Siberian taiga||Tajga syberyjska
+65.66674|25.86523|FI|18|Scandinavian forest||Las skandynawski
+48.98624|24.54787|UA|12|Carpathians||Karpaty
+57.00441|21.65905|LV|26|Baltic forest||Lasy nadbałtyckie
+55.73277|-111.46887|CA|18|Boreal forest||Las borealny
+0.27657|16.90315|CG|26|Congo Basin||Kotlina Konga
+-42.15548|171.73988|NZ|18|New Zealand forest||Lasy Nowej Zelandii
+62.40933|17.07960|SE|12|Scandinavian forest||Las skandynawski
+58.13878|79.07842|RU|26|Siberian taiga||Tajga syberyjska
+60.45718|23.71434|FI|12|Scandinavian forest||Las skandynawski
+1.38299|21.78683|CD|18|Congo Basin||Kotlina Konga
+61.44686|82.59965|RU|26|Siberian taiga||Tajga syberyjska
+-7.77526|-58.82467|BR|12|Amazon Rainforest||Puszcza Amazońska
+-8.82754|-62.39807|BR|18|Amazon Rainforest||Puszcza Amazońska
+51.11810|-84.11957|CA|26|Boreal forest||Las borealny
+-2.70040|-62.50340|BR|18|Amazon Rainforest||Puszcza Amazońska
+-41.85283|145.86129|AU|12|Tasmanian forest||Lasy Tasmanii
+-1.61035|101.64618|ID|26|Sumatra rainforest||Las deszczowy Sumatry
+-5.93432|-60.97800|BR|26|Amazon Rainforest||Puszcza Amazońska
+36.10187|137.68699|JP|12|Japanese forest||Lasy Japonii
+-1.21156|101.92562|ID|26|Sumatra rainforest||Las deszczowy Sumatry
+-7.66496|-59.59842|BR|12|Amazon Rainforest||Puszcza Amazońska
+2.93691|114.26149|MY|26|Borneo rainforest||Las deszczowy Borneo
+61.84117|78.25453|RU|18|Siberian taiga||Tajga syberyjska
+49.36543|19.81798|PL|18|Tatra foothills||Podhale i Tatry
+45.03704|-122.33232|US|12|Cascadia||Góry Kaskadowe
+49.53472|19.39413|SK|26|Tatra foothills||Podhale i Tatry
+55.47623|-106.09662|CA|18|Boreal forest||Las borealny
+47.15553|-123.12343|US|26|Pacific Northwest||Północno-zachodnie wybrzeże Pacyfiku
+58.14205|77.31171|RU|18|Siberian taiga||Tajga syberyjska
+49.31542|22.50936|PL|26|Bieszczady||Bieszczady
+64.90018|25.74585|FI|26|Scandinavian forest||Las skandynawski
+-2.76593|102.94937|ID|12|Sumatra rainforest||Las deszczowy Sumatry
+36.82402|138.11755|JP|18|Japanese forest||Lasy Japonii
+37.27710|-79.74435|US|26|Appalachian forest||Lasy Appalachów
+36.53347|139.34899|JP|26|Japanese forest||Lasy Japonii
+58.66186|106.59337|RU|18|Siberian taiga||Tajga syberyjska
+-5.27814|138.27456|ID|12|Papuan rainforest||Las deszczowy Nowej Gwinei
+5.14783|-57.80650|GY|18|Guiana Shield||Wyżyna Gujańska
+-4.37029|141.98228|PG|18|Papuan rainforest||Las deszczowy Nowej Gwinei
+46.65383|-122.55508|US|18|Pacific Northwest||Północno-zachodnie wybrzeże Pacyfiku
+49.09784|22.08324|SK|18|Bieszczady||Bieszczady
+1.72856|115.50293|ID|18|Borneo rainforest||Las deszczowy Borneo
+49.04964|22.15709|SK|12|Bieszczady||Bieszczady
+60.16734|109.64073|RU|26|Siberian taiga||Tajga syberyjska
+49.21930|22.90300|UA|26|Bieszczady||Bieszczady
+0.37219|102.17879|ID|12|Sumatra rainforest||Las deszczowy Sumatry
+43.50780|-122.74956|US|12|Cascadia||Góry Kaskadowe
+-1.12915|101.64336|ID|18|Sumatra rainforest||Las deszczowy Sumatry
+49.75332|20.01297|PL|26|Tatra foothills||Podhale i Tatry
+49.50337|19.41348|SK|26|Tatra foothills||Podhale i Tatry
+36.06908|138.79910|JP|12|Japanese forest||Lasy Japonii
+49.27995|22.40071|PL|12|Bieszczady||Bieszczady
+2.03334|115.94015|ID|12|Borneo rainforest||Las deszczowy Borneo
+-0.03447|-55.03516|BR|12|Amazon Rainforest||Puszcza Amazońska
+2.97052|116.34838|ID|12|Borneo rainforest||Las deszczowy Borneo
+4.95050|-56.54472|SR|18|Guiana Shield||Wyżyna Gujańska
+49.16091|22.17987|SK|12|Bieszczady||Bieszczady
+0.50664|24.29466|CD|18|Congo Basin||Kotlina Konga
+61.00231|57.77280|RU|18|Ural forest||Lasy Uralu
+49.32844|22.76686|UA|26|Bieszczady||Bieszczady
+57.07156|22.28411|LV|12|Baltic forest||Lasy nadbałtyckie
+2.77609|16.46436|CG|18|Congo Basin||Kotlina Konga
+-1.38780|101.11902|ID|12|Sumatra rainforest||Las deszczowy Sumatry
+0.94159|27.76592|CD|12|Congo Basin||Kotlina Konga
+60.24595|108.88516|RU|26|Siberian taiga||Tajga syberyjska
+62.52422|25.34328|FI|26|Scandinavian forest||Las skandynawski
+62.97313|16.02947|SE|12|Scandinavian forest||Las skandynawski
+58.25369|104.28342|RU|26|Siberian taiga||Tajga syberyjska
+57.05509|58.89987|RU|26|Ural forest||Lasy Uralu
+-0.10618|103.29706|ID|26|Sumatra rainforest||Las deszczowy Sumatry
+-42.47126|146.34052|AU|26|Tasmanian forest||Lasy Tasmanii
+49.12142|20.59352|SK|12|Tatra foothills||Podhale i Tatry
+5.31442|-53.40333|FR|18|Guiana Shield||Wyżyna Gujańska
+-7.43821|-65.66440|BR|26|Amazon Rainforest||Puszcza Amazońska
+36.11433|137.66971|JP|12|Japanese forest||Lasy Japonii
+48.03164|24.11034|UA|12|Carpathians||Karpaty
+60.99407|104.17262|RU|18|Siberian taiga||Tajga syberyjska
+-5.10580|140.75044|ID|18|Papuan rainforest||Las deszczowy Nowej Gwinei
+-1.77613|27.00832|CD|18|Congo Basin||Kotlina Konga
+3.85712|-57.41334|SR|18|Guiana Shield||Wyżyna Gujańska
+49.61664|20.71010|PL|26|Tatra foothills||Podhale i Tatry
+47.93884|8.27906|DE|12|Black Forest||Lasy Bawarii i Schwarzwaldu
+56.11549|57.29462|RU|18|Ural forest||Lasy Uralu
+-3.27808|138.50775|ID|26|Papuan rainforest||Las deszczowy Nowej Gwinei
+49.30661|22.15834|PL|18|Bieszczady||Bieszczady
+-5.84180|-58.32234|BR|18|Amazon Rainforest||Puszcza Amazońska
+57.33480|-115.09759|CA|18|Boreal forest||Las borealny
+57.15041|-112.27069|CA|12|Boreal forest||Las borealny
+-4.42363|142.34839|PG|12|Papuan rainforest||Las deszczowy Nowej Gwinei
+60.30540|90.21533|RU|26|Siberian taiga||Tajga syberyjska
+-1.14962|103.65912|ID|26|Sumatra rainforest||Las deszczowy Sumatry
+-42.13209|146.11353|AU|18|Tasmanian forest||Lasy Tasmanii
+59.74254|82.83675|RU|12|Siberian taiga||Tajga syberyjska
+56.30251|27.90159|LV|18|Baltic forest||Lasy nadbałtyckie
+58.40924|23.79489|EE|18|Baltic forest||Lasy nadbałtyckie
+35.57167|-82.30251|US|12|Appalachian forest||Lasy Appalachów
+49.31587|22.98195|UA|18|Bieszczady||Bieszczady
+2.23792|113.32081|MY|26|Borneo rainforest||Las deszczowy Borneo
+49.20017|22.35256|PL|12|Bieszczady||Bieszczady
+59.42018|95.44710|RU|12|Siberian taiga||Tajga syberyjska
+58.39539|103.68985|RU|18|Siberian taiga||Tajga syberyjska
+56.68169|25.03768|LV|12|Baltic forest||Lasy nadbałtyckie
+2.93430|114.76209|MY|18|Borneo rainforest||Las deszczowy Borneo
+57.09498|56.31368|RU|26|Ural forest||Lasy Uralu
+-4.24010|-56.34592|BR|18|Amazon Rainforest||Puszcza Amazońska
+-5.05693|138.29623|ID|18|Papuan rainforest||Las deszczowy Nowej Gwinei
+62.81010|22.67285|FI|12|Scandinavian forest||Las skandynawski
+58.25080|99.50285|RU|26|Siberian taiga||Tajga syberyjska
+42.99721|-122.52594|US|12|Cascadia||Góry Kaskadowe
+48.89504|22.19883|SK|18|Carpathians||Karpaty
+62.88679|84.70740|RU|18|Siberian taiga||Tajga syberyjska
+-2.70887|102.14888|ID|12|Sumatra rainforest||Las deszczowy Sumatry
+49.67936|19.77727|PL|12|Tatra foothills||Podhale i Tatry
+48.76317|-122.00591|US|12|Pacific Northwest||Północno-zachodnie wybrzeże Pacyfiku
+46.39278|-123.56704|US|18|Pacific Northwest||Północno-zachodnie wybrzeże Pacyfiku
+38.75974|-78.48866|US|18|Appalachian forest||Lasy Appalachów
+-5.28607|143.54125|PG|26|Papuan rainforest||Las deszczowy Nowej Gwinei
+0.81711|16.25511|CG|18|Congo Basin||Kotlina Konga
+59.73821|58.62754|RU|18|Ural forest||Lasy Uralu
+3.19977|116.22395|ID|12|Borneo rainforest||Las deszczowy Borneo
+-3.76518|141.18724|PG|26|Papuan rainforest||Las deszczowy Nowej Gwinei
+51.62861|-74.29707|CA|18|Boreal forest||Las borealny
+65.62363|20.28031|SE|12|Scandinavian forest||Las skandynawski
+4.87316|-56.16307|SR|12|Guiana Shield||Wyżyna Gujańska
+62.72842|104.43871|RU|26|Siberian taiga||Tajga syberyjska
+-1.62962|16.82531|CD|26|Congo Basin||Kotlina Konga
+3.07927|116.97329|ID|12|Borneo rainforest||Las deszczowy Borneo
+-7.50715|-59.01936|BR|18|Amazon Rainforest||Puszcza Amazońska
+-5.23549|139.20120|ID|12|Papuan rainforest||Las deszczowy Nowej Gwinei
+35.89293|139.13161|JP|18|Japanese forest||Lasy Japonii
+48.57989|8.15536|DE|26|Black Forest||Lasy Bawarii i Schwarzwaldu
+37.19079|138.51689|JP|18|Japanese forest||Lasy Japonii
+49.02907|22.40684|SK|26|Bieszczady||Bieszczady
+-4.28852|-69.54876|BR|26|Amazon Rainforest||Puszcza Amazońska
+-2.96436|-68.90442|BR|18|Amazon Rainforest||Puszcza Amazońska
+62.54353|97.87032|RU|26|Siberian taiga||Tajga syberyjska
+58.48744|57.93702|RU|26|Ural forest||Lasy Uralu
+48.43449|22.94164|UA|12|Carpathians||Karpaty
+-1.23939|23.15760|CD|12|Congo Basin||Kotlina Konga
+2.30997|116.62289|ID|18|Borneo rainforest||Las deszczowy Borneo
+-0.80180|101.55083|ID|26|Sumatra rainforest||Las deszczowy Sumatry
+58.74338|72.10750|RU|18|Siberian taiga||Tajga syberyjska
+61.58530|102.59928|RU|12|Siberian taiga||Tajga syberyjska
+-2.78952|17.68417|CD|12|Congo Basin||Kotlina Konga
+54.32526|-94.25645|CA|18|Boreal forest||Las borealny
+38.57891|-78.39200|US|18|Appalachian forest||Lasy Appalachów
+57.29042|107.45658|RU|12|Siberian taiga||Tajga syberyjska
+1.74038|115.79334|ID|12|Borneo rainforest||Las deszczowy Borneo
+56.03309|27.71485|LV|18|Baltic forest||Lasy nadbałtyckie
+0.08285|101.97575|ID|18|Sumatra rainforest||Las deszczowy Sumatry
+49.28332|22.67770|PL|18|Bieszczady||Bieszczady
+50.88202|-76.30193|CA|18|Boreal forest||Las borealny
+60.51587|78.03856|RU|26|Siberian taiga||Tajga syberyjska
+2.77663|24.41164|CD|26|Congo Basin||Kotlina Konga
+-0.22127|102.02961|ID|18|Sumatra rainforest||Las deszczowy Sumatry
+49.25226|19.67916|SK|26|Tatra foothills||Podhale i Tatry
+-7.79101|-63.29891|BR|18|Amazon Rainforest||Puszcza Amazońska
+-11.58075|-64.29268|BR|18|Amazon Rainforest||Puszcza Amazońska
+4.14563|-53.84192|FR|12|Guiana Shield||Wyżyna Gujańska
+65.66805|16.78529|SE|18|Scandinavian forest||Las skandynawski
+36.21522|-83.50975|US|12|Appalachian forest||Lasy Appalachów
+1.32212|18.10520|CD|26|Congo Basin||Kotlina Konga
+49.23710|22.83692|UA|26|Bieszczady||Bieszczady
+5.00417|-58.16671|GY|12|Guiana Shield||Wyżyna Gujańska
+3.32500|115.84487|ID|26|Borneo rainforest||Las deszczowy Borneo
+60.98170|97.53606|RU|12|Siberian taiga||Tajga syberyjska
+59.30332|56.23058|RU|12|Ural forest||Lasy Uralu
+45.35756|-123.60204|US|18|Pacific Northwest||Północno-zachodnie wybrzeże Pacyfiku
+4.08120|-57.83975|SR|26|Guiana Shield||Wyżyna Gujańska
+3.68549|-58.65282|GY|26|Guiana Shield||Wyżyna Gujańska
+-3.01163|138.23988|ID|18|Papuan rainforest||Las deszczowy Nowej Gwinei
+5.86397|-55.69319|SR|12|Guiana Shield||Wyżyna Gujańska
+-5.41717|-59.82403|BR|12|Amazon Rainforest||Puszcza Amazońska
+-1.22152|-55.62936|BR|26|Amazon Rainforest||Puszcza Amazońska
+36.44678|-82.51017|US|26|Appalachian forest||Lasy Appalachów
+49.33421|22.71539|PL|18|Bieszczady||Bieszczady
+61.93953|75.02506|RU|26|Siberian taiga||Tajga syberyjska
+-6.16267|-65.27084|BR|18|Amazon Rainforest||Puszcza Amazońska
+58.89826|58.17025|RU|26|Ural forest||Lasy Uralu
+37.08226|139.35969|JP|26|Japanese forest||Lasy Japonii
+-8.86803|-61.08493|BR|26|Amazon Rainforest||Puszcza Amazońska
+47.95898|25.26851|UA|26|Carpathians||Karpaty
+4.86244|-55.60862|SR|12|Guiana Shield||Wyżyna Gujańska
+-2.38592|102.08329|ID|18|Sumatra rainforest||Las deszczowy Sumatry
+58.42841|-112.45822|CA|12|Boreal forest||Las borealny
+-5.34905|-63.62387|BR|18|Amazon Rainforest||Puszcza Amazońska
+-7.49399|-64.08323|BR|12|Amazon Rainforest||Puszcza Amazońska
+47.90890|12.38462|DE|26|Black Forest||Lasy Bawarii i Schwarzwaldu
+-5.77054|140.97107|ID|18|Papuan rainforest||Las deszczowy Nowej Gwinei
+36.59621|137.83731|JP|12|Japanese forest||Lasy Japonii
+-41.81620|146.07246|AU|18|Tasmanian forest||Lasy Tasmanii
+56.96668|27.63381|LV|18|Baltic forest||Lasy nadbałtyckie
+61.95394|78.05435|RU|18|Siberian taiga||Tajga syberyjska
+56.44438|27.92629|LV|12|Baltic forest||Lasy nadbałtyckie
+0.52955|101.24950|ID|12|Sumatra rainforest||Las deszczowy Sumatry
+-5.06697|139.02362|ID|26|Papuan rainforest||Las deszczowy Nowej Gwinei
+-3.90473|-67.23009|BR|18|Amazon Rainforest||Puszcza Amazońska
+4.52123|-59.04906|GY|26|Guiana Shield||Wyżyna Gujańska
+60.25664|16.94027|SE|18|Scandinavian forest||Las skandynawski
+-5.89400|141.49273|PG|18|Papuan rainforest||Las deszczowy Nowej Gwinei
+49.25890|22.51157|PL|18|Bieszczady||Bieszczady
+0.69425|102.17888|ID|18|Sumatra rainforest||Las deszczowy Sumatry
+48.21215|24.85315|UA|18|Carpathians||Karpaty
+-1.38484|16.19890|CG|12|Congo Basin||Kotlina Konga
+-41.35070|145.68398|AU|26|Tasmanian forest||Lasy Tasmanii
+48.90157|8.45443|DE|18|Black Forest||Lasy Bawarii i Schwarzwaldu
+64.43277|21.38476|SE|18|Scandinavian forest||Las skandynawski
+-5.57279|-68.58815|BR|18|Amazon Rainforest||Puszcza Amazońska
+-4.76811|138.42799|ID|26|Papuan rainforest||Las deszczowy Nowej Gwinei
+36.78993|138.66802|JP|26|Japanese forest||Lasy Japonii
+1.94231|19.08378|CD|18|Congo Basin||Kotlina Konga
+36.54104|139.05278|JP|18|Japanese forest||Lasy Japonii
+58.43012|84.23732|RU|18|Siberian taiga||Tajga syberyjska
+59.55650|-116.12604|CA|12|Boreal forest||Las borealny
+-1.65182|102.09200|ID|12|Sumatra rainforest||Las deszczowy Sumatry
+1.35953|115.91283|ID|12|Borneo rainforest||Las deszczowy Borneo
+48.89860|-123.87760|CA|26|Pacific Northwest||Północno-zachodnie wybrzeże Pacyfiku
+-41.62138|146.43570|AU|26|Tasmanian forest||Lasy Tasmanii
+49.37162|22.32918|PL|12|Bieszczady||Bieszczady
+60.64296|103.94623|RU|12|Siberian taiga||Tajga syberyjska
+55.08604|-92.81958|CA|26|Boreal forest||Las borealny
+-1.54873|103.07407|ID|12|Sumatra rainforest||Las deszczowy Sumatry
+0.80578|114.92383|ID|26|Borneo rainforest||Las deszczowy Borneo
+4.69715|-53.75767|FR|12|Guiana Shield||Wyżyna Gujańska
+59.90608|74.67546|RU|12|Siberian taiga||Tajga syberyjska
+57.64408|58.50117|RU|26|Ural forest||Lasy Uralu
+49.09063|22.09010|SK|18|Bieszczady||Bieszczady
+48.94306|13.31915|DE|12|Black Forest||Lasy Bawarii i Schwarzwaldu
+50.36747|5.60315|BE|26|Ardennes||Ardeny
+-5.54457|139.26026|ID|18|Papuan rainforest||Las deszczowy Nowej Gwinei
+36.77986|137.83050|JP|12|Japanese forest||Lasy Japonii
+-5.56627|144.90330|PG|12|Papuan rainforest||Las deszczowy Nowej Gwinei
+60.12537|102.58361|RU|12|Siberian taiga||Tajga syberyjska
+48.03225|25.47698|UA|18|Carpathians||Karpaty
+55.07709|-112.31159|CA|18|Boreal forest||Las borealny
+62.57737|107.58642|RU|12|Siberian taiga||Tajga syberyjska
+49.55332|20.98968|PL|18|Tatra foothills||Podhale i Tatry
+-41.52464|146.50685|AU|18|Tasmanian forest||Lasy Tasmanii
+49.24457|22.82519|UA|12|Bieszczady||Bieszczady
+37.77592|-79.65002|US|18|Appalachian forest||Lasy Appalachów
+35.33209|-83.52895|US|12|Appalachian forest||Lasy Appalachów
+57.20680|27.65265|LV|26|Baltic forest||Lasy nadbałtyckie
+-42.92427|146.46256|AU|12|Tasmanian forest||Lasy Tasmanii
+-42.96730|146.70573|AU|18|Tasmanian forest||Lasy Tasmanii
+2.49002|25.51920|CD|12|Congo Basin||Kotlina Konga
+61.17268|14.60548|SE|26|Scandinavian forest||Las skandynawski
+58.37563|59.22802|RU|26|Ural forest||Lasy Uralu
+55.35276|-117.16489|CA|26|Boreal forest||Las borealny
+-1.92551|103.14558|ID|26|Sumatra rainforest||Las deszczowy Sumatry
+36.07031|137.26150|JP|26|Japanese forest||Lasy Japonii
+63.36976|102.51096|RU|26|Siberian taiga||Tajga syberyjska
+48.32436|8.13748|DE|12|Black Forest||Lasy Bawarii i Schwarzwaldu
+-5.57536|144.23060|PG|12|Papuan rainforest||Las deszczowy Nowej Gwinei
+64.29961|17.40234|SE|26|Scandinavian forest||Las skandynawski
+-41.19189|145.70341|AU|26|Tasmanian forest||Lasy Tasmanii
+-44.07029|171.18122|NZ|18|New Zealand forest||Lasy Nowej Zelandii
+56.86183|58.26368|RU|26|Ural forest||Lasy Uralu
+58.43426|103.02645|RU|12|Siberian taiga||Tajga syberyjska
+55.06623|-110.98605|CA|18|Boreal forest||Las borealny
+-2.87767|-62.21314|BR|12|Amazon Rainforest||Puszcza Amazońska
+50.15950|-76.62133|CA|18|Boreal forest||Las borealny
+2.13103|115.33072|ID|26|Borneo rainforest||Las deszczowy Borneo
+-1.65619|-60.55176|BR|12|Amazon Rainforest||Puszcza Amazońska
+62.13382|14.12714|SE|26|Scandinavian forest||Las skandynawski
+2.33065|114.30784|MY|26|Borneo rainforest||Las deszczowy Borneo
+49.65612|19.84944|PL|12|Tatra foothills||Podhale i Tatry
+49.55588|20.20615|PL|12|Tatra foothills||Podhale i Tatry
+-6.32226|-69.99183|BR|12|Amazon Rainforest||Puszcza Amazońska
+-3.60444|139.84062|ID|26|Papuan rainforest||Las deszczowy Nowej Gwinei
+36.67980|139.65332|JP|26|Japanese forest||Lasy Japonii
+47.19433|24.86609|RO|26|Carpathians||Karpaty
+5.47317|-53.25262|FR|18|Guiana Shield||Wyżyna Gujańska
+37.64839|-82.72044|US|18|Appalachian forest||Lasy Appalachów
+62.54059|96.18061|RU|18|Siberian taiga||Tajga syberyjska
+49.14536|19.23481|SK|26|Tatra foothills||Podhale i Tatry
+-6.06446|-67.14688|BR|26|Amazon Rainforest||Puszcza Amazońska
+57.22040|91.49358|RU|18|Siberian taiga||Tajga syberyjska
+45.76402|-121.82895|US|18|Cascadia||Góry Kaskadowe
+-1.46236|101.96625|ID|18|Sumatra rainforest||Las deszczowy Sumatry
+49.72455|20.09856|PL|12|Tatra foothills||Podhale i Tatry
+2.10450|113.11916|MY|18|Borneo rainforest||Las deszczowy Borneo
+-4.90789|-57.30125|BR|18|Amazon Rainforest||Puszcza Amazońska
+1.33817|115.49984|ID|26|Borneo rainforest||Las deszczowy Borneo
+60.63332|73.32121|RU|12|Siberian taiga||Tajga syberyjska
+-6.69372|-58.25147|BR|18|Amazon Rainforest||Puszcza Amazońska
+49.15104|22.10628|SK|12|Bieszczady||Bieszczady
+48.39388|-122.21069|US|18|Pacific Northwest||Północno-zachodnie wybrzeże Pacyfiku
+-42.71051|146.50649|AU|12|Tasmanian forest||Lasy Tasmanii
+-23.98650|-47.72128|BR|12|Atlantic Forest||Las atlantycki
+35.46953|-81.80163|US|18|Appalachian forest||Lasy Appalachów
+-1.26058|-63.39203|BR|18|Amazon Rainforest||Puszcza Amazońska
+-4.23392|139.85306|ID|12|Papuan rainforest||Las deszczowy Nowej Gwinei
+48.10504|12.22283|DE|26|Black Forest||Lasy Bawarii i Schwarzwaldu
+0.43684|26.36167|CD|12|Congo Basin||Kotlina Konga
+1.34547|116.52108|ID|26|Borneo rainforest||Las deszczowy Borneo
+-2.33752|-57.39677|BR|26|Amazon Rainforest||Puszcza Amazońska
+37.60482|-78.20150|US|12|Appalachian forest||Lasy Appalachów
+48.59355|23.48624|UA|18|Carpathians||Karpaty
+56.64270|56.70033|RU|12|Ural forest||Lasy Uralu
+-42.24146|171.41701|NZ|26|New Zealand forest||Lasy Nowej Zelandii
+62.43447|23.18275|FI|12|Scandinavian forest||Las skandynawski
+37.26985|-80.73509|US|26|Appalachian forest||Lasy Appalachów
+-42.33377|171.66426|NZ|26|New Zealand forest||Lasy Nowej Zelandii
+57.22465|22.53741|LV|18|Baltic forest||Lasy nadbałtyckie
+3.71800|-57.24267|SR|12|Guiana Shield||Wyżyna Gujańska
+47.68415|25.65701|RO|12|Carpathians||Karpaty
+59.00484|78.59484|RU|18|Siberian taiga||Tajga syberyjska
+-1.31868|23.37164|CD|26|Congo Basin||Kotlina Konga
+-42.06395|145.79930|AU|12|Tasmanian forest||Lasy Tasmanii

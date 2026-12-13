@@ -1,0 +1,581 @@
+26.81027|15.15917|LY|14|Sahara Desert||Sahara
+-25.33112|-69.39857|CL|20|Atacama Desert||Atakama
+33.04076|-113.62337|US|20|Sonoran Desert||Pustynia Sonora
+22.16213|33.08577|EG|14|Nubian Desert||Pustynia Nubijska
+-28.45308|123.15561|AU|28|Great Victoria Desert||Wielka Pustynia Wiktorii
+30.68903|-5.21620|MA|14|Sahara Desert||Sahara
+-25.74336|20.98009|BW|14|Kalahari Desert||Kalahari
+20.77246|3.46848|DZ|28|Sahara Desert||Sahara
+-27.18019|129.42990|AU|28|Great Victoria Desert||Wielka Pustynia Wiktorii
+25.38159|44.52815|SA|14|Arabian Desert||Pustynia Arabska
+34.68415|-115.21437|US|28|Mojave Desert||Mojave
+27.17723|-7.27594|DZ|20|Sahara Desert||Sahara
+39.96416|59.81433|TM|14|Karakum Desert||Kara-kum
+23.47818|-7.47620|MR|20|Sahara Desert||Sahara
+34.94529|-117.47281|US|20|Mojave Desert||Mojave
+36.62111|-116.66320|US|14|Death Valley||Dolina Śmierci
+12.63960|41.06819|ET|20|Danakil Depression||Kotlina Danakilska
+-23.02415|15.93427|NA|20|Namib Desert||Namib
+22.66001|34.96633|EG|20|Nubian Desert||Pustynia Nubijska
+30.34793|-4.39877|DZ|14|Sahara Desert||Sahara
+38.26360|60.45493|TM|20|Karakum Desert||Kara-kum
+22.52632|3.78333|DZ|28|Sahara Desert||Sahara
+13.10950|41.35339|ET|20|Danakil Depression||Kotlina Danakilska
+33.29735|52.56200|IR|14|Dasht-e Kavir||Wielka Pustynia Słona
+26.90652|71.19602|IN|14|Thar Desert||Pustynia Thar
+-22.53391|15.99021|NA|20|Namib Desert||Namib
+36.13141|-116.92984|US|20|Death Valley||Dolina Śmierci
+32.55135|-112.64157|US|20|Sonoran Desert||Pustynia Sonora
+29.08303|39.92709|SA|28|Nefud Desert||Pustynia Nefud
+30.40707|58.32477|IR|20|Dasht-e Lut||Pustynia Lut
+41.68290|63.07686|UZ|20|Kyzylkum Desert||Kyzył-kum
+41.77617|62.49113|UZ|20|Kyzylkum Desert||Kyzył-kum
+-22.50414|15.99977|NA|28|Namib Desert||Namib
+39.80692|81.83490|CN|28|Taklamakan Desert||Takla Makan
+40.75749|61.19988|TM|14|Karakum Desert||Kara-kum
+23.96154|28.91442|EG|14|Libyan Desert||Pustynia Libijska
+38.00234|79.15983|CN|28|Taklamakan Desert||Takla Makan
+-24.06328|-69.62665|CL|14|Atacama Desert||Atakama
+40.73152|-113.63880|US|20|Great Salt Lake Desert||Wielka Pustynia Słona (Utah)
+-20.33156|-69.00355|CL|14|Atacama Desert||Atakama
+40.99418|88.13707|CN|20|Lop Desert||Pustynia Lob
+24.92167|6.71154|DZ|14|Sahara Desert||Sahara
+36.45072|-116.96043|US|14|Death Valley||Dolina Śmierci
+-21.82844|15.23079|NA|28|Namib Desert||Namib
+-20.37637|22.09344|BW|20|Kalahari Desert||Kalahari
+25.49152|44.86320|SA|20|Arabian Desert||Pustynia Arabska
+-23.57983|125.09542|AU|20|Gibson Desert||Pustynia Gibsona
+36.39274|-116.61416|US|14|Death Valley||Dolina Śmierci
+27.56297|39.22404|SA|20|Nefud Desert||Pustynia Nefud
+22.94138|45.04040|SA|14|Arabian Desert||Pustynia Arabska
+-44.68951|-69.36022|AR|20|Patagonian steppe||Step patagoński
+-24.55208|125.37914|AU|28|Gibson Desert||Pustynia Gibsona
+30.73698|34.14718|EG|14|Negev||Negew
+40.82365|65.70108|UZ|28|Kyzylkum Desert||Kyzył-kum
+39.97033|61.72874|TM|28|Karakum Desert||Kara-kum
+42.32723|62.41954|UZ|14|Kyzylkum Desert||Kyzył-kum
+30.06128|-105.24102|MX|20|Chihuahuan Desert||Pustynia Chihuahua
+42.72032|105.15287|MN|14|Gobi Desert||Gobi
+-28.80122|125.22333|AU|20|Great Victoria Desert||Wielka Pustynia Wiktorii
+28.98819|-103.93995|MX|14|Chihuahuan Desert||Pustynia Chihuahua
+-20.66050|14.50177|NA|28|Namib Desert||Namib
+27.72461|31.26739|EG|14|Libyan Desert||Pustynia Libijska
+29.91441|13.30433|LY|28|Sahara Desert||Sahara
+41.71393|102.12447|CN|20|Gobi Desert||Gobi
+13.39392|40.22400|ET|28|Danakil Depression||Kotlina Danakilska
+-23.07549|15.31022|NA|20|Namib Desert||Namib
+34.47523|-115.85612|US|28|Mojave Desert||Mojave
+-23.18141|125.33627|AU|14|Gibson Desert||Pustynia Gibsona
+29.01217|-105.45628|MX|14|Chihuahuan Desert||Pustynia Chihuahua
+30.38785|34.45797|EG|28|Negev||Negew
+26.97752|-4.41281|DZ|28|Sahara Desert||Sahara
+43.72192|95.65282|CN|28|Gobi Desert||Gobi
+29.13138|-106.45678|MX|28|Chihuahuan Desert||Pustynia Chihuahua
+29.32041|11.49651|LY|14|Sahara Desert||Sahara
+29.77010|34.03843|EG|14|Negev||Negew
+29.96147|34.79005|IL|20|Negev||Negew
+16.00288|13.70585|NE|28|Ténéré||Ténéré
+37.83483|86.98788|CN|20|Taklamakan Desert||Takla Makan
+28.87118|-104.34377|MX|20|Chihuahuan Desert||Pustynia Chihuahua
+30.19148|58.68089|IR|14|Dasht-e Lut||Pustynia Lut
+-20.61475|21.55982|BW|14|Kalahari Desert||Kalahari
+40.54203|89.37281|CN|20|Lop Desert||Pustynia Lob
+21.33776|34.45611|SD|14|Nubian Desert||Pustynia Nubijska
+30.98820|35.09120|IL|14|Negev||Negew
+34.51885|-116.69549|US|28|Mojave Desert||Mojave
+29.17824|39.94611|SA|28|Nefud Desert||Pustynia Nefud
+21.75105|47.67026|SA|20|Rub' al Khali||Rub al-Chali
+-21.09982|23.91528|BW|20|Kalahari Desert||Kalahari
+39.21304|82.62501|CN|14|Taklamakan Desert||Takla Makan
+-25.30944|22.41449|BW|20|Kalahari Desert||Kalahari
+29.99815|34.68164|EG|14|Negev||Negew
+29.61441|34.65743|EG|28|Negev||Negew
+36.49988|-116.91950|US|14|Death Valley||Dolina Śmierci
+21.32950|49.61568|SA|28|Rub' al Khali||Rub al-Chali
+25.09212|44.20217|SA|28|Arabian Desert||Pustynia Arabska
+35.89440|-117.10142|US|28|Death Valley||Dolina Śmierci
+34.44201|-116.29347|US|14|Mojave Desert||Mojave
+33.14284|-113.99659|US|28|Sonoran Desert||Pustynia Sonora
+30.44440|58.02692|IR|14|Dasht-e Lut||Pustynia Lut
+-24.59410|-70.18405|CL|28|Atacama Desert||Atakama
+24.29960|-7.00227|MR|20|Sahara Desert||Sahara
+36.13102|-117.18702|US|20|Death Valley||Dolina Śmierci
+-22.56830|-69.61249|CL|28|Atacama Desert||Atakama
+43.74273|105.02785|MN|20|Gobi Desert||Gobi
+29.93211|25.44992|EG|14|Western Desert||Pustynia Zachodnia
+44.80598|100.61945|MN|20|Gobi Desert||Gobi
+34.63669|54.88774|IR|20|Dasht-e Kavir||Wielka Pustynia Słona
+25.34381|-5.70117|MR|20|Sahara Desert||Sahara
+36.44725|-116.84190|US|14|Death Valley||Dolina Śmierci
+40.10665|58.10707|TM|20|Karakum Desert||Kara-kum
+21.04433|51.66143|SA|28|Rub' al Khali||Rub al-Chali
+40.61741|89.82128|CN|28|Lop Desert||Pustynia Lob
+44.37705|107.01030|MN|28|Gobi Desert||Gobi
+26.67440|-5.14742|DZ|14|Sahara Desert||Sahara
+40.23988|61.21812|TM|28|Karakum Desert||Kara-kum
+29.76053|34.68342|EG|28|Negev||Negew
+19.33504|-5.06562|ML|14|Sahara Desert||Sahara
+33.69701|55.42313|IR|20|Dasht-e Kavir||Wielka Pustynia Słona
+30.36038|34.28903|EG|28|Negev||Negew
+-23.28464|-69.33305|CL|28|Atacama Desert||Atakama
+18.05654|49.04664|YE|28|Rub' al Khali||Rub al-Chali
+-24.08248|123.24938|AU|14|Gibson Desert||Pustynia Gibsona
+27.58298|41.61849|SA|28|Nefud Desert||Pustynia Nefud
+30.40226|34.98101|IL|14|Negev||Negew
+16.31317|9.94859|NE|20|Ténéré||Ténéré
+17.49634|9.46358|NE|28|Ténéré||Ténéré
+30.63763|58.94201|IR|14|Dasht-e Lut||Pustynia Lut
+-25.25404|22.11240|BW|28|Kalahari Desert||Kalahari
+41.06167|105.12561|CN|20|Gobi Desert||Gobi
+28.71243|-104.01498|MX|14|Chihuahuan Desert||Pustynia Chihuahua
+41.66031|101.95126|CN|20|Gobi Desert||Gobi
+37.74254|81.33548|CN|28|Taklamakan Desert||Takla Makan
+34.31382|-117.10677|US|28|Mojave Desert||Mojave
+22.66070|45.89827|SA|28|Arabian Desert||Pustynia Arabska
+19.52631|33.86085|SD|20|Nubian Desert||Pustynia Nubijska
+34.81998|53.28158|IR|14|Dasht-e Kavir||Wielka Pustynia Słona
+24.85888|44.98414|SA|20|Arabian Desert||Pustynia Arabska
+20.65883|1.21256|ML|20|Sahara Desert||Sahara
+21.74058|32.75917|SD|28|Nubian Desert||Pustynia Nubijska
+40.55696|65.11716|UZ|20|Kyzylkum Desert||Kyzył-kum
+28.08220|72.46635|IN|14|Thar Desert||Pustynia Thar
+-28.91006|125.55895|AU|14|Great Victoria Desert||Wielka Pustynia Wiktorii
+20.07723|13.37075|NE|20|Ténéré||Ténéré
+28.27682|-103.60590|MX|20|Chihuahuan Desert||Pustynia Chihuahua
+29.61930|-105.18404|MX|20|Chihuahuan Desert||Pustynia Chihuahua
+40.38599|91.45770|CN|28|Lop Desert||Pustynia Lob
+35.92411|-117.09004|US|20|Death Valley||Dolina Śmierci
+-20.48892|14.09023|NA|20|Namib Desert||Namib
+24.37167|11.76431|LY|20|Sahara Desert||Sahara
+38.82405|84.74620|CN|28|Taklamakan Desert||Takla Makan
+-46.15370|-68.71704|AR|20|Patagonian steppe||Step patagoński
+29.40000|41.13365|SA|28|Nefud Desert||Pustynia Nefud
+23.88436|24.13260|LY|20|Libyan Desert||Pustynia Libijska
+41.60210|61.22630|UZ|28|Karakum Desert||Kara-kum
+27.96680|28.47493|EG|28|Libyan Desert||Pustynia Libijska
+25.71165|72.52922|IN|28|Thar Desert||Pustynia Thar
+22.30689|0.00654|DZ|28|Sahara Desert||Sahara
+24.12233|-6.80876|MR|20|Sahara Desert||Sahara
+-20.33326|23.95508|BW|28|Kalahari Desert||Kalahari
+13.87862|41.12284|ER|28|Danakil Depression||Kotlina Danakilska
+22.71027|1.41590|DZ|20|Sahara Desert||Sahara
+29.85737|59.18786|IR|28|Dasht-e Lut||Pustynia Lut
+39.61473|89.69776|CN|28|Lop Desert||Pustynia Lob
+-43.62411|-69.70895|AR|20|Patagonian steppe||Step patagoński
+26.98233|-5.15786|DZ|28|Sahara Desert||Sahara
+-46.93418|-67.69375|AR|14|Patagonian steppe||Step patagoński
+29.21288|26.25452|EG|20|Western Desert||Pustynia Zachodnia
+-46.70964|-68.72692|AR|28|Patagonian steppe||Step patagoński
+21.18438|31.37631|SD|20|Nubian Desert||Pustynia Nubijska
+31.69433|-112.20869|US|28|Sonoran Desert||Pustynia Sonora
+44.96121|108.40214|MN|20|Gobi Desert||Gobi
+26.39495|-6.21938|DZ|28|Sahara Desert||Sahara
+36.58967|-116.51263|US|14|Death Valley||Dolina Śmierci
+40.96453|-113.67082|US|14|Great Salt Lake Desert||Wielka Pustynia Słona (Utah)
+36.17761|-117.12561|US|20|Death Valley||Dolina Śmierci
+-27.82207|125.50461|AU|20|Great Victoria Desert||Wielka Pustynia Wiktorii
+24.25165|10.15900|DZ|20|Sahara Desert||Sahara
+34.53647|54.20121|IR|20|Dasht-e Kavir||Wielka Pustynia Słona
+29.32844|41.41797|SA|14|Nefud Desert||Pustynia Nefud
+43.05930|105.51672|MN|14|Gobi Desert||Gobi
+25.47716|-11.09329|MR|14|Sahara Desert||Sahara
+30.81009|59.57491|IR|28|Dasht-e Lut||Pustynia Lut
+31.01241|59.53612|IR|20|Dasht-e Lut||Pustynia Lut
+30.54085|59.74328|IR|28|Dasht-e Lut||Pustynia Lut
+26.93206|25.90726|EG|14|Libyan Desert||Pustynia Libijska
+28.64116|41.12589|SA|14|Nefud Desert||Pustynia Nefud
+17.19574|11.15732|NE|28|Ténéré||Ténéré
+-26.28271|-69.56498|CL|28|Atacama Desert||Atakama
+-45.57572|-68.30735|AR|28|Patagonian steppe||Step patagoński
+20.48625|52.58668|SA|20|Rub' al Khali||Rub al-Chali
+28.55972|26.38417|EG|14|Western Desert||Pustynia Zachodnia
+22.96753|9.34213|DZ|14|Sahara Desert||Sahara
+38.11102|60.02614|TM|20|Karakum Desert||Kara-kum
+28.19242|26.39551|EG|20|Western Desert||Pustynia Zachodnia
+30.84551|34.34629|EG|14|Negev||Negew
+21.62773|35.90247|SD|14|Nubian Desert||Pustynia Nubijska
+31.31993|59.56387|IR|20|Dasht-e Lut||Pustynia Lut
+19.15111|50.84765|SA|14|Rub' al Khali||Rub al-Chali
+39.07829|80.83840|CN|20|Taklamakan Desert||Takla Makan
+27.13469|23.10690|LY|28|Sahara Desert||Sahara
+35.89504|-117.37573|US|20|Mojave Desert||Mojave
+30.94475|60.33151|IR|14|Dasht-e Lut||Pustynia Lut
+27.03254|-6.10944|DZ|20|Sahara Desert||Sahara
+19.73311|9.33068|NE|20|Ténéré||Ténéré
+-25.75498|136.16809|AU|20|Simpson Desert||Pustynia Simpsona
+41.64904|98.27979|CN|28|Gobi Desert||Gobi
+39.86252|90.20755|CN|14|Lop Desert||Pustynia Lob
+28.05033|40.35195|SA|14|Nefud Desert||Pustynia Nefud
+41.40308|58.04120|TM|28|Karakum Desert||Kara-kum
+20.90476|52.88031|SA|20|Rub' al Khali||Rub al-Chali
+21.39068|49.40826|SA|20|Rub' al Khali||Rub al-Chali
+27.54945|40.36450|SA|28|Nefud Desert||Pustynia Nefud
+17.97763|9.83779|NE|14|Ténéré||Ténéré
+29.58813|25.93180|EG|28|Western Desert||Pustynia Zachodnia
+23.95647|43.17969|SA|20|Arabian Desert||Pustynia Arabska
+19.94218|52.82566|SA|28|Rub' al Khali||Rub al-Chali
+40.10458|88.15870|CN|28|Lop Desert||Pustynia Lob
+40.00557|89.45600|CN|28|Lop Desert||Pustynia Lob
+33.34579|55.19944|IR|28|Dasht-e Kavir||Wielka Pustynia Słona
+32.12149|-113.22148|US|20|Sonoran Desert||Pustynia Sonora
+40.85671|-113.85825|US|14|Great Salt Lake Desert||Wielka Pustynia Słona (Utah)
+26.71724|72.67830|IN|14|Thar Desert||Pustynia Thar
+40.91537|58.45085|TM|14|Karakum Desert||Kara-kum
+29.89549|34.62372|EG|20|Negev||Negew
+24.40440|9.19545|DZ|14|Sahara Desert||Sahara
+29.68842|-103.19237|US|20|Chihuahuan Desert||Pustynia Chihuahua
+19.96179|8.59138|NE|28|Ténéré||Ténéré
+30.07957|34.17158|EG|14|Negev||Negew
+34.43532|54.56647|IR|20|Dasht-e Kavir||Wielka Pustynia Słona
+42.81580|101.81269|MN|20|Gobi Desert||Gobi
+40.09690|61.84220|TM|20|Karakum Desert||Kara-kum
+35.03225|-115.32689|US|20|Mojave Desert||Mojave
+-23.04577|-69.47244|CL|14|Atacama Desert||Atakama
+28.62019|-103.70192|MX|20|Chihuahuan Desert||Pustynia Chihuahua
+21.29123|35.31736|SD|28|Nubian Desert||Pustynia Nubijska
+30.00007|-105.12730|MX|14|Chihuahuan Desert||Pustynia Chihuahua
+-23.18990|22.89095|BW|20|Kalahari Desert||Kalahari
+40.09113|60.19436|TM|20|Karakum Desert||Kara-kum
+26.92400|0.87646|DZ|14|Sahara Desert||Sahara
+40.76457|89.57173|CN|20|Lop Desert||Pustynia Lob
+-25.09942|-69.96122|CL|28|Atacama Desert||Atakama
+23.32860|25.99599|EG|28|Libyan Desert||Pustynia Libijska
+30.95261|11.97187|LY|20|Sahara Desert||Sahara
+-29.08571|128.62135|AU|14|Great Victoria Desert||Wielka Pustynia Wiktorii
+20.02629|10.52842|NE|14|Ténéré||Ténéré
+22.60232|51.91603|SA|28|Rub' al Khali||Rub al-Chali
+18.68795|8.74278|NE|20|Ténéré||Ténéré
+33.14418|-111.88454|US|28|Sonoran Desert||Pustynia Sonora
+22.14133|44.49481|SA|14|Arabian Desert||Pustynia Arabska
+41.53351|63.50294|UZ|28|Kyzylkum Desert||Kyzył-kum
+39.52487|58.55849|TM|20|Karakum Desert||Kara-kum
+34.59353|55.51728|IR|20|Dasht-e Kavir||Wielka Pustynia Słona
+29.71705|26.92355|EG|14|Western Desert||Pustynia Zachodnia
+40.75802|-113.01322|US|28|Great Salt Lake Desert||Wielka Pustynia Słona (Utah)
+22.85108|34.50485|EG|14|Nubian Desert||Pustynia Nubijska
+36.40860|-116.73784|US|20|Death Valley||Dolina Śmierci
+26.51345|72.33133|IN|14|Thar Desert||Pustynia Thar
+39.31644|81.15413|CN|14|Taklamakan Desert||Takla Makan
+25.16453|45.93282|SA|20|Arabian Desert||Pustynia Arabska
+32.43733|-112.79974|US|20|Sonoran Desert||Pustynia Sonora
+21.81476|34.68544|SD|20|Nubian Desert||Pustynia Nubijska
+43.28379|99.40584|MN|14|Gobi Desert||Gobi
+-22.58226|-69.67406|CL|14|Atacama Desert||Atakama
+22.60078|34.68503|EG|20|Nubian Desert||Pustynia Nubijska
+29.96181|-103.59591|US|28|Chihuahuan Desert||Pustynia Chihuahua
+19.12001|-10.42506|MR|20|Sahara Desert||Sahara
+-21.99265|21.77146|BW|28|Kalahari Desert||Kalahari
+40.97245|-113.80280|US|28|Great Salt Lake Desert||Wielka Pustynia Słona (Utah)
+38.55408|86.48952|CN|28|Taklamakan Desert||Takla Makan
+21.00643|47.23832|SA|14|Rub' al Khali||Rub al-Chali
+-23.13435|21.71806|BW|20|Kalahari Desert||Kalahari
+-24.43788|123.73995|AU|28|Gibson Desert||Pustynia Gibsona
+32.11140|-113.80994|MX|14|Sonoran Desert||Pustynia Sonora
+42.62971|100.12007|CN|20|Gobi Desert||Gobi
+33.48624|-112.40758|US|14|Sonoran Desert||Pustynia Sonora
+27.04247|25.40347|EG|20|Libyan Desert||Pustynia Libijska
+39.58778|90.59917|CN|20|Lop Desert||Pustynia Lob
+32.03984|-113.79393|MX|14|Sonoran Desert||Pustynia Sonora
+-23.56551|123.94164|AU|20|Gibson Desert||Pustynia Gibsona
+28.23390|70.90392|PK|20|Thar Desert||Pustynia Thar
+-29.15564|129.16629|AU|28|Great Victoria Desert||Wielka Pustynia Wiktorii
+23.65844|1.04573|DZ|28|Sahara Desert||Sahara
+14.30028|41.30605|ER|28|Danakil Depression||Kotlina Danakilska
+-44.88134|-67.57245|AR|14|Patagonian steppe||Step patagoński
+30.39296|59.57295|IR|14|Dasht-e Lut||Pustynia Lut
+32.10719|-111.85664|US|20|Sonoran Desert||Pustynia Sonora
+41.53444|64.15486|UZ|20|Kyzylkum Desert||Kyzył-kum
+34.58157|54.14783|IR|14|Dasht-e Kavir||Wielka Pustynia Słona
+30.60652|34.80548|IL|14|Negev||Negew
+41.43373|103.87568|CN|28|Gobi Desert||Gobi
+-21.98379|14.56706|NA|28|Namib Desert||Namib
+30.97702|-4.48113|MA|14|Sahara Desert||Sahara
+14.31050|41.01874|ER|20|Danakil Depression||Kotlina Danakilska
+29.97482|60.07417|IR|28|Dasht-e Lut||Pustynia Lut
+39.94710|89.57168|CN|28|Lop Desert||Pustynia Lob
+-24.66469|124.50209|AU|20|Gibson Desert||Pustynia Gibsona
+36.02658|-117.13693|US|14|Death Valley||Dolina Śmierci
+-25.67129|-69.36998|CL|28|Atacama Desert||Atakama
+40.77413|-113.09700|US|28|Great Salt Lake Desert||Wielka Pustynia Słona (Utah)
+33.88180|52.33109|IR|14|Dasht-e Kavir||Wielka Pustynia Słona
+40.75021|-113.64744|US|14|Great Salt Lake Desert||Wielka Pustynia Słona (Utah)
+-28.30859|124.36472|AU|20|Great Victoria Desert||Wielka Pustynia Wiktorii
+-24.53775|23.89267|BW|28|Kalahari Desert||Kalahari
+-20.84857|-69.12642|CL|14|Atacama Desert||Atakama
+-25.68767|20.81463|BW|28|Kalahari Desert||Kalahari
+28.59983|-105.60244|MX|20|Chihuahuan Desert||Pustynia Chihuahua
+41.06815|62.77643|UZ|20|Kyzylkum Desert||Kyzył-kum
+39.71232|91.56035|CN|20|Lop Desert||Pustynia Lob
+19.47641|-6.71619|MR|14|Sahara Desert||Sahara
+30.97487|-106.46335|MX|28|Chihuahuan Desert||Pustynia Chihuahua
+-28.68602|129.39363|AU|20|Great Victoria Desert||Wielka Pustynia Wiktorii
+35.03164|-116.18103|US|20|Mojave Desert||Mojave
+30.90072|-104.88384|US|20|Chihuahuan Desert||Pustynia Chihuahua
+41.94307|95.38087|CN|20|Gobi Desert||Gobi
+-24.70762|124.68183|AU|28|Gibson Desert||Pustynia Gibsona
+28.73877|24.30957|LY|20|Libyan Desert||Pustynia Libijska
+26.56691|70.03708|PK|28|Thar Desert||Pustynia Thar
+43.36011|102.47833|MN|28|Gobi Desert||Gobi
+20.52933|34.12480|SD|28|Nubian Desert||Pustynia Nubijska
+22.72520|-2.75789|ML|20|Sahara Desert||Sahara
+26.66188|13.17152|LY|20|Sahara Desert||Sahara
+25.62566|16.83215|LY|14|Sahara Desert||Sahara
+-24.15678|126.20901|AU|28|Gibson Desert||Pustynia Gibsona
+40.80572|-113.17481|US|28|Great Salt Lake Desert||Wielka Pustynia Słona (Utah)
+24.63305|43.79811|SA|14|Arabian Desert||Pustynia Arabska
+22.60724|42.90019|SA|28|Arabian Desert||Pustynia Arabska
+-21.66782|15.40250|NA|28|Namib Desert||Namib
+35.59355|-116.57110|US|14|Mojave Desert||Mojave
+29.37426|-104.52559|MX|20|Chihuahuan Desert||Pustynia Chihuahua
+-25.69905|22.99345|ZA|20|Kalahari Desert||Kalahari
+28.40495|41.94611|SA|28|Nefud Desert||Pustynia Nefud
+37.81501|86.10942|CN|14|Taklamakan Desert||Takla Makan
+27.01287|72.09862|IN|28|Thar Desert||Pustynia Thar
+25.36604|13.51460|LY|28|Sahara Desert||Sahara
+25.16986|10.92326|LY|20|Sahara Desert||Sahara
+23.23308|14.37676|LY|14|Sahara Desert||Sahara
+-24.42722|21.82221|BW|20|Kalahari Desert||Kalahari
+27.77077|-4.64833|DZ|20|Sahara Desert||Sahara
+39.86093|88.15689|CN|20|Lop Desert||Pustynia Lob
+44.05888|104.62071|MN|20|Gobi Desert||Gobi
+38.28968|87.12410|CN|20|Taklamakan Desert||Takla Makan
+22.71148|-11.69917|MR|14|Sahara Desert||Sahara
+41.76451|96.54440|CN|28|Gobi Desert||Gobi
+21.95446|9.56426|NE|28|Sahara Desert||Sahara
+-47.28541|-69.15125|AR|28|Patagonian steppe||Step patagoński
+-28.29761|126.80906|AU|20|Great Victoria Desert||Wielka Pustynia Wiktorii
+-23.71945|126.83115|AU|20|Gibson Desert||Pustynia Gibsona
+27.37206|72.23549|IN|20|Thar Desert||Pustynia Thar
+43.07200|96.43829|MN|28|Gobi Desert||Gobi
+-26.46663|15.61906|NA|14|Namib Desert||Namib
+27.83396|72.60552|IN|14|Thar Desert||Pustynia Thar
+14.30857|40.77800|ER|20|Danakil Depression||Kotlina Danakilska
+41.29304|63.90613|UZ|20|Kyzylkum Desert||Kyzył-kum
+27.13816|27.99850|EG|14|Western Desert||Pustynia Zachodnia
+27.80181|72.43180|IN|14|Thar Desert||Pustynia Thar
+22.48441|35.50418|EG|28|Nubian Desert||Pustynia Nubijska
+-28.83726|125.76927|AU|28|Great Victoria Desert||Wielka Pustynia Wiktorii
+35.91404|-116.13163|US|20|Mojave Desert||Mojave
+26.71806|-2.17807|DZ|28|Sahara Desert||Sahara
+12.78949|41.20779|ET|14|Danakil Depression||Kotlina Danakilska
+23.98442|42.08894|SA|14|Arabian Desert||Pustynia Arabska
+18.49209|9.84709|NE|20|Ténéré||Ténéré
+27.14061|25.43583|EG|14|Western Desert||Pustynia Zachodnia
+29.16196|28.32296|EG|28|Western Desert||Pustynia Zachodnia
+32.67327|-111.61126|US|14|Sonoran Desert||Pustynia Sonora
+23.92450|-5.46077|ML|14|Sahara Desert||Sahara
+41.30521|64.74814|UZ|14|Kyzylkum Desert||Kyzył-kum
+27.56494|-5.09689|DZ|28|Sahara Desert||Sahara
+20.83237|13.46777|NE|28|Ténéré||Ténéré
+35.87268|-116.91521|US|28|Death Valley||Dolina Śmierci
+28.93221|19.46943|LY|20|Sahara Desert||Sahara
+42.57637|100.59078|CN|28|Gobi Desert||Gobi
+-23.26587|22.49699|BW|20|Kalahari Desert||Kalahari
+42.23189|95.55028|CN|20|Gobi Desert||Gobi
+-43.39587|-67.76169|AR|14|Patagonian steppe||Step patagoński
+28.65095|25.57272|EG|14|Libyan Desert||Pustynia Libijska
+38.80387|59.86495|TM|28|Karakum Desert||Kara-kum
+41.12635|103.73483|CN|14|Gobi Desert||Gobi
+41.14974|101.06173|CN|20|Gobi Desert||Gobi
+28.99498|-103.96673|MX|28|Chihuahuan Desert||Pustynia Chihuahua
+29.89868|59.71123|IR|20|Dasht-e Lut||Pustynia Lut
+-43.05410|-68.03903|AR|20|Patagonian steppe||Step patagoński
+26.98359|28.77841|EG|14|Western Desert||Pustynia Zachodnia
+40.63218|-113.43965|US|28|Great Salt Lake Desert||Wielka Pustynia Słona (Utah)
+39.77843|85.14145|CN|14|Taklamakan Desert||Takla Makan
+17.78249|10.38353|NE|28|Ténéré||Ténéré
+29.59389|58.35219|IR|14|Dasht-e Lut||Pustynia Lut
+14.00343|41.36446|ER|20|Danakil Depression||Kotlina Danakilska
+-24.64113|126.10374|AU|28|Gibson Desert||Pustynia Gibsona
+21.42721|-11.05877|MR|20|Sahara Desert||Sahara
+14.48923|40.87442|ER|14|Danakil Depression||Kotlina Danakilska
+-23.58228|137.70701|AU|28|Simpson Desert||Pustynia Simpsona
+33.05682|53.94979|IR|14|Dasht-e Kavir||Wielka Pustynia Słona
+29.67442|60.26559|IR|20|Dasht-e Lut||Pustynia Lut
+20.51707|11.40082|NE|20|Ténéré||Ténéré
+42.62121|107.39334|MN|20|Gobi Desert||Gobi
+-43.80723|-67.76552|AR|28|Patagonian steppe||Step patagoński
+34.95472|55.92197|IR|20|Dasht-e Kavir||Wielka Pustynia Słona
+40.01270|59.67952|TM|14|Karakum Desert||Kara-kum
+41.81566|101.84536|CN|14|Gobi Desert||Gobi
+42.04942|63.42139|UZ|14|Kyzylkum Desert||Kyzył-kum
+40.89868|89.84623|CN|14|Lop Desert||Pustynia Lob
+-28.31166|128.85463|AU|28|Great Victoria Desert||Wielka Pustynia Wiktorii
+41.05298|106.00930|CN|28|Gobi Desert||Gobi
+28.32797|39.64224|SA|14|Nefud Desert||Pustynia Nefud
+-47.58489|-69.76448|AR|20|Patagonian steppe||Step patagoński
+37.78853|87.71540|CN|28|Taklamakan Desert||Takla Makan
+32.33394|-112.02670|US|14|Sonoran Desert||Pustynia Sonora
+20.15448|48.58805|SA|20|Rub' al Khali||Rub al-Chali
+30.40085|-7.23397|MA|20|Sahara Desert||Sahara
+24.57987|44.78003|SA|28|Arabian Desert||Pustynia Arabska
+29.19744|41.51129|SA|20|Nefud Desert||Pustynia Nefud
+27.90512|73.12615|IN|20|Thar Desert||Pustynia Thar
+-27.72316|124.23615|AU|14|Great Victoria Desert||Wielka Pustynia Wiktorii
+-23.06048|124.16810|AU|14|Gibson Desert||Pustynia Gibsona
+29.07892|15.95389|LY|20|Sahara Desert||Sahara
+34.79997|52.85319|IR|28|Dasht-e Kavir||Wielka Pustynia Słona
+40.88326|-113.84166|US|20|Great Salt Lake Desert||Wielka Pustynia Słona (Utah)
+42.32502|98.91173|CN|20|Gobi Desert||Gobi
+24.05405|28.77173|EG|20|Libyan Desert||Pustynia Libijska
+-23.65011|-69.94022|CL|20|Atacama Desert||Atakama
+-24.27284|15.06616|NA|20|Namib Desert||Namib
+28.66813|29.63374|EG|14|Western Desert||Pustynia Zachodnia
+28.64804|26.86258|EG|14|Western Desert||Pustynia Zachodnia
+35.77484|-116.84884|US|14|Mojave Desert||Mojave
+-25.91593|21.18416|BW|14|Kalahari Desert||Kalahari
+41.20427|59.00292|TM|20|Karakum Desert||Kara-kum
+24.06622|14.77216|LY|14|Sahara Desert||Sahara
+27.76602|26.05585|EG|20|Libyan Desert||Pustynia Libijska
+-21.68526|15.19507|NA|14|Namib Desert||Namib
+23.59877|24.55021|LY|28|Libyan Desert||Pustynia Libijska
+26.71353|72.20285|IN|14|Thar Desert||Pustynia Thar
+40.41634|91.92500|CN|28|Lop Desert||Pustynia Lob
+40.98679|-113.87597|US|14|Great Salt Lake Desert||Wielka Pustynia Słona (Utah)
+-47.61960|-67.67349|AR|28|Patagonian steppe||Step patagoński
+36.22701|-116.55557|US|14|Death Valley||Dolina Śmierci
+42.76608|97.38251|CN|14|Gobi Desert||Gobi
+39.39539|83.55113|CN|28|Taklamakan Desert||Takla Makan
+33.92742|55.77703|IR|20|Dasht-e Kavir||Wielka Pustynia Słona
+-28.91492|124.73814|AU|28|Great Victoria Desert||Wielka Pustynia Wiktorii
+29.16197|-7.19196|DZ|20|Sahara Desert||Sahara
+22.56376|32.81073|EG|14|Nubian Desert||Pustynia Nubijska
+28.11319|27.20172|EG|20|Western Desert||Pustynia Zachodnia
+39.99588|80.96330|CN|20|Taklamakan Desert||Takla Makan
+33.16402|-113.60612|US|20|Sonoran Desert||Pustynia Sonora
+34.44713|54.06610|IR|28|Dasht-e Kavir||Wielka Pustynia Słona
+29.77836|34.99691|IL|14|Negev||Negew
+42.80855|65.82746|UZ|14|Kyzylkum Desert||Kyzył-kum
+34.76995|-115.49646|US|14|Mojave Desert||Mojave
+32.56915|-113.33373|US|28|Sonoran Desert||Pustynia Sonora
+30.61325|-6.81861|MA|14|Sahara Desert||Sahara
+26.18137|27.65406|EG|20|Western Desert||Pustynia Zachodnia
+28.33845|11.56891|LY|20|Sahara Desert||Sahara
+23.09527|-10.15340|MR|14|Sahara Desert||Sahara
+30.88640|-4.26426|MA|20|Sahara Desert||Sahara
+33.12811|55.23656|IR|20|Dasht-e Kavir||Wielka Pustynia Słona
+42.04474|62.76581|UZ|20|Kyzylkum Desert||Kyzył-kum
+-29.64785|125.56476|AU|20|Great Victoria Desert||Wielka Pustynia Wiktorii
+-46.48097|-69.75487|AR|20|Patagonian steppe||Step patagoński
+42.75139|65.26287|UZ|28|Kyzylkum Desert||Kyzył-kum
+29.85820|59.78543|IR|20|Dasht-e Lut||Pustynia Lut
+28.58283|29.91540|EG|14|Libyan Desert||Pustynia Libijska
+13.88981|40.09354|ET|20|Danakil Depression||Kotlina Danakilska
+43.39556|97.36651|MN|14|Gobi Desert||Gobi
+20.93554|-10.09792|MR|20|Sahara Desert||Sahara
+22.71958|44.49950|SA|20|Arabian Desert||Pustynia Arabska
+-47.40106|-69.77696|AR|20|Patagonian steppe||Step patagoński
+13.69504|41.31761|ER|14|Danakil Depression||Kotlina Danakilska
+21.19702|47.64162|SA|20|Rub' al Khali||Rub al-Chali
+22.42319|27.56564|EG|28|Libyan Desert||Pustynia Libijska
+29.18271|-106.12987|MX|14|Chihuahuan Desert||Pustynia Chihuahua
+22.39896|54.94658|SA|20|Rub' al Khali||Rub al-Chali
+28.49293|39.40853|SA|20|Nefud Desert||Pustynia Nefud
+35.51501|-117.06872|US|14|Mojave Desert||Mojave
+41.93303|96.31608|CN|14|Gobi Desert||Gobi
+-46.50565|-67.94402|AR|28|Patagonian steppe||Step patagoński
+-23.33406|137.66766|AU|20|Simpson Desert||Pustynia Simpsona
+33.40979|54.60529|IR|20|Dasht-e Kavir||Wielka Pustynia Słona
+16.22945|11.51305|NE|28|Ténéré||Ténéré
+40.59895|-113.37288|US|28|Great Salt Lake Desert||Wielka Pustynia Słona (Utah)
+26.85943|-6.11004|DZ|28|Sahara Desert||Sahara
+35.09647|-116.72067|US|20|Mojave Desert||Mojave
+40.06407|61.84702|TM|14|Karakum Desert||Kara-kum
+35.81543|-116.91150|US|20|Death Valley||Dolina Śmierci
+23.69908|-6.92159|MR|14|Sahara Desert||Sahara
+40.99432|63.00221|UZ|20|Kyzylkum Desert||Kyzył-kum
+42.86784|103.26827|MN|14|Gobi Desert||Gobi
+-24.15011|123.81746|AU|28|Gibson Desert||Pustynia Gibsona
+24.06694|45.91498|SA|14|Arabian Desert||Pustynia Arabska
+21.29995|54.24577|SA|14|Rub' al Khali||Rub al-Chali
+35.21215|-115.71678|US|20|Mojave Desert||Mojave
+20.49256|8.18679|NE|20|Ténéré||Ténéré
+30.20204|34.23944|EG|20|Negev||Negew
+38.34409|61.74577|TM|20|Karakum Desert||Kara-kum
+-27.31582|129.54266|AU|14|Great Victoria Desert||Wielka Pustynia Wiktorii
+-20.56669|20.29402|NA|28|Kalahari Desert||Kalahari
+28.26884|41.64081|SA|14|Nefud Desert||Pustynia Nefud
+39.87981|88.91950|CN|28|Lop Desert||Pustynia Lob
+25.15420|14.73923|LY|28|Sahara Desert||Sahara
+27.14972|13.70257|LY|14|Sahara Desert||Sahara
+-26.84026|15.96017|NA|14|Namib Desert||Namib
+13.36791|40.73624|ET|28|Danakil Depression||Kotlina Danakilska
+28.13952|73.13791|IN|28|Thar Desert||Pustynia Thar
+-44.53010|-67.82501|AR|28|Patagonian steppe||Step patagoński
+-24.78265|123.14550|AU|14|Gibson Desert||Pustynia Gibsona
+40.62230|-113.91676|US|20|Great Salt Lake Desert||Wielka Pustynia Słona (Utah)
+21.22530|-7.42670|MR|20|Sahara Desert||Sahara
+39.02928|86.66132|CN|14|Taklamakan Desert||Takla Makan
+-24.02365|-70.09359|CL|14|Atacama Desert||Atakama
+22.19185|50.52418|SA|28|Rub' al Khali||Rub al-Chali
+41.58622|105.68742|CN|20|Gobi Desert||Gobi
+27.77176|39.05734|SA|20|Nefud Desert||Pustynia Nefud
+-26.49255|-69.68753|CL|20|Atacama Desert||Atakama
+41.38099|109.26892|CN|20|Gobi Desert||Gobi
+-24.56527|123.73816|AU|20|Gibson Desert||Pustynia Gibsona
+28.42729|24.62208|LY|28|Sahara Desert||Sahara
+-23.01798|125.96493|AU|20|Gibson Desert||Pustynia Gibsona
+18.84804|48.62060|SA|20|Rub' al Khali||Rub al-Chali
+41.58419|62.50787|UZ|20|Kyzylkum Desert||Kyzył-kum
+35.98049|-116.81362|US|20|Mojave Desert||Mojave
+40.60109|91.05311|CN|28|Lop Desert||Pustynia Lob
+23.42785|31.33888|EG|20|Libyan Desert||Pustynia Libijska
+26.22474|31.05752|EG|20|Libyan Desert||Pustynia Libijska
+28.35960|29.42220|EG|14|Western Desert||Pustynia Zachodnia
+19.14032|31.70174|SD|28|Nubian Desert||Pustynia Nubijska
+27.20873|72.30916|IN|28|Thar Desert||Pustynia Thar
+40.19389|91.54549|CN|20|Lop Desert||Pustynia Lob
+30.90917|35.18441|IL|20|Negev||Negew
+28.13297|40.74932|SA|20|Nefud Desert||Pustynia Nefud
+22.64085|31.08947|EG|28|Nubian Desert||Pustynia Nubijska
+28.33403|70.81238|PK|14|Thar Desert||Pustynia Thar
+-22.62517|-69.32354|CL|20|Atacama Desert||Atakama
+26.53050|-7.79999|MR|14|Sahara Desert||Sahara
+39.52627|85.66694|CN|20|Taklamakan Desert||Takla Makan
+40.95203|-113.86440|US|20|Great Salt Lake Desert||Wielka Pustynia Słona (Utah)
+25.73942|-7.59469|MR|28|Sahara Desert||Sahara
+41.28221|101.89007|CN|28|Gobi Desert||Gobi
+12.60936|40.57724|ET|28|Danakil Depression||Kotlina Danakilska
+34.95898|-115.45718|US|20|Mojave Desert||Mojave
+22.69569|46.75765|SA|14|Arabian Desert||Pustynia Arabska
+-23.44526|15.10012|NA|20|Namib Desert||Namib
+-24.38311|123.23683|AU|14|Gibson Desert||Pustynia Gibsona
+24.15836|14.76725|LY|20|Sahara Desert||Sahara
+41.59194|64.12141|UZ|20|Kyzylkum Desert||Kyzył-kum
+24.58150|25.41003|EG|14|Libyan Desert||Pustynia Libijska
+-21.47213|20.62635|NA|14|Kalahari Desert||Kalahari
+-22.81518|15.05352|NA|28|Namib Desert||Namib
+29.00237|27.30816|EG|20|Western Desert||Pustynia Zachodnia
+22.45863|50.53546|SA|20|Rub' al Khali||Rub al-Chali
+27.83826|39.83039|SA|14|Nefud Desert||Pustynia Nefud
+31.08386|58.98379|IR|14|Dasht-e Lut||Pustynia Lut
+40.89932|64.11739|UZ|20|Kyzylkum Desert||Kyzył-kum
+26.71691|72.85125|IN|20|Thar Desert||Pustynia Thar
+28.48775|40.87720|SA|14|Nefud Desert||Pustynia Nefud
+27.53582|-7.10705|DZ|14|Sahara Desert||Sahara
+31.41692|60.01846|IR|28|Dasht-e Lut||Pustynia Lut
+25.86980|24.46875|LY|28|Sahara Desert||Sahara
+36.50829|-116.72561|US|14|Death Valley||Dolina Śmierci
+16.34220|9.41523|NE|14|Ténéré||Ténéré
+38.08165|86.71088|CN|28|Taklamakan Desert||Takla Makan
+-28.29218|127.96492|AU|28|Great Victoria Desert||Wielka Pustynia Wiktorii
+-24.05507|15.89055|NA|14|Namib Desert||Namib
+-25.80783|137.60864|AU|14|Simpson Desert||Pustynia Simpsona
+20.33246|11.99422|NE|14|Ténéré||Ténéré
+24.08209|45.42130|SA|20|Arabian Desert||Pustynia Arabska
+34.57581|53.34002|IR|28|Dasht-e Kavir||Wielka Pustynia Słona
+-28.37832|128.57958|AU|28|Great Victoria Desert||Wielka Pustynia Wiktorii
+22.72688|27.37166|EG|20|Libyan Desert||Pustynia Libijska
+22.58719|15.85222|TD|14|Sahara Desert||Sahara
+-26.57449|-70.44074|CL|14|Atacama Desert||Atakama
+29.55679|34.77005|EG|14|Negev||Negew
+13.55000|40.94675|ET|20|Danakil Depression||Kotlina Danakilska
+24.32036|43.10618|SA|20|Arabian Desert||Pustynia Arabska
+27.85515|14.47890|LY|28|Sahara Desert||Sahara
+26.13445|29.93868|EG|14|Western Desert||Pustynia Zachodnia
+24.63164|22.04497|LY|20|Sahara Desert||Sahara
+43.46169|95.79629|CN|14|Gobi Desert||Gobi
+31.68189|-111.70810|US|14|Sonoran Desert||Pustynia Sonora
+27.91446|73.43938|IN|14|Thar Desert||Pustynia Thar
+27.20374|26.14498|EG|20|Western Desert||Pustynia Zachodnia
+31.91682|-111.93418|US|28|Sonoran Desert||Pustynia Sonora

@@ -1,0 +1,239 @@
+AD|Andorra|Andora
+AE|United Arab Emirates|Zjednoczone Emiraty Arabskie
+AF|Afghanistan|Afganistan
+AG|Antigua and Barbuda|Antigua i Barbuda
+AI|Anguilla|Anguilla
+AL|Albania|Albania
+AM|Armenia|Armenia
+AO|Angola|Angola
+AQ|Antarctica|Antarktyda
+AR|Argentina|Argentyna
+AS|American Samoa|Samoa Amerykańskie
+AT|Austria|Austria
+AU|Australia|Australia
+AW|Aruba|Aruba
+AX|Åland|Wyspy Alandzkie
+AZ|Azerbaijan|Azerbejdżan
+BA|Bosnia and Herzegovina|Bośnia i Hercegowina
+BB|Barbados|Barbados
+BD|Bangladesh|Bangladesz
+BE|Belgium|Belgia
+BF|Burkina Faso|Burkina Faso
+BG|Bulgaria|Bułgaria
+BH|Bahrain|Bahrajn
+BI|Burundi|Burundi
+BJ|Benin|Benin
+BL|Saint Barthélemy|Saint-Barthélemy
+BM|Bermuda|Bermudy
+BN|Brunei|Brunei
+BO|Bolivia|Boliwia
+BR|Brazil|Brazylia
+BS|The Bahamas|Bahamy
+BT|Bhutan|Bhutan
+BW|Botswana|Botswana
+BY|Belarus|Białoruś
+BZ|Belize|Belize
+CA|Canada|Kanada
+CD|Democratic Republic of the Congo|Demokratyczna Republika Konga
+CF|Central African Republic|Republika Środkowoafrykańska
+CG|Republic of the Congo|Kongo
+CH|Switzerland|Szwajcaria
+CI|Ivory Coast|Wybrzeże Kości Słoniowej
+CK|Cook Islands|Wyspy Cooka
+CL|Chile|Chile
+CM|Cameroon|Kamerun
+CN|People's Republic of China|Chińska Republika Ludowa
+CO|Colombia|Kolumbia
+CR|Costa Rica|Kostaryka
+CU|Cuba|Kuba
+CV|Cape Verde|Republika Zielonego Przylądka
+CW|Curaçao|Curaçao
+CY|Cyprus|Cypr
+CZ|Czech Republic|Czechy
+DE|Germany|Niemcy
+DJ|Djibouti|Dżibuti
+DK|Denmark|Dania
+DM|Dominica|Dominika
+DO|Dominican Republic|Dominikana
+DZ|Algeria|Algieria
+EC|Ecuador|Ekwador
+EE|Estonia|Estonia
+EG|Egypt|Egipt
+EH|Western Sahara|Sahara Zachodnia
+ER|Eritrea|Erytrea
+ES|Spain|Hiszpania
+ET|Ethiopia|Etiopia
+FI|Finland|Finlandia
+FJ|Fiji|Fidżi
+FK|Falkland Islands|Falklandy
+FM|Federated States of Micronesia|Mikronezja
+FO|Faroe Islands|Wyspy Owcze
+FR|France|Francja
+GA|Gabon|Gabon
+GB|United Kingdom|Wielka Brytania
+GD|Grenada|Grenada
+GE|Georgia|Gruzja
+GG|Guernsey|Guernsey
+GH|Ghana|Ghana
+GI|Gibraltar|Gibraltar
+GL|Greenland|Grenlandia
+GM|The Gambia|Gambia
+GN|Guinea|Gwinea
+GQ|Equatorial Guinea|Gwinea Równikowa
+GR|Greece|Grecja
+GS|South Georgia and the South Sandwich Islands|Georgia Południowa i Sandwich Południowy
+GT|Guatemala|Gwatemala
+GU|Guam|Guam
+GW|Guinea-Bissau|Gwinea Bissau
+GY|Guyana|Gujana
+HK|Hong Kong|Hongkong
+HM|Heard Island and McDonald Islands|Wyspy Heard i McDonalda
+HN|Honduras|Honduras
+HR|Croatia|Chorwacja
+HT|Haiti|Haiti
+HU|Hungary|Węgry
+ID|Indonesia|Indonezja
+IE|Ireland|Irlandia
+IL|Israel|Izrael
+IM|Isle of Man|Wyspa Man
+IN|India|Indie
+IO|British Indian Ocean Territory|Brytyjskie Terytorium Oceanu Indyjskiego
+IQ|Iraq|Irak
+IR|Iran|Iran
+IS|Iceland|Islandia
+IT|Italy|Włochy
+JE|Jersey|Jersey
+JM|Jamaica|Jamajka
+JO|Jordan|Jordania
+JP|Japan|Japonia
+KE|Kenya|Kenia
+KG|Kyrgyzstan|Kirgistan
+KH|Cambodia|Kambodża
+KI|Kiribati|Kiribati
+KM|Comoros|Komory
+KN|Saint Kitts and Nevis|Saint Kitts i Nevis
+KP|North Korea|Korea Północna
+KR|South Korea|Korea Południowa
+KW|Kuwait|Kuwejt
+KY|Cayman Islands|Kajmany
+KZ|Kazakhstan|Kazachstan
+LA|Laos|Laos
+LB|Lebanon|Liban
+LC|Saint Lucia|Saint Lucia
+LI|Liechtenstein|Liechtenstein
+LK|Sri Lanka|Sri Lanka
+LR|Liberia|Liberia
+LS|Lesotho|Lesotho
+LT|Lithuania|Litwa
+LU|Luxembourg|Luksemburg
+LV|Latvia|Łotwa
+LY|Libya|Libia
+MA|Morocco|Maroko
+MC|Monaco|Monako
+MD|Moldova|Mołdawia
+ME|Montenegro|Czarnogóra
+MF|Saint Martin|Saint-Martin
+MG|Madagascar|Madagaskar
+MH|Marshall Islands|Wyspy Marshalla
+MK|North Macedonia|Macedonia Północna
+ML|Mali|Mali
+MM|Myanmar|Mjanma
+MN|Mongolia|Mongolia
+MO|Macau|Makau
+MP|Northern Mariana Islands|Mariany Północne
+MR|Mauritania|Mauretania
+MS|Montserrat|Montserrat
+MT|Malta|Malta
+MU|Mauritius|Mauritius
+MV|Maldives|Malediwy
+MW|Malawi|Malawi
+MX|Mexico|Meksyk
+MY|Malaysia|Malezja
+MZ|Mozambique|Mozambik
+NA|Namibia|Namibia
+NC|New Caledonia|Nowa Kaledonia
+NE|Niger|Niger
+NF|Norfolk Island|Norfolk
+NG|Nigeria|Nigeria
+NI|Nicaragua|Nikaragua
+NL|Netherlands|Holandia
+NO|Norway|Norwegia
+NP|Nepal|Nepal
+NR|Nauru|Nauru
+NU|Niue|Niue
+NZ|New Zealand|Nowa Zelandia
+OM|Oman|Oman
+PA|Panama|Panama
+PE|Peru|Peru
+PF|French Polynesia|Polinezja Francuska
+PG|Papua New Guinea|Papua-Nowa Gwinea
+PH|Philippines|Filipiny
+PK|Pakistan|Pakistan
+PL|Poland|Polska
+PM|Saint Pierre and Miquelon|Saint-Pierre i Miquelon
+PN|Pitcairn Islands|Pitcairn
+PR|Puerto Rico|Portoryko
+PS|Palestine|Palestyna
+PT|Portugal|Portugalia
+PW|Palau|Palau
+PY|Paraguay|Paragwaj
+QA|Qatar|Katar
+RO|Romania|Rumunia
+RS|Serbia|Serbia
+RU|Russia|Rosja
+RW|Rwanda|Rwanda
+SA|Saudi Arabia|Arabia Saudyjska
+SB|Solomon Islands|Wyspy Salomona
+SC|Seychelles|Seszele
+SD|Sudan|Sudan
+SE|Sweden|Szwecja
+SG|Singapore|Singapur
+SH|Saint Helena|Wyspa Świętej Heleny
+SI|Slovenia|Słowenia
+SK|Slovakia|Słowacja
+SL|Sierra Leone|Sierra Leone
+SM|San Marino|San Marino
+SN|Senegal|Senegal
+SO|Somalia|Somalia
+SR|Suriname|Surinam
+SS|South Sudan|Sudan Południowy
+ST|São Tomé and Príncipe|Wyspy Świętego Tomasza i Książęca
+SV|El Salvador|Salwador
+SX|Sint Maarten|Sint Maarten
+SY|Syria|Syria
+SZ|Eswatini|Eswatini
+TC|Turks and Caicos Islands|Turks i Caicos
+TD|Chad|Czad
+TF|French Southern and Antarctic Lands|Francuskie Terytoria Południowe i Antarktyczne
+TG|Togo|Togo
+TH|Thailand|Tajlandia
+TJ|Tajikistan|Tadżykistan
+TL|East Timor|Timor Wschodni
+TM|Turkmenistan|Turkmenistan
+TN|Tunisia|Tunezja
+TO|Tonga|Tonga
+TR|Turkey|Turcja
+TT|Trinidad and Tobago|Trynidad i Tobago
+TV|Tuvalu|Tuvalu
+TW|Taiwan|Republika Chińska
+TZ|Tanzania|Tanzania
+UA|Ukraine|Ukraina
+UG|Uganda|Uganda
+UM|United States Minor Outlying Islands|Dalekie Wyspy Mniejsze Stanów Zjednoczonych
+US|United States of America|Stany Zjednoczone
+UY|Uruguay|Urugwaj
+UZ|Uzbekistan|Uzbekistan
+VA|Vatican City|Watykan
+VC|Saint Vincent and the Grenadines|Saint Vincent i Grenadyny
+VE|Venezuela|Wenezuela
+VG|British Virgin Islands|Brytyjskie Wyspy Dziewicze
+VI|United States Virgin Islands|Wyspy Dziewicze Stanów Zjednoczonych
+VN|Vietnam|Wietnam
+VU|Vanuatu|Vanuatu
+WF|Wallis and Futuna|Wallis i Futuna
+WS|Samoa|Samoa
+XK|Kosovo|Kosowo
+YE|Yemen|Jemen
+ZA|South Africa|Południowa Afryka
+ZM|Zambia|Zambia
+ZW|Zimbabwe|Zimbabwe

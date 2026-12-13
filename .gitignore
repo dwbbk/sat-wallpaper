@@ -1,0 +1,7 @@
+dist/
+out/
+*.log
+config.json
+state.txt
+history.json
+log.txt*

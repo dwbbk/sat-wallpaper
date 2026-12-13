@@ -1,0 +1,18 @@
+{
+  "theme": "random",
+  "themes": ["random"],
+  "country": "",
+  "countries": [],
+  "continents": [],
+  "interval": 20,
+  "minimap": false,
+  "history": false,
+  "fact": false,
+  "hotkeys": false,
+  "night": { "enabled": false, "mode": "dark", "start": "20:00", "end": "06:00" },
+  "schedule": { "enabled": false, "hourlyCountry": false, "days": { "mon": "", "tue": "", "wed": "", "thu": "", "fri": "", "sat": "", "sun": "" } },
+  "caption": { "corner": "bl", "size": "m", "opacity": 69, "polish": false },
+  "minPop": 100000,
+  "autoUpdate": true,
+  "info": { "enabled": false, "fields": { "pop": true, "density": true, "area": true, "elev": true, "time": true, "founded": false, "mayor": false, "capital": false, "gdp": false, "hdi": false, "homicide": false } }
+}
