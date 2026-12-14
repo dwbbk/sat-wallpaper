@@ -50,6 +50,8 @@ public sealed class AppConfig
         public string Size { get; set; } = "m";    // s | m | l
         public int Opacity { get; set; } = 69;      // 0-100
         public bool Polish { get; set; }
+        /// <summary>Card look: orbital, midnight, neon, cyber, synthwave, terminal, minimal.</summary>
+        public string Style { get; set; } = "orbital";
     }
 
     public sealed class InfoConfig
@@ -127,6 +129,7 @@ public sealed class AppConfig
             if (Str(cap["size"]) is "s" or "m" or "l") c.Caption.Size = Str(cap["size"])!;
             if (Int(cap["opacity"]) is { } op && op is >= 0 and <= 100) c.Caption.Opacity = op;
             c.Caption.Polish = Bool(cap["polish"]) ?? false;
+            if (Str(cap["style"]) is { } sty && Rendering.CardStyles.Contains(sty)) c.Caption.Style = sty;
         }
         if (o["info"] is JsonObject info)
         {
@@ -160,7 +163,7 @@ public sealed class AppConfig
                 ["hourlyCountry"] = Schedule.HourlyCountry,
                 ["days"] = new JsonObject(Schedule.Days.Select(kv => KeyValuePair.Create(kv.Key, (JsonNode?)kv.Value))),
             },
-            ["caption"] = new JsonObject { ["corner"] = Caption.Corner, ["size"] = Caption.Size, ["opacity"] = Caption.Opacity, ["polish"] = Caption.Polish },
+            ["caption"] = new JsonObject { ["corner"] = Caption.Corner, ["size"] = Caption.Size, ["opacity"] = Caption.Opacity, ["polish"] = Caption.Polish, ["style"] = Caption.Style },
             ["minPop"] = MinPop,
             ["autoUpdate"] = AutoUpdate,
             ["info"] = new JsonObject

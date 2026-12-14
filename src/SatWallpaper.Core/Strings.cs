@@ -33,6 +33,7 @@ public static class Strings
         ["copyCoords"] = ("Copy coordinates", "Kopiuj współrzędne"),
         ["turnOff"] = ("Turn off (black wallpaper)", "Wyłącz (czarna tapeta)"),
         ["turnOn"] = ("Turn on", "Włącz"),
+        ["settings"] = ("Settings…", "Ustawienia…"),
         ["settingsFile"] = ("Edit settings file", "Edytuj plik ustawień"),
         ["openFolder"] = ("Open app folder", "Otwórz folder aplikacji"),
         ["quit"] = ("Quit", "Zakończ"),

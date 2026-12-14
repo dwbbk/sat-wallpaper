@@ -15,7 +15,8 @@ public interface IWallpaperSink
     void SetWallpaper(string path);
 }
 
-public sealed record Shown(Target Target, string File, PlaceFacts Facts, DateTime At, int Serial);
+/// <param name="Photo">the raw satellite image, used by the settings window for live previews</param>
+public sealed record Shown(Target Target, string File, PlaceFacts Facts, DateTime At, int Serial, byte[] Photo, string Source);
 
 public sealed record HistoryItem(long Ts, string Time, string Caption, string Name, string Region, double Lat, double Lon, double Zoom, string Theme);
 
@@ -59,7 +60,7 @@ public sealed class RotatorEngine : IDisposable
     public void ConfigChanged() { _reload = true; _wake.Release(); }
     public void SetEnabled(bool on) { Enabled = on; _wake.Release(); }
 
-    sealed record Prepared(Target Target, string File, PlaceFacts Facts, string Key, int Serial);
+    sealed record Prepared(Target Target, string File, PlaceFacts Facts, string Key, int Serial, byte[] Photo, string Source);
 
     public async Task RunAsync(CancellationToken ct)
     {
@@ -152,11 +153,12 @@ public sealed class RotatorEngine : IDisposable
         {
             Width = w, Height = h, WorkArea = work, Corner = cfg.Caption.Corner, Size = cfg.Caption.Size, Opacity = cfg.Caption.Opacity,
             Globe = cfg.Minimap, NightDim = night && !img.Source.Contains("Black Marble"), Lang = cfg.Lang, Source = img.Source, Serial = serial,
+            Style = CardStyles.Get(cfg.Caption.Style),
         });
         // PNG, not JPEG: Windows re-compresses JPEG wallpapers, which blurs the text and gradients
         var file = Path.Combine(_dir, $"pf_{DateTime.UtcNow:yyyyMMddHHmmssfff}.png");
         await File.WriteAllBytesAsync(file, OverlayRenderer.EncodePng(bmp), ct);
-        return new Prepared(t with { ZoomKm = img.WidthKm }, file, facts, key, serial);
+        return new Prepared(t with { ZoomKm = img.WidthKm }, file, facts, key, serial, img.Bytes, img.Source);
     }
 
     void Show(Prepared p, AppConfig cfg)
@@ -165,7 +167,7 @@ public sealed class RotatorEngine : IDisposable
         File.Move(p.File, file, overwrite: true);
         _sink.SetWallpaper(file);
         foreach (var old in Directory.EnumerateFiles(_dir, "wp_*.png").OrderDescending().Skip(2)) TryDelete(old);
-        var shown = new Shown(p.Target, file, p.Facts, DateTime.Now, p.Serial);
+        var shown = new Shown(p.Target, file, p.Facts, DateTime.Now, p.Serial, p.Photo, p.Source);
         Current = shown;
         WriteSerial();
         AddHistory(p.Target, cfg.History);

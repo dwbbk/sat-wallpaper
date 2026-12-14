@@ -15,7 +15,9 @@ sealed class TrayApp : ApplicationContext
 {
     readonly NotifyIcon _icon;
     readonly ContextMenuStrip _menu;
-    readonly ToolStripMenuItem _title, _region, _next, _maps, _copy, _toggle, _settings, _folder, _quit;
+    readonly ToolStripMenuItem _title, _region, _next, _maps, _copy, _toggle, _settings, _settingsFile, _folder, _quit;
+    readonly PlaceData _data;
+    SettingsForm? _settingsForm;
     readonly RotatorEngine _engine;
     readonly WindowsWallpaper _wallpaper = new();
     readonly HttpClient _http;
@@ -34,7 +36,7 @@ sealed class TrayApp : ApplicationContext
         _http = new HttpClient { Timeout = TimeSpan.FromSeconds(40) };
         _http.DefaultRequestHeaders.UserAgent.ParseAdd($"SatWallpaper/{Application.ProductVersion.Split('+')[0]} (+https://github.com/dwbbk/sat-wallpaper)");
 
-        var data = new PlaceData(PlaceData.LocateDataDir());
+        var data = _data = new PlaceData(PlaceData.LocateDataDir());
         var picker = new PlacePicker(data, new NominatimGeocoder(_http, Log.Write));
         _engine = new RotatorEngine(() => _cfg, picker, new PlaceInfoBuilder(data, _http, Log.Write), new ImageryClient(_http, Log.Write),
             _wallpaper, Paths.AppDir, Log.Write);
@@ -46,11 +48,12 @@ sealed class TrayApp : ApplicationContext
         _maps = new ToolStripMenuItem("", null, (_, _) => OpenMaps());
         _copy = new ToolStripMenuItem("", null, (_, _) => CopyCoords());
         _toggle = new ToolStripMenuItem("", null, (_, _) => Toggle()) { ShortcutKeyDisplayString = "Ctrl+Alt+B" };
-        _settings = new ToolStripMenuItem("", null, (_, _) => Open(EnsureConfigFile()));
+        _settings = new ToolStripMenuItem("", null, (_, _) => ShowSettings()) { Font = new Font("Segoe UI", 9f, FontStyle.Bold) };
+        _settingsFile = new ToolStripMenuItem("", null, (_, _) => Open(EnsureConfigFile()));
         _folder = new ToolStripMenuItem("", null, (_, _) => Open(Paths.AppDir));
         _quit = new ToolStripMenuItem("", null, (_, _) => ExitThread());
         _menu = new ContextMenuStrip { Renderer = new DarkRenderer(), ShowImageMargin = false, Padding = new Padding(4, 8, 4, 8) };
-        _menu.Items.AddRange([_title, _region, new ToolStripSeparator(), _next, _maps, _copy, new ToolStripSeparator(), _toggle, _settings, _folder, new ToolStripSeparator(), _quit]);
+        _menu.Items.AddRange([_title, _region, new ToolStripSeparator(), _next, _maps, _copy, new ToolStripSeparator(), _toggle, _settings, _settingsFile, _folder, new ToolStripSeparator(), _quit]);
         _menu.Opening += (_, _) => RefreshMenu();
 
         _icon = new NotifyIcon { Icon = LoadIcon(), Text = "Satellite Wallpaper", ContextMenuStrip = _menu, Visible = true };
@@ -78,6 +81,7 @@ sealed class TrayApp : ApplicationContext
         _engine.SetEnabled(on);
         if (!on) _wallpaper.SetBlack(Paths.AppDir);
         RefreshMenu();
+        if (!File.Exists(Paths.Config)) _ui.Post(_ => ShowSettings(), null); // first run: say hello with the settings
         Log.Write($"app started, v{Application.ProductVersion}");
         _ = Task.Run(async () =>
         {
@@ -97,7 +101,7 @@ sealed class TrayApp : ApplicationContext
         _region.Visible = _engine.Enabled;
         _next.Text = L("next"); _maps.Text = L("openMaps"); _copy.Text = L("copyCoords");
         _toggle.Text = _engine.Enabled ? L("turnOff") : L("turnOn");
-        _settings.Text = L("settingsFile"); _folder.Text = L("openFolder"); _quit.Text = L("quit");
+        _settings.Text = L("settings"); _settingsFile.Text = L("settingsFile"); _folder.Text = L("openFolder"); _quit.Text = L("quit");
         _next.Enabled = _maps.Enabled = _copy.Enabled = _engine.Enabled && cur is not null;
         if (cur is not null && _engine.Enabled) SetTooltip(cur.Target.Caption);
     }
@@ -132,6 +136,14 @@ sealed class TrayApp : ApplicationContext
     {
         if (_cfg.Hotkeys) _hotkeys.Enable(_engine.Next, Toggle, ShowMenu);
         else _hotkeys.Disable();
+    }
+
+    void ShowSettings()
+    {
+        if (_settingsForm is { IsDisposed: false }) { _settingsForm.Activate(); return; }
+        _settingsForm = new SettingsForm(AppConfig.Load(Paths.Config), _data, _engine);
+        _settingsForm.FormClosed += (_, _) => _settingsForm = null;
+        _settingsForm.Show();
     }
 
     void OpenMaps() { if (_engine.Current is { } c) Open(c.Target.MapsUrl); }

@@ -115,3 +115,29 @@ public class EngineTests
         while (!cond()) await Task.Delay(50, ct);
     }
 }
+
+public class StyleTests
+{
+    public static IEnumerable<object[]> Styles => CardStyles.All.Select(s => new object[] { s.Key });
+
+    [Theory]
+    [MemberData(nameof(Styles))]
+    public void Every_style_renders_and_changes_the_card_area(string key)
+    {
+        using var photo = new SKBitmap(320, 180);
+        photo.Erase(new SKColor(200, 200, 200));
+        var t = new Target { Lat = 64.1, Lon = -21.9, ZoomKm = 12, Theme = "cities", Name = "Reykjavík", Region = "Iceland", CountryCode = "IS" };
+        var facts = new PlaceFacts([new("pop", "139,875", "Population")], 20, "21:58", "UTC+0", "");
+        using var bmp = OverlayRenderer.Render(photo, t, facts, new RenderOptions { Width = 1280, Height = 720, Style = CardStyles.Get(key) });
+        Assert.True(bmp.GetPixel(60, 690).Red < 190, "the corner under the card should not be the raw photo");
+    }
+
+    [Fact]
+    public void Style_is_saved_and_unknown_styles_fall_back()
+    {
+        var c = new AppConfig(); c.Caption.Style = "cyber";
+        Assert.Equal("cyber", AppConfig.Parse(c.ToJson()).Caption.Style);
+        Assert.Equal("orbital", AppConfig.Parse("""{ "caption": { "style": "vaporware" } }""").Caption.Style);
+        Assert.Equal("orbital", CardStyles.Get("nope").Key);
+    }
+}

@@ -21,6 +21,12 @@ Na gałęzi `dotnet-rebuild` powstaje nowa wersja aplikacji: jeden program .NET 
 
 ![Podgląd wersji 2](docs/v2-preview-mountain.jpg)
 
+Siedem stylów karty do wyboru w oknie ustawień: Orbita, Północ, Neon, Cyber, Synthwave, Terminal i Minimalny.
+
+![Style karty](docs/v2-styles.jpg)
+
+Okno ustawień (menu w zasobniku → Ustawienia…) ma podgląd na żywo na aktualnym zdjęciu oraz zakładki: Wygląd, Miejsca, Informacje, Czas i noc, Harmonogram, System (autostart, skróty klawiszowe).
+
 Najważniejsze zmiany pod maską:
 
 - jeden proces: następne zdjęcie przygotowuje się w tle, bez uruchamiania nowego PowerShella co kilkanaście sekund; dane są wczytywane raz,

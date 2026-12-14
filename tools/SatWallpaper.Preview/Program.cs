@@ -1,5 +1,5 @@
 // Renders the caption card over a local photo, without any network access.
-// Usage: dotnet run --project tools/SatWallpaper.Preview -- <photo.jpg> <out.png> [corner] [lang]
+// Usage: dotnet run --project tools/SatWallpaper.Preview -- <photo.jpg> <out.png> [corner] [lang] [mountain|city] [style]
 using SatWallpaper.Core.Info;
 using SatWallpaper.Core.Places;
 using SatWallpaper.Core.Rendering;
@@ -10,6 +10,7 @@ var outPath = args.Length > 1 ? args[1] : "preview.png";
 var corner = args.Length > 2 ? args[2] : "bl";
 var lang = args.Length > 3 ? args[3] : "en";
 var city = args.Length > 4 && args[4] == "city";
+var style = CardStyles.Get(args.Length > 5 ? args[5] : "orbital");
 
 using var photo = SKBitmap.Decode(photoPath);
 var t = city
@@ -22,7 +23,7 @@ var facts = city
 using var bmp = OverlayRenderer.Render(photo, t, facts, new RenderOptions
 {
     Width = 1920, Height = 1080, WorkArea = new SKRectI(0, 0, 1920, 1032), Corner = corner, Lang = lang, Serial = 412,
-    UtcNow = new DateTime(2026, 12, 14, 20, 58, 0, DateTimeKind.Utc),
+    UtcNow = new DateTime(2026, 12, 14, 20, 58, 0, DateTimeKind.Utc), Style = style,
 });
 File.WriteAllBytes(outPath, OverlayRenderer.EncodePng(bmp));
 Console.WriteLine("wrote " + outPath);

@@ -1,4 +1,5 @@
 using System.Globalization;
+using SatWallpaper.Core.Data;
 using SatWallpaper.Core.Info;
 using SatWallpaper.Core.Places;
 using SkiaSharp;
@@ -22,20 +23,22 @@ public sealed record RenderOptions
     /// <summary>Running number of shown places, displayed as #0412.</summary>
     public int Serial { get; init; }
     public DateTime UtcNow { get; init; } = DateTime.UtcNow;
+    public CardStyle Style { get; init; } = CardStyles.Orbital;
 }
 
 /// <summary>
-/// Draws the photo and the "orbital telemetry" caption card: frosted glass over a soft
-/// vignette, monospace status line, large place name, coordinates, a strip of key numbers,
-/// an optional one-line fact, and a small globe with the day/night terminator.
+/// Draws the photo and the caption card: a status line, large place name, region, coordinates,
+/// a strip of key numbers, an optional fact and a small globe with the day/night terminator.
+/// The look (glass, neon, cyber, terminal…) comes from a <see cref="CardStyle"/>.
 /// </summary>
 public static class OverlayRenderer
 {
-    public static readonly SKColor Accent = new(0xFF, 0xB8, 0x4D);
+    public static SKColor Accent => CardStyles.Orbital.Accent;
     static readonly CultureInfo Inv = CultureInfo.InvariantCulture;
 
     public static SKBitmap Render(SKBitmap photo, Target t, PlaceFacts facts, RenderOptions o)
     {
+        var st = o.Style;
         int W = o.Width, H = o.Height;
         var bmp = new SKBitmap(W, H, SKColorType.Rgba8888, SKAlphaType.Premul);
         using var canvas = new SKCanvas(bmp);
@@ -56,32 +59,35 @@ public static class OverlayRenderer
         var margin = 64 * H / 1080f;
 
         // ---- fonts
-        using var fTag = new SKFont(Fonts.MonoMedium, 14 * s) { Subpixel = true, Edging = SKFontEdging.SubpixelAntialias };
-        using var fName = new SKFont(Fonts.Display, 58 * s) { Subpixel = true, Edging = SKFontEdging.SubpixelAntialias };
-        using var fRegion = new SKFont(Fonts.Text, 21 * s) { Subpixel = true, Edging = SKFontEdging.SubpixelAntialias };
-        using var fCoord = new SKFont(Fonts.Mono, 15 * s) { Subpixel = true, Edging = SKFontEdging.SubpixelAntialias };
-        using var fNum = new SKFont(Fonts.DisplayMedium, 30 * s) { Subpixel = true, Edging = SKFontEdging.SubpixelAntialias };
-        using var fLab = new SKFont(Fonts.Mono, 12 * s) { Subpixel = true, Edging = SKFontEdging.SubpixelAntialias };
-        using var fFact = new SKFont(Fonts.Italic, 17 * s) { Subpixel = true, Edging = SKFontEdging.SubpixelAntialias };
+        SKFont F(SKTypeface tf, float size) => new(tf, size * s) { Subpixel = true, Edging = SKFontEdging.SubpixelAntialias };
+        using var fTag = F(Fonts.MonoMedium, 14);
+        using var fName = st.MonoName ? F(Fonts.MonoMedium, 46) : F(Fonts.Display, 58);
+        using var fRegion = F(st.MonoName ? Fonts.Mono : Fonts.Text, st.MonoName ? 18 : 21);
+        using var fCoord = F(Fonts.Mono, 15);
+        using var fNum = st.MonoName ? F(Fonts.MonoMedium, 26) : F(Fonts.DisplayMedium, 30);
+        using var fLab = F(Fonts.Mono, 12);
+        using var fFact = F(st.MonoName ? Fonts.Mono : Fonts.Italic, st.MonoName ? 15 : 17);
 
         // ---- content
         var pad = 36 * s;
         var maxText = 760 * s;
-        var theme = Data.ThemeCatalog.Contains(t.Theme) ? Data.ThemeCatalog.Get(t.Theme).En.ToUpperInvariant() : t.Theme.ToUpperInvariant();
-        if (t.Theme == "random") theme = o.Lang == "pl" ? "LOSOWE MIEJSCE" : "RANDOM PLACE";
-        else if (o.Lang == "pl") theme = Data.ThemeCatalog.Get(t.Theme).Pl.ToUpperInvariant();
-        var status = string.Join("  ·  ", new[] { Strings.Get(o.Lang, o.NightDim || o.Source.Contains("Black Marble") ? "night" : "live"), theme, $"#{o.Serial:0000}" });
+        var theme = t.Theme == "random"
+            ? (o.Lang == "pl" ? "LOSOWE MIEJSCE" : "RANDOM PLACE")
+            : ThemeCatalog.Contains(t.Theme) ? ThemeCatalog.Get(t.Theme).Label(o.Lang).ToUpperInvariant() : t.Theme.ToUpperInvariant();
+        var live = Strings.Get(o.Lang, o.NightDim || o.Source.Contains("Black Marble") ? "night" : "live");
+        var status = $"{live}  ·  {theme}  ·  ";
+        var serial = $"#{o.Serial:0000}";
         var clock = facts.LocalTime.Length > 0 ? $"{facts.LocalTime} {facts.UtcOffset}" : "";
 
-        var name = t.Name;
-        while (fName.Size > 40 * s && fName.MeasureText(name) > maxText) fName.Size -= 2 * s;
+        var name = st.NamePrefix + (st.UpperName ? t.Name.ToUpperInvariant() : t.Name);
+        while (fName.Size > 36 * s && fName.MeasureText(name) > maxText) fName.Size -= 2 * s;
         name = Ellipsize(name, fName, maxText);
-        var region = Ellipsize(t.Region, fRegion, maxText);
-        var coord = Coord(t.Lat, t.Lon) + (facts.ElevationM is { } e && !facts.Stats.Any(x => x.Key == "elev") ? "   ↑ " + e.ToString("#,0", PlaceInfoBuilder.NumberFormat(o.Lang)) + " m" : "");
+        var region = Ellipsize(st.UpperName ? t.Region.ToUpperInvariant() : t.Region, fRegion, maxText);
+        var coord = Coord(t.Lat, t.Lon) + (facts.ElevationM is { } e && !facts.Stats.Any(x => x.Key == "elev")
+            ? "   ↑ " + e.ToString("#,0", PlaceInfoBuilder.NumberFormat(o.Lang)) + " m" : "");
 
-        // stats strip, wrapped into rows
         var colGap = 40 * s;
-        var cols = facts.Stats.Select(st => (st, w: Math.Max(fNum.MeasureText(st.Value), fLab.MeasureText(st.Label.ToUpperInvariant())))).ToList();
+        var cols = facts.Stats.Select(x => (st: x, w: Math.Max(fNum.MeasureText(x.Value), fLab.MeasureText(x.Label.ToUpperInvariant())))).ToList();
         var statRows = new List<List<(Stat st, float w)>>();
         foreach (var c in cols)
         {
@@ -94,17 +100,17 @@ public static class OverlayRenderer
         var globeD = o.Globe ? (int)(150 * s) : 0;
         var globeGap = o.Globe ? 40 * s : 0;
         float headW = new[] { fName.MeasureText(name), fRegion.MeasureText(region), fCoord.MeasureText(coord) }.Max();
-        float tagW = fTag.MeasureText(status) + 18 * s + (clock.Length > 0 ? 40 * s + fTag.MeasureText(clock) : 0);
+        float tagW = fTag.MeasureText(status + serial) + 18 * s + (clock.Length > 0 ? 40 * s + fTag.MeasureText(clock) : 0);
         float statsW = statRows.Count == 0 ? 0 : statRows.Max(r => r.Sum(x => x.w) + colGap * (r.Count - 1));
         float factW = factLines.Count == 0 ? 0 : factLines.Max(l => fFact.MeasureText(l));
         var innerW = Math.Max(Math.Max(headW + globeGap + globeD, tagW), Math.Max(statsW, factW));
         var cardW = innerW + 2 * pad;
 
-        float tagH = 30 * s, nameH = 66 * s, regionH = 34 * s, coordH = 26 * s;
+        float tagH = 30 * s, nameH = (st.MonoName ? 58 : 66) * s, regionH = 34 * s, coordH = 26 * s;
         var headH = tagH + nameH + regionH + coordH;
         var statsH = statRows.Count == 0 ? 0 : 22 * s + statRows.Count * 64 * s;
         var factH = factLines.Count == 0 ? 0 : 16 * s + factLines.Count * 26 * s;
-        var globeBlock = o.Globe ? Math.Max(0, globeD + 8 * s - (headH - tagH)) : 0; // globe may be taller than the text head
+        var globeBlock = o.Globe ? Math.Max(0, globeD + 8 * s - (headH - tagH)) : 0;
         var cardH = pad * 0.85f + headH + globeBlock + statsH + factH + pad * 0.9f;
 
         var right = o.Corner is "br" or "tr";
@@ -112,118 +118,190 @@ public static class OverlayRenderer
         var x0 = right ? work.Right - margin - cardW : work.Left + margin;
         var y0 = top ? work.Top + margin : work.Bottom - margin - cardH;
         var card = SKRect.Create(x0, y0, cardW, cardH);
-        var radius = 22 * s;
+        using var shape = CardPath(card, st.Radius * s, st.Chamfer * s);
 
-        // ---- vignette towards the card's corner, so text stays readable on bright scenes
+        // ---- vignette towards the card's corner
         var vc = new SKPoint(right ? W : 0, top ? 0 : H);
+        var vg = st.Vignette;
         using (var vig = new SKPaint
         {
-            Shader = SKShader.CreateRadialGradient(vc, Math.Max(cardW, cardH) * 1.9f,
-                [new SKColor(4, 6, 10, 150), new SKColor(4, 6, 10, 60), SKColors.Transparent], [0f, 0.55f, 1f], SKShaderTileMode.Clamp),
+            Shader = SKShader.CreateRadialGradient(vc, Math.Max(cardW, cardH) * (st.NoCard ? 2.2f : 1.9f),
+                [vg.WithAlpha(st.NoCard ? (byte)170 : (byte)150), vg.WithAlpha(60), SKColors.Transparent], [0f, 0.55f, 1f], SKShaderTileMode.Clamp),
         })
             canvas.DrawRect(0, 0, W, H, vig);
 
-        // ---- frosted glass: blur what is behind the card, then tint
-        using (var snap = SKImage.FromBitmap(bmp))
-        using (var rr = new SKRoundRect(card, radius))
-        {
-            canvas.Save();
-            canvas.ClipRoundRect(rr, antialias: true);
-            using (var blur = new SKPaint { ImageFilter = SKImageFilter.CreateBlur(28 * s, 28 * s, SKShaderTileMode.Clamp) })
-                canvas.DrawImage(snap, 0, 0, blur);
-            var tint = (byte)Math.Clamp(o.Opacity / 100.0 * 0.8 * 255, 0, 255);
-            using (var p = new SKPaint { Color = new SKColor(10, 13, 20, tint) }) canvas.DrawRect(card, p);
-            // faint top sheen
-            using (var sheen = new SKPaint
-            {
-                Shader = SKShader.CreateLinearGradient(new SKPoint(card.Left, card.Top), new SKPoint(card.Left, card.Top + cardH * 0.5f),
-                    [new SKColor(255, 255, 255, 14), SKColors.Transparent], SKShaderTileMode.Clamp),
-            })
-                canvas.DrawRect(card, sheen);
-            canvas.Restore();
-            using var border = new SKPaint { Color = new SKColor(255, 255, 255, 36), IsStroke = true, StrokeWidth = Math.Max(1, s), IsAntialias = true };
-            canvas.DrawRoundRect(rr, border);
-        }
+        if (!st.NoCard) DrawCard(canvas, bmp, card, shape, st, o, s);
 
-        using var white = new SKPaint { Color = SKColors.White, IsAntialias = true };
-        SKPaint Alpha(byte a) => new() { Color = new SKColor(255, 255, 255, a), IsAntialias = true };
-        using var accent = new SKPaint { Color = Accent, IsAntialias = true };
+        // ---- text helpers
+        void Text(string text, float x, float y, SKTextAlign align, SKFont font, SKColor color, SKColor? glow = null)
+        {
+            if (st.NoCard)
+                using (var sh = new SKPaint { Color = new SKColor(0, 0, 0, 170), IsAntialias = true, MaskFilter = SKMaskFilter.CreateBlur(SKBlurStyle.Normal, 3 * s) })
+                    canvas.DrawText(text, x + 1.5f * s, y + 2 * s, align, font, sh);
+            if (glow is { } g)
+                using (var gp = new SKPaint { Color = g, IsAntialias = true, MaskFilter = SKMaskFilter.CreateBlur(SKBlurStyle.Normal, 9 * s) })
+                    canvas.DrawText(text, x, y, align, font, gp);
+            using var p = new SKPaint { Color = color, IsAntialias = true };
+            canvas.DrawText(text, x, y, align, font, p);
+        }
+        SKColor Txt(byte a) => st.Text.WithAlpha(a);
+        var accent2 = st.Accent2 ?? st.Accent;
 
         var px = card.Left + pad;
         var y = card.Top + pad * 0.85f;
 
         // status line
-        canvas.DrawCircle(px + 4.5f * s, y + 8 * s, 4.5f * s, accent);
-        canvas.DrawText(status, px + 18 * s, y + 13 * s, SKTextAlign.Left, fTag, accent);
-        if (clock.Length > 0)
-            using (var a = Alpha(140)) canvas.DrawText(clock, card.Right - pad, y + 13 * s, SKTextAlign.Right, fTag, a);
+        using (var dot = new SKPaint { Color = st.Accent, IsAntialias = true })
+        {
+            if (st.Chamfer > 0 || st.MonoName) canvas.DrawRect(px, y + 3.5f * s, 9 * s, 9 * s, dot);
+            else canvas.DrawCircle(px + 4.5f * s, y + 8 * s, 4.5f * s, dot);
+        }
+        Text(status, px + 18 * s, y + 13 * s, SKTextAlign.Left, fTag, st.Accent);
+        Text(serial, px + 18 * s + fTag.MeasureText(status), y + 13 * s, SKTextAlign.Left, fTag, accent2);
+        if (clock.Length > 0) Text(clock, card.Right - pad, y + 13 * s, SKTextAlign.Right, fTag, st.Accent2 is null ? Txt(140) : accent2.WithAlpha(200));
         y += tagH;
 
-        // name / region / coordinates
-        canvas.DrawText(name, px, y + 50 * s, SKTextAlign.Left, fName, white);
+        Text(name, px, y + (st.MonoName ? 44 : 50) * s, SKTextAlign.Left, fName, Txt(255), st.NameGlow);
         y += nameH;
-        using (var a = Alpha(195)) canvas.DrawText(region, px, y + 22 * s, SKTextAlign.Left, fRegion, a);
+        Text(region, px, y + 22 * s, SKTextAlign.Left, fRegion, Txt(195));
         y += regionH;
-        using (var a = Alpha(150)) canvas.DrawText(coord, px, y + 16 * s, SKTextAlign.Left, fCoord, a);
+        Text(coord, px, y + 16 * s, SKTextAlign.Left, fCoord, Txt(150));
         y += coordH;
 
-        // globe, top-right of the card next to the head block
         if (o.Globe)
         {
             var gx = card.Right - pad - globeD;
             var gy = card.Top + pad * 0.85f + tagH + 4 * s;
-            using var g = Globe.Render(globeD, t.Lat, t.Lon, o.UtcNow);
+            using var g = Globe.Render(globeD, t.Lat, t.Lon, o.UtcNow, st.Globe);
             canvas.DrawBitmap(g, gx, gy);
             var R = globeD / 2f;
-            using (var ring = new SKPaint { Color = new SKColor(255, 255, 255, 60), IsStroke = true, StrokeWidth = Math.Max(1, s), IsAntialias = true })
+            using (var ring = new SKPaint { Color = (st.Border.Length > 1 || st.Brackets ? st.Accent : SKColors.White).WithAlpha(70), IsStroke = true, StrokeWidth = Math.Max(1, s), IsAntialias = true })
                 canvas.DrawCircle(gx + R, gy + R, R - 0.5f, ring);
             var (mx, my) = Globe.Project(t.Lat, t.Lon, Globe.ViewLat(t.Lat), t.Lon);
             float cx = gx + R + (float)mx * R, cy = gy + R + (float)my * R;
-            foreach (var (rad, alpha) in new[] { (15f, (byte)55), (9.5f, (byte)110) })
-                using (var ping = new SKPaint { Color = Accent.WithAlpha(alpha), IsStroke = true, StrokeWidth = Math.Max(1, 1.2f * s), IsAntialias = true })
+            var marker = st.Key switch
+            {
+                "cyber" => accent2,
+                "neon" => accent2,
+                "minimal" or "midnight" => new SKColor(0xFF, 0x5A, 0x4D),
+                _ => st.Accent,
+            };
+            foreach (var (rad, alpha) in new[] { (15f, (byte)60), (9.5f, (byte)120) })
+                using (var ping = new SKPaint { Color = marker.WithAlpha(alpha), IsStroke = true, StrokeWidth = Math.Max(1, 1.2f * s), IsAntialias = true })
                     canvas.DrawCircle(cx, cy, rad * s, ping);
-            canvas.DrawCircle(cx, cy, 4.2f * s, accent);
+            using (var mp = new SKPaint { Color = marker, IsAntialias = true }) canvas.DrawCircle(cx, cy, 4.2f * s, mp);
             y += globeBlock;
         }
 
-        // stats
         if (statRows.Count > 0)
         {
             y += 10 * s;
-            using (var line = new SKPaint { Color = new SKColor(255, 255, 255, 38), StrokeWidth = Math.Max(1, s) })
+            using (var line = new SKPaint { Color = (st.Border.Length > 1 || st.Brackets ? st.Accent : st.Text).WithAlpha(st.Brackets ? (byte)90 : (byte)38), StrokeWidth = Math.Max(1, s) })
+            {
+                if (st.Brackets) line.PathEffect = SKPathEffect.CreateDash([6 * s, 4 * s], 0);
                 canvas.DrawLine(px, y, card.Right - pad, y, line);
+            }
             y += 12 * s;
-            using var lab = Alpha(125);
-            using var val = Alpha(242);
             foreach (var row in statRows)
             {
                 var sx = px;
-                foreach (var (st, w) in row)
+                foreach (var (stat, w) in row)
                 {
-                    canvas.DrawText(st.Value, sx, y + 32 * s, SKTextAlign.Left, fNum, val);
-                    canvas.DrawText(st.Label.ToUpperInvariant(), sx, y + 52 * s, SKTextAlign.Left, fLab, lab);
+                    Text(stat.Value, sx, y + 32 * s, SKTextAlign.Left, fNum, Txt(242));
+                    Text(stat.Label.ToUpperInvariant(), sx, y + 52 * s, SKTextAlign.Left, fLab, st.Accent2 is null ? Txt(125) : st.Accent.WithAlpha(170));
                     sx += w + colGap;
                 }
                 y += 64 * s;
             }
         }
 
-        // fact
         if (factLines.Count > 0)
         {
             y += 16 * s;
-            using var a = Alpha(175);
-            foreach (var l in factLines) { canvas.DrawText(l, px, y + 18 * s, SKTextAlign.Left, fFact, a); y += 26 * s; }
+            foreach (var l in factLines) { Text(l, px, y + 18 * s, SKTextAlign.Left, fFact, Txt(175)); y += 26 * s; }
         }
 
         // attribution, tiny, opposite bottom corner
         using (var fAttr = new SKFont(Fonts.Text, 11 * H / 1080f))
-        using (var a = Alpha(110))
+        using (var a = new SKPaint { Color = new SKColor(255, 255, 255, 110), IsAntialias = true })
         {
             var attr = o.Source.Contains("Black Marble") ? "Imagery: NASA GIBS / Black Marble" : "Imagery © Esri, Maxar, Earthstar Geographics";
             canvas.DrawText(attr, right ? work.Left + 16 : work.Right - 16, work.Bottom - 12, right ? SKTextAlign.Left : SKTextAlign.Right, fAttr, a);
         }
         return bmp;
+    }
+
+    static void DrawCard(SKCanvas canvas, SKBitmap bmp, SKRect card, SKPath shape, CardStyle st, RenderOptions o, float s)
+    {
+        canvas.Save();
+        canvas.ClipPath(shape, antialias: true);
+        if (st.Blur)
+            using (var snap = SKImage.FromBitmap(bmp))
+            using (var blur = new SKPaint { ImageFilter = SKImageFilter.CreateBlur(st.BlurSigma * s, st.BlurSigma * s, SKShaderTileMode.Clamp) })
+                canvas.DrawImage(snap, 0, 0, blur);
+        var tint = (byte)Math.Clamp(o.Opacity / 100.0 * st.TintStrength * 255, 0, 255);
+        using (var p = new SKPaint
+        {
+            Shader = SKShader.CreateLinearGradient(new SKPoint(card.Left, card.Top), new SKPoint(card.Left, card.Bottom),
+                [st.TintTop.WithAlpha(tint), st.TintBottom.WithAlpha(tint)], SKShaderTileMode.Clamp),
+        })
+            canvas.DrawRect(card, p);
+        if (st.Sheen)
+            using (var sheen = new SKPaint
+            {
+                Shader = SKShader.CreateLinearGradient(new SKPoint(card.Left, card.Top), new SKPoint(card.Left, card.Top + card.Height * 0.5f),
+                    [new SKColor(255, 255, 255, 14), SKColors.Transparent], SKShaderTileMode.Clamp),
+            })
+                canvas.DrawRect(card, sheen);
+        if (st.Scanlines)
+            using (var sl = new SKPaint { Color = new SKColor(0, 0, 0, 60), StrokeWidth = Math.Max(1, s) })
+                for (var yy = card.Top; yy < card.Bottom; yy += 3 * Math.Max(1, s)) canvas.DrawLine(card.Left, yy, card.Right, yy, sl);
+        canvas.Restore();
+
+        SKPaint BorderPaint(float width)
+        {
+            var p = new SKPaint { IsStroke = true, StrokeWidth = Math.Max(1, width * s), IsAntialias = true };
+            if (st.Border.Length > 1)
+                p.Shader = SKShader.CreateLinearGradient(new SKPoint(card.Left, card.Top), new SKPoint(card.Right, card.Bottom), st.Border, SKShaderTileMode.Clamp);
+            else p.Color = st.Border[0];
+            return p;
+        }
+        if (st.BorderGlow > 0)
+            using (var glow = BorderPaint(st.BorderWidth * 3))
+            {
+                glow.MaskFilter = SKMaskFilter.CreateBlur(SKBlurStyle.Normal, st.BorderGlow * s);
+                canvas.DrawPath(shape, glow);
+            }
+        using (var border = BorderPaint(st.BorderWidth)) canvas.DrawPath(shape, border);
+
+        if (st.Brackets)
+        {
+            using var b = new SKPaint { Color = st.Accent, IsStroke = true, StrokeWidth = 2.5f * s, IsAntialias = true, StrokeCap = SKStrokeCap.Square };
+            float g = 8 * s, l = 22 * s;
+            var r = SKRect.Inflate(card, g, g);
+            canvas.DrawLine(r.Right - l, r.Top, r.Right, r.Top, b); canvas.DrawLine(r.Right, r.Top, r.Right, r.Top + l, b);
+            canvas.DrawLine(r.Left, r.Bottom - l, r.Left, r.Bottom, b); canvas.DrawLine(r.Left, r.Bottom, r.Left + l, r.Bottom, b);
+            // small accent bar on the top edge, next to the chamfer
+            using var bar = new SKPaint { Color = st.Accent2 ?? st.Accent, IsAntialias = true };
+            canvas.DrawRect(card.Left + st.Chamfer * s + 10 * s, card.Top - 1.5f * s, 60 * s, 3 * s, bar);
+        }
+    }
+
+    static SKPath CardPath(SKRect r, float radius, float chamfer)
+    {
+        var p = new SKPath();
+        if (chamfer > 0)
+        {
+            p.MoveTo(r.Left + chamfer, r.Top);
+            p.LineTo(r.Right, r.Top);
+            p.LineTo(r.Right, r.Bottom - chamfer);
+            p.LineTo(r.Right - chamfer, r.Bottom);
+            p.LineTo(r.Left, r.Bottom);
+            p.LineTo(r.Left, r.Top + chamfer);
+            p.Close();
+        }
+        else p.AddRoundRect(r, radius, radius);
+        return p;
     }
 
     public static string Coord(double lat, double lon) =>
