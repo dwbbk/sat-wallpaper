@@ -22,7 +22,8 @@
     <PackageReference Include="System.Management" Version="8.0.0" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="..\..\app\data\*.txt" Link="data\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" ExcludeFromSingleFile="true" />
+    <!-- the place data travels inside the exe and is unpacked to %LOCALAPPDATA%\SatWallpaper\data-v2 on first start -->
+    <EmbeddedResource Include="..\..\app\data\*.txt" LogicalName="data/%(Filename)%(Extension)" />
     <EmbeddedResource Include="..\..\app\globe.ico" LogicalName="globe.ico" />
   </ItemGroup>
   <!-- debug symbols of dependencies (libSkiaSharp.pdb is ~80 MB) do not belong in the release -->

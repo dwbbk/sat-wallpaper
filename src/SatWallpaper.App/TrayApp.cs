@@ -15,7 +15,7 @@ sealed class TrayApp : ApplicationContext
 {
     readonly NotifyIcon _icon;
     readonly ContextMenuStrip _menu;
-    readonly ToolStripMenuItem _title, _region, _next, _maps, _copy, _toggle, _settings, _settingsFile, _folder, _quit;
+    readonly ToolStripMenuItem _version, _title, _region, _next, _maps, _copy, _toggle, _settings, _settingsFile, _folder, _quit;
     readonly PlaceData _data;
     SettingsForm? _settingsForm;
     readonly RotatorEngine _engine;
@@ -36,7 +36,7 @@ sealed class TrayApp : ApplicationContext
         _http = new HttpClient { Timeout = TimeSpan.FromSeconds(40) };
         _http.DefaultRequestHeaders.UserAgent.ParseAdd($"SatWallpaper/{Application.ProductVersion.Split('+')[0]} (+https://github.com/dwbbk/sat-wallpaper)");
 
-        var data = _data = new PlaceData(PlaceData.LocateDataDir());
+        var data = _data = new PlaceData(Paths.DataDir);
         var picker = new PlacePicker(data, new NominatimGeocoder(_http, Log.Write));
         _engine = new RotatorEngine(() => _cfg, picker, new PlaceInfoBuilder(data, _http, Log.Write), new ImageryClient(_http, Log.Write),
             _wallpaper, Paths.AppDir, Log.Write);
@@ -52,8 +52,9 @@ sealed class TrayApp : ApplicationContext
         _settingsFile = new ToolStripMenuItem("", null, (_, _) => Open(EnsureConfigFile()));
         _folder = new ToolStripMenuItem("", null, (_, _) => Open(Paths.AppDir));
         _quit = new ToolStripMenuItem("", null, (_, _) => ExitThread());
+        _version = new ToolStripMenuItem("v" + Paths.Version) { Enabled = false, Font = new Font("Consolas", 8f) };
         _menu = new ContextMenuStrip { Renderer = new DarkRenderer(), ShowImageMargin = false, Padding = new Padding(4, 8, 4, 8) };
-        _menu.Items.AddRange([_title, _region, new ToolStripSeparator(), _next, _maps, _copy, new ToolStripSeparator(), _toggle, _settings, _settingsFile, _folder, new ToolStripSeparator(), _quit]);
+        _menu.Items.AddRange([_title, _region, new ToolStripSeparator(), _next, _maps, _copy, new ToolStripSeparator(), _toggle, _settings, _settingsFile, _folder, new ToolStripSeparator(), _quit, _version]);
         _menu.Opening += (_, _) => RefreshMenu();
 
         _icon = new NotifyIcon { Icon = LoadIcon(), Text = "Satellite Wallpaper", ContextMenuStrip = _menu, Visible = true };
@@ -82,7 +83,7 @@ sealed class TrayApp : ApplicationContext
         if (!on) _wallpaper.SetBlack(Paths.AppDir);
         RefreshMenu();
         if (!File.Exists(Paths.Config)) _ui.Post(_ => ShowSettings(), null); // first run: say hello with the settings
-        Log.Write($"app started, v{Application.ProductVersion}");
+        Log.Write($"app started, v{Application.ProductVersion}, data in {Paths.DataDir}");
         _ = Task.Run(async () =>
         {
             try { await _engine.RunAsync(_cts.Token); }

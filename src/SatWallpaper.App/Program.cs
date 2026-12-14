@@ -19,9 +19,22 @@ static class Program
             return;
         }
         Paths.Init();
-        StopLegacyScripts();
         ApplicationConfiguration.Initialize();
-        Application.Run(new TrayApp());
+        Application.SetUnhandledExceptionMode(UnhandledExceptionMode.CatchException);
+        Application.ThreadException += (_, e) => Log.Write("UI error: " + e.Exception);
+        AppDomain.CurrentDomain.UnhandledException += (_, e) => Log.Write("fatal: " + e.ExceptionObject);
+        try
+        {
+            Paths.UnpackData();
+            StopLegacyScripts();
+            Application.Run(new TrayApp());
+        }
+        catch (Exception e)
+        {
+            Log.Write("startup failed: " + e);
+            MessageBox.Show("Satellite Wallpaper could not start:\n\n" + e.Message + "\n\nDetails are in " + Paths.LogFile,
+                "Satellite Wallpaper", MessageBoxButtons.OK, MessageBoxIcon.Error);
+        }
     }
 
     /// <summary>
@@ -55,6 +68,26 @@ static class Paths
     public static string Config => Path.Combine(AppDir, "config.json");
     public static string State => Path.Combine(AppDir, "state.txt");
     public static string LogFile => Path.Combine(AppDir, "log.txt");
+
+    public static string DataDir => Path.Combine(AppDir, "data-v2");
+    public static string Version => Application.ProductVersion is { } v && v.Contains('+') && v.Length > v.IndexOf('+') + 8
+        ? v[..(v.IndexOf('+') + 8)] : Application.ProductVersion;
+
+    /// <summary>Unpacks the bundled place data once per build.</summary>
+    public static void UnpackData()
+    {
+        var stamp = Path.Combine(DataDir, ".build");
+        if (File.Exists(stamp) && File.ReadAllText(stamp) == Application.ProductVersion) return;
+        Directory.CreateDirectory(DataDir);
+        var asm = typeof(Paths).Assembly;
+        foreach (var name in asm.GetManifestResourceNames().Where(n => n.StartsWith("data/")))
+        {
+            using var src = asm.GetManifestResourceStream(name)!;
+            using var dst = File.Create(Path.Combine(DataDir, name["data/".Length..]));
+            src.CopyTo(dst);
+        }
+        File.WriteAllText(stamp, Application.ProductVersion);
+    }
 
     public static void Init()
     {

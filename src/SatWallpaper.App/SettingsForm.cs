@@ -283,7 +283,7 @@ sealed class SettingsForm : Form
         p.Controls.Add(_autostart);
         p.Controls.Add(_hotkeys);
         p.Controls.Add(Section(T("ABOUT", "O PROGRAMIE")));
-        p.Controls.Add(Note($"Satellite Wallpaper {Application.ProductVersion.Split('+')[0]}"));
+        p.Controls.Add(Note($"Satellite Wallpaper {Paths.Version}"));
         p.Controls.Add(Note(T("Imagery © Esri, Maxar, Earthstar Geographics · Place names © OpenStreetMap contributors · Night lights: NASA GIBS",
             "Zdjęcia © Esri, Maxar, Earthstar Geographics · Nazwy miejsc © współautorzy OpenStreetMap · Nocne światła: NASA GIBS")));
         var folder = Btn(T("Open app folder", "Otwórz folder aplikacji"), false);
