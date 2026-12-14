@@ -1,0 +1,203 @@
+using System.Diagnostics;
+using System.Drawing;
+using SatWallpaper.Core;
+using SatWallpaper.Core.Config;
+using SatWallpaper.Core.Data;
+using SatWallpaper.Core.Engine;
+using SatWallpaper.Core.Imagery;
+using SatWallpaper.Core.Info;
+using SatWallpaper.Core.Places;
+
+namespace SatWallpaper.App;
+
+/// <summary>The whole app: a tray icon, its menu, the rotation engine and the hotkeys.</summary>
+sealed class TrayApp : ApplicationContext
+{
+    readonly NotifyIcon _icon;
+    readonly ContextMenuStrip _menu;
+    readonly ToolStripMenuItem _title, _region, _next, _maps, _copy, _toggle, _settings, _folder, _quit;
+    readonly RotatorEngine _engine;
+    readonly WindowsWallpaper _wallpaper = new();
+    readonly HttpClient _http;
+    readonly CancellationTokenSource _cts = new();
+    readonly SynchronizationContext _ui;
+    readonly FileSystemWatcher _watcher;
+    readonly Hotkeys _hotkeys = new();
+    readonly EventWaitHandle _showEvent;
+    readonly System.Windows.Forms.Timer _debounce = new() { Interval = 400 };
+    AppConfig _cfg;
+
+    public TrayApp()
+    {
+        _ui = SynchronizationContext.Current ?? new WindowsFormsSynchronizationContext();
+        _cfg = AppConfig.Load(Paths.Config);
+        _http = new HttpClient { Timeout = TimeSpan.FromSeconds(40) };
+        _http.DefaultRequestHeaders.UserAgent.ParseAdd($"SatWallpaper/{Application.ProductVersion.Split('+')[0]} (+https://github.com/dwbbk/sat-wallpaper)");
+
+        var data = new PlaceData(PlaceData.LocateDataDir());
+        var picker = new PlacePicker(data, new NominatimGeocoder(_http, Log.Write));
+        _engine = new RotatorEngine(() => _cfg, picker, new PlaceInfoBuilder(data, _http, Log.Write), new ImageryClient(_http, Log.Write),
+            _wallpaper, Paths.AppDir, Log.Write);
+
+        // ---- menu
+        _title = new ToolStripMenuItem("Satellite Wallpaper") { Enabled = false, Font = new Font("Segoe UI Variable Display", 11f, FontStyle.Bold) };
+        _region = new ToolStripMenuItem("") { Enabled = false };
+        _next = new ToolStripMenuItem("", null, (_, _) => _engine.Next()) { ShortcutKeyDisplayString = "Ctrl+Alt+→" };
+        _maps = new ToolStripMenuItem("", null, (_, _) => OpenMaps());
+        _copy = new ToolStripMenuItem("", null, (_, _) => CopyCoords());
+        _toggle = new ToolStripMenuItem("", null, (_, _) => Toggle()) { ShortcutKeyDisplayString = "Ctrl+Alt+B" };
+        _settings = new ToolStripMenuItem("", null, (_, _) => Open(EnsureConfigFile()));
+        _folder = new ToolStripMenuItem("", null, (_, _) => Open(Paths.AppDir));
+        _quit = new ToolStripMenuItem("", null, (_, _) => ExitThread());
+        _menu = new ContextMenuStrip { Renderer = new DarkRenderer(), ShowImageMargin = false, Padding = new Padding(4, 8, 4, 8) };
+        _menu.Items.AddRange([_title, _region, new ToolStripSeparator(), _next, _maps, _copy, new ToolStripSeparator(), _toggle, _settings, _folder, new ToolStripSeparator(), _quit]);
+        _menu.Opening += (_, _) => RefreshMenu();
+
+        _icon = new NotifyIcon { Icon = LoadIcon(), Text = "Satellite Wallpaper", ContextMenuStrip = _menu, Visible = true };
+        _icon.MouseUp += (_, e) => { if (e.Button == MouseButtons.Left) ShowMenu(); };
+        _icon.MouseDoubleClick += (_, e) => { if (e.Button == MouseButtons.Left) _engine.Next(); };
+
+        // ---- engine events (background threads → UI thread)
+        _engine.StatusChanged += s => _ui.Post(_ => SetTooltip(s), null);
+        _engine.WallpaperChanged += _ => _ui.Post(_ => RefreshMenu(), null);
+
+        // ---- settings file changes, debounced (editors save in several steps)
+        _watcher = new FileSystemWatcher(Paths.AppDir, "config.json") { NotifyFilter = NotifyFilters.LastWrite | NotifyFilters.FileName | NotifyFilters.Size };
+        _watcher.Changed += (_, _) => _ui.Post(_ => { _debounce.Stop(); _debounce.Start(); }, null);
+        _watcher.Created += (_, _) => _ui.Post(_ => { _debounce.Stop(); _debounce.Start(); }, null);
+        _watcher.Renamed += (_, _) => _ui.Post(_ => { _debounce.Stop(); _debounce.Start(); }, null);
+        _watcher.EnableRaisingEvents = true;
+        _debounce.Tick += (_, _) => { _debounce.Stop(); ReloadConfig(); };
+
+        // ---- second launch shows the menu
+        _showEvent = new EventWaitHandle(false, EventResetMode.AutoReset, Program.ShowEventName);
+        ThreadPool.RegisterWaitForSingleObject(_showEvent, (_, _) => _ui.Post(_ => ShowMenu(), null), null, -1, false);
+
+        ApplyHotkeys();
+        var on = !File.Exists(Paths.State) || File.ReadAllText(Paths.State).Trim() != "black";
+        _engine.SetEnabled(on);
+        if (!on) _wallpaper.SetBlack(Paths.AppDir);
+        RefreshMenu();
+        Log.Write($"app started, v{Application.ProductVersion}");
+        _ = Task.Run(async () =>
+        {
+            try { await _engine.RunAsync(_cts.Token); }
+            catch (OperationCanceledException) { }
+            catch (Exception e) { Log.Write("engine crashed: " + e); }
+        });
+    }
+
+    string L(string key) => Strings.Get(_cfg.Lang, key);
+
+    void RefreshMenu()
+    {
+        var cur = _engine.Current;
+        _title.Text = cur?.Target.Name ?? "Satellite Wallpaper";
+        _region.Text = cur is null ? L("loading") : $"{cur.Target.Region}   ·   {cur.Facts.LocalTime} {cur.Facts.UtcOffset}".Trim(' ', '·');
+        _region.Visible = _engine.Enabled;
+        _next.Text = L("next"); _maps.Text = L("openMaps"); _copy.Text = L("copyCoords");
+        _toggle.Text = _engine.Enabled ? L("turnOff") : L("turnOn");
+        _settings.Text = L("settingsFile"); _folder.Text = L("openFolder"); _quit.Text = L("quit");
+        _next.Enabled = _maps.Enabled = _copy.Enabled = _engine.Enabled && cur is not null;
+        if (cur is not null && _engine.Enabled) SetTooltip(cur.Target.Caption);
+    }
+
+    void SetTooltip(string s) => _icon.Text = s.Length > 120 ? s[..119] + "…" : (s.Length == 0 ? "Satellite Wallpaper" : s);
+
+    void ShowMenu()
+    {
+        // NotifyIcon only shows the menu on right-click; this private method shows it at the cursor like the shell does
+        typeof(NotifyIcon).GetMethod("ShowContextMenu", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic)?.Invoke(_icon, null);
+    }
+
+    void Toggle()
+    {
+        var on = !_engine.Enabled;
+        File.WriteAllText(Paths.State, on ? "sat" : "black");
+        _engine.SetEnabled(on);
+        if (!on) _wallpaper.SetBlack(Paths.AppDir);
+        Log.Write(on ? "toggle -> satellite" : "toggle -> black");
+        RefreshMenu();
+    }
+
+    void ReloadConfig()
+    {
+        _cfg = AppConfig.Load(Paths.Config);
+        ApplyHotkeys();
+        _engine.ConfigChanged();
+        Log.Write("settings reloaded");
+    }
+
+    void ApplyHotkeys()
+    {
+        if (_cfg.Hotkeys) _hotkeys.Enable(_engine.Next, Toggle, ShowMenu);
+        else _hotkeys.Disable();
+    }
+
+    void OpenMaps() { if (_engine.Current is { } c) Open(c.Target.MapsUrl); }
+
+    void CopyCoords()
+    {
+        if (_engine.Current is { } c) Clipboard.SetText(FormattableString.Invariant($"{c.Target.Lat:F5}, {c.Target.Lon:F5}"));
+    }
+
+    static string EnsureConfigFile()
+    {
+        if (!File.Exists(Paths.Config)) new AppConfig().Save(Paths.Config);
+        return Paths.Config;
+    }
+
+    static void Open(string target)
+    {
+        try { Process.Start(new ProcessStartInfo(target) { UseShellExecute = true }); }
+        catch (System.ComponentModel.Win32Exception e) { Log.Write("open failed: " + e.Message); }
+    }
+
+    static Icon LoadIcon()
+    {
+        using var s = typeof(TrayApp).Assembly.GetManifestResourceStream("globe.ico");
+        return s is null ? SystemIcons.Application : new Icon(s, SystemInformation.SmallIconSize);
+    }
+
+    protected override void ExitThreadCore()
+    {
+        _cts.Cancel();
+        _icon.Visible = false;
+        _icon.Dispose();
+        _hotkeys.Dispose();
+        _watcher.Dispose();
+        Log.Write("app exiting");
+        base.ExitThreadCore();
+    }
+}
+
+/// <summary>Dark, flat menu that matches the wallpaper card.</summary>
+sealed class DarkRenderer() : ToolStripProfessionalRenderer(new DarkColors())
+{
+    static readonly Color Fg = Color.FromArgb(236, 239, 244), Muted = Color.FromArgb(150, 158, 172);
+
+    protected override void OnRenderItemText(ToolStripItemTextRenderEventArgs e)
+    {
+        e.TextColor = e.Item.Enabled ? Fg : (e.Item.Font.Bold ? Fg : Muted);
+        base.OnRenderItemText(e);
+    }
+
+    protected override void OnRenderMenuItemBackground(ToolStripItemRenderEventArgs e)
+    {
+        var r = new Rectangle(2, 0, e.Item.Width - 4, e.Item.Height);
+        using var b = new SolidBrush(e.Item.Selected && e.Item.Enabled ? Color.FromArgb(48, 54, 66) : Color.FromArgb(22, 25, 32));
+        e.Graphics.FillRectangle(b, r);
+    }
+
+    sealed class DarkColors : ProfessionalColorTable
+    {
+        public override Color ToolStripDropDownBackground => Color.FromArgb(22, 25, 32);
+        public override Color MenuBorder => Color.FromArgb(52, 58, 70);
+        public override Color MenuItemBorder => Color.Transparent;
+        public override Color SeparatorDark => Color.FromArgb(46, 52, 63);
+        public override Color SeparatorLight => Color.FromArgb(22, 25, 32);
+        public override Color ImageMarginGradientBegin => Color.FromArgb(22, 25, 32);
+        public override Color ImageMarginGradientMiddle => Color.FromArgb(22, 25, 32);
+        public override Color ImageMarginGradientEnd => Color.FromArgb(22, 25, 32);
+    }
+}
