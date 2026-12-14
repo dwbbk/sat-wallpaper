@@ -21,7 +21,7 @@ Na gałęzi `dotnet-rebuild` powstaje nowa wersja aplikacji: jeden program .NET 
 
 ![Podgląd wersji 2](docs/v2-preview-mountain.jpg)
 
-Siedem stylów karty do wyboru w oknie ustawień: Orbita, Północ, Neon, Cyber, Synthwave, Terminal i Minimalny.
+Osiem stylów karty do wyboru w oknie ustawień: Orbita, Północ, Neon, Cyber, Synthwave, Terminal, Prosty (tylko nazwa i kraj) i Minimalny.
 
 ![Style karty](docs/v2-styles.jpg)
 

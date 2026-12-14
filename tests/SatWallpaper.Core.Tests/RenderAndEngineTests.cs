@@ -129,7 +129,7 @@ public class StyleTests
         var t = new Target { Lat = 64.1, Lon = -21.9, ZoomKm = 12, Theme = "cities", Name = "Reykjavík", Region = "Iceland", CountryCode = "IS" };
         var facts = new PlaceFacts([new("pop", "139,875", "Population")], 20, "21:58", "UTC+0", "");
         using var bmp = OverlayRenderer.Render(photo, t, facts, new RenderOptions { Width = 1280, Height = 720, Style = CardStyles.Get(key) });
-        Assert.True(bmp.GetPixel(60, 690).Red < 190, "the corner under the card should not be the raw photo");
+        Assert.True(bmp.GetPixel(60, 650).Red < 190, "the corner under the card should not be the raw photo");
     }
 
     [Fact]

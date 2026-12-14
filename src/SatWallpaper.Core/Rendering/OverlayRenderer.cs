@@ -57,6 +57,7 @@ public static class OverlayRenderer
         var s = H / 1080f * o.Size switch { "s" => 0.82f, "l" => 1.3f, _ => 1f };
         var work = o.WorkArea ?? new SKRectI(0, 0, W, H);
         var margin = 64 * H / 1080f;
+        if (st.Simple) { RenderSimple(canvas, bmp, t, o, s, work, margin); return bmp; }
 
         // ---- fonts
         SKFont F(SKTypeface tf, float size) => new(tf, size * s) { Subpixel = true, Edging = SKFontEdging.SubpixelAntialias };
@@ -229,6 +230,33 @@ public static class OverlayRenderer
             canvas.DrawText(attr, right ? work.Left + 16 : work.Right - 16, work.Bottom - 12, right ? SKTextAlign.Left : SKTextAlign.Right, fAttr, a);
         }
         return bmp;
+    }
+
+    /// <summary>The "Simple" style: a small glass pill with the place name and, under it, the region.</summary>
+    static void RenderSimple(SKCanvas canvas, SKBitmap bmp, Target t, RenderOptions o, float s, SKRectI work, float margin)
+    {
+        var st = o.Style;
+        using var fName = new SKFont(Fonts.Display, 30 * s) { Subpixel = true, Edging = SKFontEdging.SubpixelAntialias };
+        using var fSub = new SKFont(Fonts.Text, 15 * s) { Subpixel = true, Edging = SKFontEdging.SubpixelAntialias };
+        var max = 620 * s;
+        var name = Ellipsize(t.Name, fName, max);
+        var sub = Ellipsize(t.Region, fSub, max);
+        float padX = 22 * s, padY = 16 * s;
+        var w = Math.Max(fName.MeasureText(name), sub.Length > 0 ? fSub.MeasureText(sub) : 0) + 2 * padX;
+        var h = 2 * padY + 34 * s + (sub.Length > 0 ? 22 * s : 0);
+        var right = o.Corner is "br" or "tr";
+        var top = o.Corner is "tl" or "tr";
+        var card = SKRect.Create(right ? work.Right - margin - w : work.Left + margin, top ? work.Top + margin : work.Bottom - margin - h, w, h);
+        using var shape = CardPath(card, st.Radius * s, 0);
+        DrawCard(canvas, bmp, card, shape, st, o, s);
+        using var white = new SKPaint { Color = SKColors.White, IsAntialias = true };
+        using var dim = new SKPaint { Color = new SKColor(255, 255, 255, 180), IsAntialias = true };
+        canvas.DrawText(name, card.Left + padX, card.Top + padY + 27 * s, SKTextAlign.Left, fName, white);
+        if (sub.Length > 0) canvas.DrawText(sub, card.Left + padX, card.Top + padY + 34 * s + 17 * s, SKTextAlign.Left, fSub, dim);
+        using var fAttr = new SKFont(Fonts.Text, 11 * o.Height / 1080f);
+        using var a = new SKPaint { Color = new SKColor(255, 255, 255, 100), IsAntialias = true };
+        canvas.DrawText(o.Source.Contains("Black Marble") ? "NASA GIBS / Black Marble" : "© Esri, Maxar, Earthstar Geographics",
+            right ? work.Left + 16 : work.Right - 16, work.Bottom - 12, right ? SKTextAlign.Left : SKTextAlign.Right, fAttr, a);
     }
 
     static void DrawCard(SKCanvas canvas, SKBitmap bmp, SKRect card, SKPath shape, CardStyle st, RenderOptions o, float s)

@@ -145,7 +145,9 @@ public sealed class RotatorEngine : IDisposable
         var bm = night && cfg.Night.Mode == "blackmarble";
         var img = await _imagery.GetAsync(t.Lat, t.Lon, t.ZoomKm, w, h, bm, ct);
         if (img == null) return null;
-        var facts = await _info.BuildAsync(t, cfg, ct);
+        var style = CardStyles.Get(cfg.Caption.Style);
+        // the Simple style shows only the name, so skip the lookups for numbers and facts
+        var facts = style.Simple ? new PlaceFacts([], null, "", "", "") : await _info.BuildAsync(t, cfg, ct);
         using var photo = SKBitmap.Decode(img.Bytes);
         if (photo == null) { _log("could not decode imagery"); return null; }
         var serial = Interlocked.Increment(ref _serial);
@@ -153,7 +155,7 @@ public sealed class RotatorEngine : IDisposable
         {
             Width = w, Height = h, WorkArea = work, Corner = cfg.Caption.Corner, Size = cfg.Caption.Size, Opacity = cfg.Caption.Opacity,
             Globe = cfg.Minimap, NightDim = night && !img.Source.Contains("Black Marble"), Lang = cfg.Lang, Source = img.Source, Serial = serial,
-            Style = CardStyles.Get(cfg.Caption.Style),
+            Style = style,
         });
         // PNG, not JPEG: Windows re-compresses JPEG wallpapers, which blurs the text and gradients
         var file = Path.Combine(_dir, $"pf_{DateTime.UtcNow:yyyyMMddHHmmssfff}.png");

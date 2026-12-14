@@ -17,6 +17,8 @@ public sealed record CardStyle
     public SKColor? Accent2 { get; init; }
     public SKColor Text { get; init; } = SKColors.White;
 
+    /// <summary>Only the place name and country: no status line, coordinates, numbers, fact or globe.</summary>
+    public bool Simple { get; init; }
     /// <summary>No card at all, text with a drop shadow.</summary>
     public bool NoCard { get; init; }
     public bool Blur { get; init; } = true;
@@ -95,6 +97,12 @@ public static class CardStyles
             Blur = false, Sheen = false, Radius = 4, Border = [new(0x39, 0xFF, 0x14, 120)], Scanlines = true,
             MonoName = true, NamePrefix = "> ", NameGlow = new(0x39, 0xFF, 0x14, 110), Vignette = new(0, 6, 0),
             Globe = new(new(0x39, 0xFF, 0x14), new(0, 26, 6), new(20, 90, 20), new(0, 10, 2)),
+        },
+        new()
+        {
+            Key = "simple", En = "Simple", Pl = "Prosty",
+            Simple = true, Accent = SKColors.White, BlurSigma = 24, TintTop = new(8, 10, 14), TintBottom = new(8, 10, 14), TintStrength = 0.75f,
+            Radius = 14, Sheen = false, Border = [new(255, 255, 255, 26)], Vignette = new(0, 0, 0),
         },
         new()
         {
