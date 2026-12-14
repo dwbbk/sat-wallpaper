@@ -63,7 +63,11 @@ sealed class TrayApp : ApplicationContext
 
         // ---- engine events (background threads → UI thread)
         _engine.StatusChanged += s => _ui.Post(_ => SetTooltip(s), null);
-        _engine.WallpaperChanged += _ => _ui.Post(_ => RefreshMenu(), null);
+        _engine.WallpaperChanged += shown =>
+        {
+            _ui.Post(_ => RefreshMenu(), null);
+            if (_cfg.LockScreen) _ = LockScreenImage.SetAsync(shown.File);
+        };
 
         // ---- settings file changes, debounced (editors save in several steps)
         _watcher = new FileSystemWatcher(Paths.AppDir, "config.json") { NotifyFilter = NotifyFilters.LastWrite | NotifyFilters.FileName | NotifyFilters.Size };
@@ -127,8 +131,10 @@ sealed class TrayApp : ApplicationContext
 
     void ReloadConfig()
     {
+        var wasLock = _cfg.LockScreen;
         _cfg = AppConfig.Load(Paths.Config);
         ApplyHotkeys();
+        if (_cfg.LockScreen && !wasLock && _engine.Current is { } cur) _ = LockScreenImage.SetAsync(cur.File, force: true);
         _engine.ConfigChanged();
         Log.Write("settings reloaded");
     }

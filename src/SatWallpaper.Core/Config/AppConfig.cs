@@ -24,6 +24,8 @@ public sealed class AppConfig
     public CaptionConfig Caption { get; set; } = new();
     public int MinPop { get; set; } = 100_000;
     public bool AutoUpdate { get; set; } = true;
+    /// <summary>Also put the image on the Windows lock screen.</summary>
+    public bool LockScreen { get; set; }
     public InfoConfig Info { get; set; } = new();
 
     public string Theme => Themes.Count > 0 ? Themes[0] : "random";
@@ -106,6 +108,7 @@ public sealed class AppConfig
         c.Fact = Bool(o["fact"]) ?? c.Fact;
         c.Hotkeys = Bool(o["hotkeys"]) ?? c.Hotkeys;
         c.AutoUpdate = Bool(o["autoUpdate"]) ?? c.AutoUpdate;
+        c.LockScreen = Bool(o["lockScreen"]) ?? c.LockScreen;
         if (Int(o["minPop"]) is { } mp && mp is >= 1000 and <= 100_000_000) c.MinPop = mp;
 
         if (o["night"] is JsonObject n)
@@ -166,6 +169,7 @@ public sealed class AppConfig
             ["caption"] = new JsonObject { ["corner"] = Caption.Corner, ["size"] = Caption.Size, ["opacity"] = Caption.Opacity, ["polish"] = Caption.Polish, ["style"] = Caption.Style },
             ["minPop"] = MinPop,
             ["autoUpdate"] = AutoUpdate,
+            ["lockScreen"] = LockScreen,
             ["info"] = new JsonObject
             {
                 ["enabled"] = Info.Enabled,

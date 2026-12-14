@@ -62,7 +62,7 @@ sealed class SettingsForm : Form
     readonly CheckBox _schedOn, _hourly;
     readonly Dictionary<string, ComboBox> _days = new();
     // system
-    readonly CheckBox _hotkeys, _autostart;
+    readonly CheckBox _hotkeys, _autostart, _lockScreen;
 
     static readonly int[] PopSteps = [15_000, 25_000, 50_000, 100_000, 250_000, 500_000, 1_000_000, 5_000_000];
     const string RunKey = @"Software\Microsoft\Windows\CurrentVersion\Run";
@@ -128,6 +128,7 @@ sealed class SettingsForm : Form
         _hourly = Check(T("A different country every hour", "Co godzinę inny kraj"), cfg.Schedule.HourlyCountry);
         _hotkeys = Check(T("Keyboard shortcuts: Ctrl+Alt+→ next, Ctrl+Alt+B on/off, Ctrl+Alt+P menu", "Skróty: Ctrl+Alt+→ następne, Ctrl+Alt+B wł./wył., Ctrl+Alt+P menu"), cfg.Hotkeys);
         _autostart = Check(T("Start with Windows", "Uruchamiaj razem z Windows"), IsAutostart());
+        _lockScreen = Check(T("Also show it on the lock screen", "Pokazuj też na ekranie blokady"), cfg.LockScreen);
 
         AddPage("look", T("Look", "Wygląd"), BuildLook());
         AddPage("places", T("Places", "Miejsca"), BuildPlaces());
@@ -180,6 +181,9 @@ sealed class SettingsForm : Form
         p.Controls.Add(Row(Lbl(T("Card darkness", "Przyciemnienie karty"), 110), _opacity));
         p.Controls.Add(Row(Lbl(T("Language", "Język"), 110), _langSeg));
         p.Controls.Add(_globe);
+        p.Controls.Add(_lockScreen);
+        p.Controls.Add(Note(T("Lock screen: updated at most once a minute. In Windows Settings → Personalization → Lock screen, set the background to \"Picture\" (Spotlight replaces it otherwise).",
+            "Ekran blokady: zmiana najwyżej raz na minutę. W Ustawieniach Windows → Personalizacja → Ekran blokady ustaw tło na „Obraz” (inaczej Spotlight je zastąpi).")));
         return p;
     }
 
@@ -370,6 +374,7 @@ sealed class SettingsForm : Form
         c.Schedule.Enabled = _schedOn.Checked; c.Schedule.HourlyCountry = _hourly.Checked;
         foreach (var (k, cb) in _days) c.Schedule.Days[k] = cb.SelectedIndex <= 0 ? "" : ThemeCatalog.All[cb.SelectedIndex - 1].Key;
         c.Hotkeys = _hotkeys.Checked;
+        c.LockScreen = _lockScreen.Checked;
         try
         {
             c.Save(Paths.Config);

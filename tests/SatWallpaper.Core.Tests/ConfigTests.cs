@@ -57,7 +57,7 @@ public class ConfigTests
     public void Round_trips_through_json()
     {
         var c = new AppConfig { Themes = ["mountains", "islands"], Countries = ["NO"], Interval = 45 };
-        c.Caption.Corner = "tr"; c.Caption.Polish = true; c.Info.Enabled = true; c.Schedule.Days["mon"] = "cities";
+        c.Caption.Corner = "tr"; c.Caption.Polish = true; c.Info.Enabled = true; c.Schedule.Days["mon"] = "cities"; c.LockScreen = true;
         var back = AppConfig.Parse(c.ToJson());
         Assert.Equal(c.Themes, back.Themes);
         Assert.Equal(c.Countries, back.Countries);
@@ -66,6 +66,7 @@ public class ConfigTests
         Assert.Equal("pl", back.Lang);
         Assert.True(back.Info.Enabled);
         Assert.Equal("cities", back.Schedule.Days["mon"]);
+        Assert.True(back.LockScreen);
     }
 
     [Theory]
