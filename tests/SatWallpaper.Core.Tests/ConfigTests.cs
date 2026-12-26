@@ -77,3 +77,45 @@ public class ConfigTests
     public void Night_window_crosses_midnight(string now, bool expected) =>
         Assert.Equal(expected, AppConfig.IsInWindow(TimeSpan.Parse(now), "20:00", "06:00"));
 }
+
+public class PresetTests
+{
+    static string TempFile() => Path.Combine(Path.GetTempPath(), "satwp-" + Guid.NewGuid().ToString("N"), "presets.json");
+
+    [Fact]
+    public void Saves_loads_and_applies_a_template()
+    {
+        var path = TempFile();
+        var mine = new AppConfig { Themes = ["cities", "mountains"], Countries = ["PL", "CZ", "SK"], Continents = ["EU"], MinPop = 50_000 };
+        var p = PlacePresets.Load(path);
+        p.Put(PlacePreset.From(" Moje kraje ", mine));
+        p.Put(PlacePreset.From("Tylko Bielsko", new AppConfig { Themes = ["districts"], DistrictCities = ["Bielsko-Biała"] }));
+        p.Put(PlacePreset.From("moje kraje", mine));   // same name, any case: replaced, not duplicated
+
+        var back = PlacePresets.Load(path);
+        Assert.Equal(2, back.Items.Count);
+        var target = new AppConfig { Themes = ["districts"], Countries = ["JP"], Interval = 42 };
+        back.Get("MOJE KRAJE")!.ApplyTo(target);
+        Assert.Equal(["cities", "mountains"], target.Themes.Order());
+        Assert.Equal(["CZ", "PL", "SK"], target.Countries.Order());
+        Assert.Equal(["EU"], target.Continents);
+        Assert.Equal(50_000, target.MinPop);
+        Assert.Equal(42, target.Interval);                                // other settings untouched
+        Assert.True(back.Remove("Tylko Bielsko"));
+        Assert.Single(PlacePresets.Load(path).Items);
+    }
+
+    [Fact]
+    public void Seeds_the_current_selection_once_and_survives_a_broken_file()
+    {
+        var path = TempFile();
+        var p = PlacePresets.Load(path);
+        Assert.True(p.SeedFrom(new AppConfig { Countries = ["PL", "DE"] }, "Moja selekcja"));
+        Assert.False(PlacePresets.Load(path).SeedFrom(new AppConfig { Countries = ["FR"] }, "x"));
+        Assert.Equal(["PL", "DE"], PlacePresets.Load(path).Get("moja selekcja")!.Countries);
+
+        File.WriteAllText(path, "{ not json");
+        Assert.Empty(PlacePresets.Load(path).Items);
+        Assert.True(File.Exists(path + ".broken"));
+    }
+}

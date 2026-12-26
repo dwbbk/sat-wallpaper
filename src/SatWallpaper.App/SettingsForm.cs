@@ -50,6 +50,9 @@ sealed class SettingsForm : Form
     readonly TextBox _countrySearch = new() { Width = 360, BorderStyle = BorderStyle.FixedSingle, BackColor = Card, ForeColor = Fg, PlaceholderText = "Search…" };
     readonly HashSet<string> _countrySel;
     readonly ComboBox _minPop;
+    readonly ComboBox _presetPick = new() { DropDownStyle = ComboBoxStyle.DropDownList, Width = 300, FlatStyle = FlatStyle.Flat, BackColor = Card, ForeColor = Fg, Margin = new Padding(0, 8, 8, 0) };
+    readonly TextBox _presetName = new() { Width = 300, BorderStyle = BorderStyle.FixedSingle, BackColor = Card, ForeColor = Fg, Margin = new Padding(0, 10, 8, 0) };
+    PlacePresets _presets = PlacePresets.Load(Paths.Presets);
     readonly TextBox _districtCities = new() { Width = 420, BorderStyle = BorderStyle.FixedSingle, BackColor = Card, ForeColor = Fg, Margin = new Padding(0, 4, 8, 0) };
     // info
     readonly CheckBox _infoOn, _fact;
@@ -192,6 +195,22 @@ sealed class SettingsForm : Form
     {
         var p = Page();
         p.Controls.Add(Header(T("Places", "Miejsca"), T("What kinds of places to show. Pick several to mix them.", "Jakie miejsca pokazywać. Zaznacz kilka, żeby je mieszać.")));
+
+        p.Controls.Add(Section(T("TEMPLATES", "SZABLONY")));
+        p.Controls.Add(Note(T("Save this page's selection (place types, continents, countries, city size, district cities) under a name and switch back to it any time. Also in the tray menu.",
+            "Zapisz wybór z tej strony (rodzaje miejsc, kontynenty, kraje, wielkość miast, miasta z dzielnicami) pod nazwą i wracaj do niego kiedy chcesz. Także w menu w zasobniku.")));
+        var use = Btn(T("Use", "Użyj"), false); use.Width = 100;
+        var del = Btn(T("Delete", "Usuń"), false); del.Width = 100;
+        var saveAs = Btn(T("Save as template", "Zapisz jako szablon"), false); saveAs.Width = 200;
+        _presetName.PlaceholderText = T("template name, e.g. My countries", "nazwa szablonu, np. Moje kraje");
+        use.Click += (_, _) => UsePreset();
+        del.Click += (_, _) => DeletePreset();
+        saveAs.Click += (_, _) => SavePreset();
+        _presetPick.SelectedIndexChanged += (_, _) => { if (_presetPick.SelectedItem is string n) _presetName.Text = n; };
+        FillPresets();
+        p.Controls.Add(Row(_presetPick, use, del));
+        p.Controls.Add(Row(_presetName, saveAs));
+        p.Controls.Add(Section(T("WHAT", "CO")));
         var grid = new FlowLayoutPanel { AutoSize = true, MaximumSize = new Size(720, 0), WrapContents = true, BackColor = Bg, Margin = new Padding(0, 0, 0, 16) };
         foreach (var th in ThemeCatalog.All)
         {
@@ -369,12 +388,7 @@ sealed class SettingsForm : Form
         var c = AppConfig.Load(Paths.Config); // keep fields this window does not show
         c.Caption.Style = _style; c.Caption.Corner = _cornerSeg.Value; c.Caption.Size = _sizeSeg.Value;
         c.Caption.Opacity = _opacity.Value; c.Caption.Polish = _langSeg.Value == "pl"; c.Minimap = _globe.Checked;
-        var themes = ThemeCatalog.Keys.Where(k => _themes[k].Checked).ToList();
-        c.Themes = themes.Count > 0 ? themes : ["random"];
-        c.MinPop = PopSteps[Math.Max(0, _minPop.SelectedIndex)];
-        c.DistrictCities = _districtCities.Text.Split([',', ';', '\n'], StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries).Distinct().Take(50).ToList();
-        c.Continents = AppConfig.ContinentOrder.Where(k => _continents[k].Checked).ToList();
-        c.Countries = _countrySel.Order().ToList();
+        ReadPlaces(c);
         c.Info.Enabled = _infoOn.Checked; c.Fact = _fact.Checked;
         foreach (var (k, cb) in _fields) c.Info.Fields[k] = cb.Checked;
         c.Interval = (int)_interval.Value;
@@ -397,6 +411,80 @@ sealed class SettingsForm : Form
             _status.ForeColor = Color.FromArgb(255, 120, 110);
             _status.Text = T("Could not save: ", "Nie udało się zapisać: ") + e.Message;
         }
+    }
+
+    void ReadPlaces(AppConfig c)
+    {
+        var themes = ThemeCatalog.Keys.Where(k => _themes[k].Checked).ToList();
+        c.Themes = themes.Count > 0 ? themes : ["random"];
+        c.MinPop = PopSteps[Math.Max(0, _minPop.SelectedIndex)];
+        c.DistrictCities = _districtCities.Text.Split([',', ';', '\n'], StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries).Distinct().Take(50).ToList();
+        c.Continents = AppConfig.ContinentOrder.Where(k => _continents[k].Checked).ToList();
+        c.Countries = _countrySel.Order().ToList();
+    }
+
+    void ShowPlaces(AppConfig c)
+    {
+        foreach (var (k, cb) in _themes) cb.Checked = c.Themes.Contains(k);
+        foreach (var (k, cb) in _continents) cb.Checked = c.Continents.Contains(k);
+        _countrySel.Clear(); _countrySel.UnionWith(c.Countries);
+        _minPop.SelectedIndex = Array.IndexOf(PopSteps, PopSteps.MinBy(p => Math.Abs(Math.Log((double)c.MinPop / p))));
+        _districtCities.Text = string.Join(", ", c.DistrictCities);
+        _countrySearch.Text = "";
+        FillCountries();
+    }
+
+    void FillPresets(string? select = null)
+    {
+        _presets = PlacePresets.Load(Paths.Presets);   // the tray menu may have changed it
+        _presetPick.Items.Clear();
+        foreach (var x in _presets.Items) _presetPick.Items.Add(x.Name);
+        if (select != null) _presetPick.SelectedItem = select;
+        else if (_presetPick.Items.Count == 0) { _presetPick.Items.Add(T("(no templates yet)", "(brak szablonów)")); _presetPick.Enabled = false; _presetPick.SelectedIndex = 0; return; }
+        _presetPick.Enabled = true;
+    }
+
+    void Status(string text, bool ok)
+    {
+        _status.ForeColor = ok ? Color.FromArgb(110, 220, 150) : Color.FromArgb(255, 120, 110);
+        _status.Text = text;
+    }
+
+    void SavePreset()
+    {
+        var name = _presetName.Text.Trim();
+        if (name.Length == 0) { Status(T("Type a name for the template first.", "Najpierw wpisz nazwę szablonu."), false); _presetName.Focus(); return; }
+        if (name.Length > 60) name = name[..60];
+        var c = new AppConfig();
+        ReadPlaces(c);
+        try
+        {
+            var existed = _presets.Get(name) != null;
+            _presets.Put(PlacePreset.From(name, c));
+            FillPresets(_presets.Get(name)!.Name);
+            Status(existed ? T($"Template “{name}” updated.", $"Zaktualizowano szablon „{name}”.") : T($"Saved template “{name}”.", $"Zapisano szablon „{name}”."), true);
+            Log.Write($"template saved: {name}");
+        }
+        catch (Exception e) when (e is IOException or UnauthorizedAccessException) { Status(T("Could not save: ", "Nie udało się zapisać: ") + e.Message, false); }
+    }
+
+    void UsePreset()
+    {
+        if (!_presetPick.Enabled || _presetPick.SelectedItem is not string n || _presets.Get(n) is not { } preset) return;
+        var c = new AppConfig();
+        ReadPlaces(c);
+        preset.ApplyTo(c);
+        ShowPlaces(c);
+        Save();   // takes effect right away, like picking it in the tray menu
+        Status(T($"Using “{n}”. The next wallpaper follows it.", $"Używasz „{n}”. Następna tapeta będzie według niego."), true);
+    }
+
+    void DeletePreset()
+    {
+        if (!_presetPick.Enabled || _presetPick.SelectedItem is not string n) return;
+        if (MessageBox.Show(this, T($"Delete the template “{n}”?", $"Usunąć szablon „{n}”?"), "SatWallpaper", MessageBoxButtons.YesNo, MessageBoxIcon.Question) != DialogResult.Yes) return;
+        try { _presets.Remove(n); FillPresets(); Status(T($"Deleted “{n}”.", $"Usunięto „{n}”."), true); }
+        catch (Exception e) when (e is IOException or UnauthorizedAccessException) { Status(e.Message, false); }
     }
 
     static bool IsAutostart()

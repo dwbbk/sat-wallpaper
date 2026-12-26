@@ -15,7 +15,7 @@ sealed class TrayApp : ApplicationContext
 {
     readonly NotifyIcon _icon;
     readonly ContextMenuStrip _menu;
-    readonly ToolStripMenuItem _version, _title, _region, _next, _maps, _copy, _toggle, _settings, _settingsFile, _folder, _quit;
+    readonly ToolStripMenuItem _version, _title, _region, _next, _maps, _copy, _toggle, _presetMenu, _settings, _settingsFile, _folder, _quit;
     readonly PlaceData _data;
     SettingsForm? _settingsForm;
     readonly RotatorEngine _engine;
@@ -33,6 +33,12 @@ sealed class TrayApp : ApplicationContext
     {
         _ui = SynchronizationContext.Current ?? new WindowsFormsSynchronizationContext();
         _cfg = AppConfig.Load(Paths.Config);
+        try
+        {
+            if (PlacePresets.Load(Paths.Presets).SeedFrom(_cfg, _cfg.Lang == "pl" ? "Moja selekcja" : "My selection"))
+                Log.Write("saved the current place selection as the first template");
+        }
+        catch (Exception e) when (e is IOException or UnauthorizedAccessException) { Log.Write("template seed failed: " + e.Message); }
         _http = new HttpClient { Timeout = TimeSpan.FromSeconds(40) };
         _http.DefaultRequestHeaders.UserAgent.ParseAdd($"SatWallpaper/{Application.ProductVersion.Split('+')[0]} (+https://github.com/dwbbk/sat-wallpaper)");
 
@@ -49,13 +55,17 @@ sealed class TrayApp : ApplicationContext
         _maps = new ToolStripMenuItem("", null, (_, _) => OpenMaps());
         _copy = new ToolStripMenuItem("", null, (_, _) => CopyCoords());
         _toggle = new ToolStripMenuItem("", null, (_, _) => Toggle()) { ShortcutKeyDisplayString = "Ctrl+Alt+B" };
+        _presetMenu = new ToolStripMenuItem("");
+        _presetMenu.DropDownOpening += (_, _) => FillPresetMenu();
+        _presetMenu.DropDownItems.Add(new ToolStripMenuItem("…") { Enabled = false });   // so the arrow shows before the first open
         _settings = new ToolStripMenuItem("", null, (_, _) => ShowSettings()) { Font = new Font("Segoe UI", 9f, FontStyle.Bold) };
         _settingsFile = new ToolStripMenuItem("", null, (_, _) => Open(EnsureConfigFile()));
         _folder = new ToolStripMenuItem("", null, (_, _) => Open(Paths.AppDir));
         _quit = new ToolStripMenuItem("", null, (_, _) => ExitThread());
         _version = new ToolStripMenuItem("v" + Paths.Version) { Enabled = false, Font = new Font("Consolas", 8f) };
         _menu = new ContextMenuStrip { Renderer = new DarkRenderer(), ShowImageMargin = false, Padding = new Padding(4, 8, 4, 8) };
-        _menu.Items.AddRange([_title, _region, new ToolStripSeparator(), _next, _maps, _copy, new ToolStripSeparator(), _toggle, _settings, _settingsFile, _folder, new ToolStripSeparator(), _quit, _version]);
+        _presetMenu.DropDown.Renderer = _menu.Renderer;
+        _menu.Items.AddRange([_title, _region, new ToolStripSeparator(), _next, _maps, _copy, new ToolStripSeparator(), _toggle, _presetMenu, _settings, _settingsFile, _folder, new ToolStripSeparator(), _quit, _version]);
         _menu.Opening += (_, _) => RefreshMenu();
 
         _icon = new NotifyIcon { Icon = LoadIcon(), Text = "Satellite Wallpaper", ContextMenuStrip = _menu, Visible = true };
@@ -107,6 +117,7 @@ sealed class TrayApp : ApplicationContext
         _region.Visible = _engine.Enabled;
         _next.Text = L("next"); _maps.Text = L("openMaps"); _copy.Text = L("copyCoords");
         _toggle.Text = _engine.Enabled ? L("turnOff") : L("turnOn");
+        _presetMenu.Text = _cfg.Lang == "pl" ? "Szablony miejsc" : "Place templates";
         _settings.Text = L("settings"); _settingsFile.Text = L("settingsFile"); _folder.Text = L("openFolder"); _quit.Text = L("quit");
         _next.Enabled = _maps.Enabled = _copy.Enabled = _engine.Enabled && cur is not null;
         if (cur is not null && _engine.Enabled) SetTooltip(cur.Target.Caption);
@@ -144,6 +155,38 @@ sealed class TrayApp : ApplicationContext
     {
         if (_cfg.Hotkeys) _hotkeys.Enable(_engine.Next, Toggle, ShowMenu);
         else _hotkeys.Disable();
+    }
+
+    void FillPresetMenu()
+    {
+        var pl = _cfg.Lang == "pl";
+        var presets = PlacePresets.Load(Paths.Presets);
+        _presetMenu.DropDownItems.Clear();
+        if (presets.Items.Count == 0)
+            _presetMenu.DropDownItems.Add(new ToolStripMenuItem(pl ? "Brak, zapisz je w Ustawieniach → Miejsca" : "None yet, save one in Settings → Places") { Enabled = false });
+        var now = PlacePreset.From("", _cfg);
+        foreach (var p in presets.Items)
+        {
+            var same = p.Themes.Order().SequenceEqual(now.Themes.Order()) && p.Countries.Order().SequenceEqual(now.Countries.Order())
+                && p.Continents.Order().SequenceEqual(now.Continents.Order()) && p.MinPop == now.MinPop && p.DistrictCities.SequenceEqual(now.DistrictCities);
+            var item = new ToolStripMenuItem(p.Name) { Checked = same };
+            item.Click += (_, _) => UsePreset(p);
+            _presetMenu.DropDownItems.Add(item);
+        }
+    }
+
+    void UsePreset(PlacePreset p)
+    {
+        try
+        {
+            var c = AppConfig.Load(Paths.Config);
+            p.ApplyTo(c);
+            c.Save(Paths.Config);
+            Log.Write($"template applied: {p.Name}");
+            ReloadConfig();         // now, not after the file watcher's delay, so the next picture already follows it
+            _engine.Next();
+        }
+        catch (Exception e) when (e is IOException or UnauthorizedAccessException) { Log.Write("template apply failed: " + e.Message); }
     }
 
     void ShowSettings()

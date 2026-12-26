@@ -66,6 +66,7 @@ static class Paths
     /// <summary>Same folder as v1, so settings, state and history carry over.</summary>
     public static string AppDir { get; private set; } = "";
     public static string Config => Path.Combine(AppDir, "config.json");
+    public static string Presets => Path.Combine(AppDir, "presets.json");
     public static string State => Path.Combine(AppDir, "state.txt");
     public static string LogFile => Path.Combine(AppDir, "log.txt");
 
