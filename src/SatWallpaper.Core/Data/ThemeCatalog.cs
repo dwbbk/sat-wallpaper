@@ -25,7 +25,12 @@ public static class ThemeCatalog
         new("volcanoes", "Wulkany", "Volcano", "volcanoes.txt", 0.12),
         new("forests", "Lasy", "Forest", "forests.txt", 0.35),
         new("water", "Rzeki i jeziora", "River or lake", "water.txt", 0.2),
+        // close-ups of named districts and housing estates, from OpenStreetMap; Polish cities for now
+        new("districts", "Dzielnice i osiedla", "City district", null, 0),
     ];
+
+    /// <summary>Countries that have district views.</summary>
+    public static readonly IReadOnlySet<string> DistrictCountries = new HashSet<string> { "PL" };
 
     static readonly Dictionary<string, ThemeInfo> ByKey = All.ToDictionary(t => t.Key);
     public static IEnumerable<string> Keys => All.Select(t => t.Key);

@@ -12,7 +12,7 @@ public sealed record EffectiveFilter(IReadOnlyList<string> Themes, IReadOnlyList
 /// "random place" now samples the bundled land points (pool.txt) instead of rectangles
 /// that are mostly ocean, so it needs one reverse-geocode call instead of up to eight.
 /// </summary>
-public sealed class PlacePicker(PlaceData data, IGeocoder geocoder, Random? rng = null, Func<DateTime>? clock = null)
+public sealed class PlacePicker(PlaceData data, IGeocoder geocoder, Random? rng = null, Func<DateTime>? clock = null, IDistrictSource? districts = null)
 {
     readonly Random _rng = rng ?? Random.Shared;
     readonly Func<DateTime> _now = clock ?? (() => DateTime.Now);
@@ -73,13 +73,13 @@ public sealed class PlacePicker(PlaceData data, IGeocoder geocoder, Random? rng 
 
         if (theme != "random")
         {
-            var rows = ThemeRows(theme, ccs, cfg.MinPop);
+            var rows = ThemeRows(theme, ccs, cfg.MinPop, cfg.DistrictCities);
             if (rows.Count == 0)
             {
                 // nothing of this kind in the chosen countries: try the other selected kinds first
                 foreach (var alt in f.Themes.Where(t => t != theme && t != "random").OrderBy(_ => _rng.Next()))
                 {
-                    var ar = ThemeRows(alt, ccs, cfg.MinPop);
+                    var ar = ThemeRows(alt, ccs, cfg.MinPop, cfg.DistrictCities);
                     if (ar.Count > 0) { theme = alt; rows = ar; break; }
                 }
                 if (rows.Count == 0)
@@ -88,6 +88,7 @@ public sealed class PlacePicker(PlaceData data, IGeocoder geocoder, Random? rng 
                     theme = "random";
                 }
             }
+            if (theme == "districts") return await DistrictAsync(PickRow(rows), lang, ct);
             if (theme != "random") return await FromRowAsync(PickRow(rows), theme, lang, ct);
         }
 
@@ -110,8 +111,11 @@ public sealed class PlacePicker(PlaceData data, IGeocoder geocoder, Random? rng 
         return null;
     }
 
-    List<PlaceRow> ThemeRows(string theme, IReadOnlyList<string> ccs, int minPop)
+    List<PlaceRow> ThemeRows(string theme, IReadOnlyList<string> ccs, int minPop) => ThemeRows(theme, ccs, minPop, []);
+
+    List<PlaceRow> ThemeRows(string theme, IReadOnlyList<string> ccs, int minPop, IReadOnlyList<string> districtCities)
     {
+        if (theme == "districts") return DistrictCityRows(ccs, minPop, districtCities);
         IEnumerable<PlaceRow> rows = ccs.Count > 0 ? ccs.SelectMany(cc => data.RowsIn(theme, cc)) : data.Rows(theme);
         if (theme == "cities") rows = rows.Where(r => r.Population is null || r.Population >= minPop);
         return rows.ToList();
@@ -194,12 +198,72 @@ public sealed class PlacePicker(PlaceData data, IGeocoder geocoder, Random? rng 
         Region = a.Local is null ? (a.State is null ? "" : a.Country) : (a.State is null ? a.Country : $"{a.State}, {a.Country}"),
     };
 
+    /// <summary>Cities that can show district views: in a supported country, big enough or named in the settings.</summary>
+    List<PlaceRow> DistrictCityRows(IReadOnlyList<string> ccs, int minPop, IReadOnlyList<string> named)
+    {
+        var countries = ThemeCatalog.DistrictCountries.Where(c => ccs.Count == 0 || ccs.Contains(c));
+        var rows = countries.SelectMany(cc => data.RowsIn("cities", cc));
+        if (named.Count > 0)
+        {
+            var wanted = named.Select(Fold).ToHashSet();
+            return rows.Where(r => wanted.Contains(Fold(r.Name)) || wanted.Contains(Fold(r.NamePl))).ToList();
+        }
+        return rows.Where(r => r.Population is null || r.Population >= minPop).ToList();
+    }
+
+    /// <summary>"Bielsko-Biała", "bielsko biala" and "BIELSKO-BIALA" all match.</summary>
+    public static string Fold(string s)
+    {
+        var d = s.Replace('ł', 'l').Replace('Ł', 'L').Normalize(System.Text.NormalizationForm.FormD);
+        var sb = new System.Text.StringBuilder();
+        foreach (var ch in d)
+            if (char.IsLetterOrDigit(ch) && System.Globalization.CharUnicodeInfo.GetUnicodeCategory(ch) != System.Globalization.UnicodeCategory.NonSpacingMark)
+                sb.Append(char.ToLowerInvariant(ch));
+        return sb.ToString();
+    }
+
+    /// <summary>A close-up of one named district of the city; the city itself when none are known.</summary>
+    async Task<Target> DistrictAsync(PlaceRow city, string lang, CancellationToken ct)
+    {
+        var cityName = city.NamePl.Length > 0 ? city.NamePl : city.Name;   // Polish names for Polish cities, in both languages
+        var country = data.CountryName(city.CC, lang);
+        IReadOnlyList<District> list = [];
+        if (districts != null)
+        {
+            var area = data.City(city.Key)?.AreaKm2;
+            var radius = area is > 0 ? Math.Clamp(Math.Sqrt(area.Value / Math.PI) * 1.1, 2.5, 20) : Math.Clamp(2 + Math.Sqrt(city.Population ?? 50_000) / 120, 2.5, 15);
+            list = await districts.GetAsync(city.CC + "_" + city.Key, city.Lat, city.Lon, radius, ct);
+            list = list.Where(d => Fold(d.Name) != Fold(cityName)).ToList();
+        }
+        if (list.Count == 0)
+            return new Target
+            {
+                Lat = city.Lat, Lon = city.Lon, ZoomKm = 3 + _rng.NextDouble() * 2, Theme = "districts", Name = cityName, Region = country,
+                CountryCode = city.CC, Title = city.Name, RowKey = city.Key,
+            };
+        var district = PickRow(list);
+        var zoom = district.Kind switch
+        {
+            "neighbourhood" => 1.4 + _rng.NextDouble() * 0.8,
+            "quarter" => 1.8 + _rng.NextDouble() * 1.0,
+            _ => 2.4 + _rng.NextDouble() * 1.4,   // suburb, borough
+        };
+        return new Target
+        {
+            Lat = district.Lat, Lon = district.Lon, ZoomKm = zoom, Theme = "districts", Name = district.Name,
+            Region = $"{cityName}, {country}", CountryCode = city.CC,
+            // Polish Wikipedia names district articles "Kamienica (Bielsko-Biała)"; several titles may be asked at once
+            Title = $"{district.Name} ({cityName})|{district.Name} ({city.Name})",
+        };
+    }
+
     /// <summary>Same country for a whole hour, among countries with enough places of the kind.</summary>
     public string HourlyCountry(string theme, IReadOnlyList<string> allowed, DateTime now)
     {
         IEnumerable<string> keys;
         int min;
         if (theme == "random") { keys = data.Pool.Select(p => p.CC); min = 15; }
+        else if (theme == "districts") { keys = ThemeCatalog.DistrictCountries; min = 1; }
         else { keys = data.Rows(theme).Select(r => r.CC); min = 3; }
         var cands = keys.GroupBy(k => k).Where(g => g.Count() >= min && (theme == "winter" || g.Key != "AQ")).Select(g => g.Key).Order().ToList();
         if (allowed.Count > 0)

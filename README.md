@@ -33,7 +33,8 @@ Najważniejsze zmiany pod maską:
 - tryb „losowe miejsce” losuje punkty na lądzie (`pool.txt`), więc wystarcza jedno zapytanie do Nominatim zamiast nawet ośmiu,
 - tapeta zapisywana jako PNG (Windows ponownie kompresuje tapety JPEG, co rozmywa tekst),
 - polecenia (następne zdjęcie, zmiana ustawień, wyłączenie) działają od razu, bez odpytywania plików,
-- te same ustawienia (`config.json`), stan i historia co w wersji 1.
+- te same ustawienia (`config.json`), stan i historia co w wersji 1,
+- motyw „Dzielnice i osiedla”: zbliżenia na nazwane dzielnice i osiedla polskich miast (np. Bielsko-Biała: Osiedle Kopernika, Karpackie, Kamienica), z OpenStreetMap przez Overpass API, zapisywane w `districts\` na 30 dni; w ustawieniach można ograniczyć go do wybranych miast.
 
 Budowanie i testy (wymaga .NET 8 SDK):
 

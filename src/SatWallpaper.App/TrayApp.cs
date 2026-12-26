@@ -37,7 +37,8 @@ sealed class TrayApp : ApplicationContext
         _http.DefaultRequestHeaders.UserAgent.ParseAdd($"SatWallpaper/{Application.ProductVersion.Split('+')[0]} (+https://github.com/dwbbk/sat-wallpaper)");
 
         var data = _data = new PlaceData(Paths.DataDir);
-        var picker = new PlacePicker(data, new NominatimGeocoder(_http, Log.Write));
+        var picker = new PlacePicker(data, new NominatimGeocoder(_http, Log.Write),
+            districts: new OverpassDistricts(_http, Path.Combine(Paths.AppDir, "districts"), Log.Write));
         _engine = new RotatorEngine(() => _cfg, picker, new PlaceInfoBuilder(data, _http, Log.Write), new ImageryClient(_http, Log.Write),
             _wallpaper, Paths.AppDir, Log.Write);
 

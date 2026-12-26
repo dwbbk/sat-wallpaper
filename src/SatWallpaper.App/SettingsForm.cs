@@ -50,6 +50,7 @@ sealed class SettingsForm : Form
     readonly TextBox _countrySearch = new() { Width = 360, BorderStyle = BorderStyle.FixedSingle, BackColor = Card, ForeColor = Fg, PlaceholderText = "Search…" };
     readonly HashSet<string> _countrySel;
     readonly ComboBox _minPop;
+    readonly TextBox _districtCities = new() { Width = 420, BorderStyle = BorderStyle.FixedSingle, BackColor = Card, ForeColor = Fg, Margin = new Padding(0, 4, 8, 0) };
     // info
     readonly CheckBox _infoOn, _fact;
     readonly Dictionary<string, CheckBox> _fields = new();
@@ -199,6 +200,13 @@ sealed class SettingsForm : Form
         }
         p.Controls.Add(grid);
         p.Controls.Add(Row(Lbl(T("Cities from", "Miasta od"), 110), _minPop, Lbl(T("inhabitants", "mieszkańców"), 120)));
+
+        p.Controls.Add(Section(T("CITY DISTRICTS", "DZIELNICE I OSIEDLA")));
+        p.Controls.Add(Note(T("Close-ups of named districts and housing estates, from OpenStreetMap. Poland only for now. Leave empty for every city above the size limit, or list cities, e.g. Bielsko-Biała, Kraków.",
+            "Zbliżenia na dzielnice i osiedla z OpenStreetMap. Na razie tylko Polska. Puste = każde miasto powyżej limitu wielkości, albo wpisz miasta, np. Bielsko-Biała, Kraków.")));
+        _districtCities.Text = string.Join(", ", _cfg.DistrictCities);
+        _districtCities.PlaceholderText = T("all cities", "wszystkie miasta");
+        p.Controls.Add(Row(Lbl(T("Only in", "Tylko w"), 110), _districtCities));
 
         p.Controls.Add(Section(T("WHERE", "GDZIE")));
         p.Controls.Add(Note(T("Nothing selected = the whole world.", "Nic nie zaznaczone = cały świat.")));
@@ -364,6 +372,7 @@ sealed class SettingsForm : Form
         var themes = ThemeCatalog.Keys.Where(k => _themes[k].Checked).ToList();
         c.Themes = themes.Count > 0 ? themes : ["random"];
         c.MinPop = PopSteps[Math.Max(0, _minPop.SelectedIndex)];
+        c.DistrictCities = _districtCities.Text.Split([',', ';', '\n'], StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries).Distinct().Take(50).ToList();
         c.Continents = AppConfig.ContinentOrder.Where(k => _continents[k].Checked).ToList();
         c.Countries = _countrySel.Order().ToList();
         c.Info.Enabled = _infoOn.Checked; c.Fact = _fact.Checked;
