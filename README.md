@@ -34,7 +34,7 @@ Najważniejsze zmiany pod maską:
 - tapeta zapisywana jako PNG (Windows ponownie kompresuje tapety JPEG, co rozmywa tekst),
 - polecenia (następne zdjęcie, zmiana ustawień, wyłączenie) działają od razu, bez odpytywania plików,
 - te same ustawienia (`config.json`), stan i historia co w wersji 1,
-- motyw „Dzielnice i osiedla”: zbliżenia na nazwane dzielnice i osiedla polskich miast (np. Bielsko-Biała: Osiedle Kopernika, Karpackie, Kamienica), z OpenStreetMap przez Overpass API, zapisywane w `districts\` na 30 dni; w ustawieniach można ograniczyć go do wybranych miast,
+- motyw „Dzielnice i osiedla”: zbliżenia na nazwane dzielnice i osiedla polskich miast (np. Bielsko-Biała: Osiedle Kopernika, Karpackie, Kamienica), z OpenStreetMap przez Overpass API, zapisywane w `districts\` na 30 dni; w ustawieniach można ograniczyć go do wybranych miast; zamiast globusa karta pokazuje mini-mapkę Polski z pinezką (granice województw: GUGiK PRG, przez github.com/ppatrzyk/polska-geojson),
 - szablony miejsc: wybór rodzajów miejsc, kontynentów i krajów można zapisać pod nazwą (Ustawienia → Miejsca) i przełączać w menu w zasobniku; zapisywane w `presets.json`. Przy pierwszym uruchomieniu obecny wybór krajów zapisuje się sam jako „Moja selekcja”.
 
 Budowanie i testy (wymaga .NET 8 SDK):

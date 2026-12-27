@@ -9,11 +9,14 @@ var photoPath = args.Length > 0 ? args[0] : "docs/wallpaper-gory.jpg";
 var outPath = args.Length > 1 ? args[1] : "preview.png";
 var corner = args.Length > 2 ? args[2] : "bl";
 var lang = args.Length > 3 ? args[3] : "en";
-var city = args.Length > 4 && args[4] == "city";
+var city = args.Length > 4 && args[4] is "city" or "district";
+var district = args.Length > 4 && args[4] == "district";
 var style = CardStyles.Get(args.Length > 5 ? args[5] : "orbital");
 
 using var photo = SKBitmap.Decode(photoPath);
-var t = city
+var t = district
+    ? new Target { Lat = 49.8130, Lon = 19.0230, ZoomKm = 2.2, Theme = "districts", Name = "Osiedle Kopernika", Region = "Bielsko-Biała, Polska", CountryCode = "PL" }
+    : city
     ? new Target { Lat = 52.6965, Lon = 21.0789, ZoomKm = 14, Theme = "cities", Name = "Pułtusk", Region = "Masovian Voivodeship, Poland", CountryCode = "PL" }
     : new Target { Lat = 43.5929, Lon = 40.6043, ZoomKm = 16, Theme = "mountains", Name = "Gora Loyub", Region = "Russia", CountryCode = "RU", Sub = "3358 m" };
 var facts = city

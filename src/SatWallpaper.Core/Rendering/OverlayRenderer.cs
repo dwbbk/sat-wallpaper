@@ -173,13 +173,6 @@ public static class OverlayRenderer
         {
             var gx = card.Right - pad - globeD;
             var gy = card.Top + pad * 0.85f + tagH + 4 * s;
-            using var g = Globe.Render(globeD, t.Lat, t.Lon, o.UtcNow, st.Globe);
-            canvas.DrawBitmap(g, gx, gy);
-            var R = globeD / 2f;
-            using (var ring = new SKPaint { Color = (st.Border.Length > 1 || st.Brackets ? st.Accent : SKColors.White).WithAlpha(70), IsStroke = true, StrokeWidth = Math.Max(1, s), IsAntialias = true })
-                canvas.DrawCircle(gx + R, gy + R, R - 0.5f, ring);
-            var (mx, my) = Globe.Project(t.Lat, t.Lon, Globe.ViewLat(t.Lat), t.Lon);
-            float cx = gx + R + (float)mx * R, cy = gy + R + (float)my * R;
             var marker = st.Key switch
             {
                 "cyber" => accent2,
@@ -187,10 +180,25 @@ public static class OverlayRenderer
                 "minimal" or "midnight" => new SKColor(0xFF, 0x5A, 0x4D),
                 _ => st.Accent,
             };
-            foreach (var (rad, alpha) in new[] { (15f, (byte)60), (9.5f, (byte)120) })
-                using (var ping = new SKPaint { Color = marker.WithAlpha(alpha), IsStroke = true, StrokeWidth = Math.Max(1, 1.2f * s), IsAntialias = true })
-                    canvas.DrawCircle(cx, cy, rad * s, ping);
-            using (var mp = new SKPaint { Color = marker, IsAntialias = true }) canvas.DrawCircle(cx, cy, 4.2f * s, mp);
+            if (t.Theme == "districts" && PolandMap.Covers(t.Lat, t.Lon))
+            {
+                // district views: where in Poland this is, instead of the globe
+                PolandMap.Draw(canvas, new SKRect(gx, gy, gx + globeD, gy + globeD), t.Lat, t.Lon, st.Globe.SeaDay.WithAlpha(200), st.Globe.LandDay, marker, s);
+            }
+            else
+            {
+                using var g = Globe.Render(globeD, t.Lat, t.Lon, o.UtcNow, st.Globe);
+                canvas.DrawBitmap(g, gx, gy);
+                var R = globeD / 2f;
+                using (var ring = new SKPaint { Color = (st.Border.Length > 1 || st.Brackets ? st.Accent : SKColors.White).WithAlpha(70), IsStroke = true, StrokeWidth = Math.Max(1, s), IsAntialias = true })
+                    canvas.DrawCircle(gx + R, gy + R, R - 0.5f, ring);
+                var (mx, my) = Globe.Project(t.Lat, t.Lon, Globe.ViewLat(t.Lat), t.Lon);
+                float cx = gx + R + (float)mx * R, cy = gy + R + (float)my * R;
+                foreach (var (rad, alpha) in new[] { (15f, (byte)60), (9.5f, (byte)120) })
+                    using (var ping = new SKPaint { Color = marker.WithAlpha(alpha), IsStroke = true, StrokeWidth = Math.Max(1, 1.2f * s), IsAntialias = true })
+                        canvas.DrawCircle(cx, cy, rad * s, ping);
+                using (var mp = new SKPaint { Color = marker, IsAntialias = true }) canvas.DrawCircle(cx, cy, 4.2f * s, mp);
+            }
             y += globeBlock;
         }
 

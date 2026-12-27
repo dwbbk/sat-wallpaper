@@ -103,3 +103,22 @@ public class DistrictTests
         Assert.Equal(["Bielsko-Biała", "Kraków"], back.DistrictCities);
     }
 }
+
+public class PolandMapTests
+{
+    [Fact]
+    public void Projects_polish_places_inside_the_box_and_draws()
+    {
+        var box = new SkiaSharp.SKRect(0, 0, 100, 100);
+        var bb = SatWallpaper.Core.Rendering.PolandMap.Project(49.82, 19.04, box);   // Bielsko-Biała: south
+        var gd = SatWallpaper.Core.Rendering.PolandMap.Project(54.35, 18.65, box);   // Gdańsk: north
+        Assert.True(gd.Y < bb.Y);
+        Assert.InRange(bb.X, 0, 100); Assert.InRange(bb.Y, 0, 100);
+        Assert.True(SatWallpaper.Core.Rendering.PolandMap.Covers(52.23, 21.01));
+        Assert.False(SatWallpaper.Core.Rendering.PolandMap.Covers(48.85, 2.35));
+        using var bmp = new SkiaSharp.SKBitmap(100, 100);
+        using var c = new SkiaSharp.SKCanvas(bmp);
+        SatWallpaper.Core.Rendering.PolandMap.Draw(c, box, 49.82, 19.04, SkiaSharp.SKColors.Navy, SkiaSharp.SKColors.White, SkiaSharp.SKColors.Orange, 1);
+        Assert.NotEqual(0, bmp.GetPixel(50, 45).Alpha);   // the middle of Poland is filled
+    }
+}

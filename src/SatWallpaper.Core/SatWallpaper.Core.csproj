@@ -9,5 +9,6 @@
   <ItemGroup>
     <EmbeddedResource Include="Assets\Fonts\*.ttf" LogicalName="Fonts.%(Filename)%(Extension)" />
     <EmbeddedResource Include="..\..\app\data\worldmap.png" LogicalName="worldmap.png" />
+    <EmbeddedResource Include="..\..\app\data\poland.txt" LogicalName="poland.txt" />
   </ItemGroup>
 </Project>
