@@ -35,6 +35,7 @@ public sealed class RotatorEngine : IDisposable
     readonly string _dir;
     readonly Action<string> _log;
     readonly SemaphoreSlim _wake = new(0);
+    readonly SemaphoreSlim _pickGate = new(1, 1);
     readonly object _lock = new();
     readonly List<HistoryItem> _history = [];
     volatile bool _skip, _reload;
@@ -62,83 +63,111 @@ public sealed class RotatorEngine : IDisposable
 
     sealed record Prepared(Target Target, string File, PlaceFacts Facts, string Key, int Serial, byte[] Photo, string Source);
 
+    /// <summary>
+    /// How many pictures to prepare ahead. One picture takes anywhere from 3 to 30 s to fetch and draw
+    /// (new district lookups and big imagery are the slow ones), so with short intervals a single
+    /// prefetch often was not ready in time and some pictures stayed up much longer than others.
+    /// </summary>
+    public static int BufferDepth(int intervalSec) => intervalSec < 15 ? 3 : intervalSec < 60 ? 2 : 1;
+
+    sealed record Pending(Task<Prepared?> Task, CancellationTokenSource Cts);
+
     public async Task RunAsync(CancellationToken ct)
     {
-        Task<Prepared?>? prefetch = null;
-        CancellationTokenSource? prefetchCts = null;
+        var buffer = new List<Pending>();
+        string? bufferKey = null;
         DateTime shownAt = DateTime.MinValue;
-        var forced = true;
         foreach (var f in Directory.EnumerateFiles(_dir, "pf_*")) TryDelete(f);
+
+        void DiscardAll() { foreach (var b in buffer) Discard(b.Task, b.Cts); buffer.Clear(); }
+        void TopUp(AppConfig cfg, string key)
+        {
+            while (buffer.Count < BufferDepth(cfg.Interval))
+            {
+                var cts = CancellationTokenSource.CreateLinkedTokenSource(ct);
+                var token = cts.Token;
+                buffer.Add(new Pending(Task.Run(() => SafePrepareAsync(cfg, key, token), token), cts));
+            }
+        }
 
         while (!ct.IsCancellationRequested)
         {
             if (!Enabled)
             {
-                Discard(prefetch, prefetchCts); prefetch = null;
+                DiscardAll();
                 StatusChanged?.Invoke(Strings.Get(_config().Lang, "off"));
                 await _wake.WaitAsync(ct);
-                forced = true;
                 continue;
             }
             var cfg = _config();
             var key = PrepKey(cfg);
-            Prepared? next = null;
-            if (!forced && prefetch != null)
-            {
-                try { next = await prefetch; } catch (Exception e) when (e is not OperationCanceledException || !ct.IsCancellationRequested) { _log("prefetch error: " + e.Message); }
-                if (next != null && next.Key != key) { TryDelete(next.File); next = null; }
-            }
-            else Discard(prefetch, prefetchCts);
-            prefetch = null;
+            if (key != bufferKey) { DiscardAll(); bufferKey = key; }   // settings changed: old pictures no longer match
+            TopUp(cfg, key);
 
-            if (next == null)
+            // show whichever prepared picture is ready first
+            Prepared? next = null;
+            var failures = 0;
+            if (!buffer.Any(b => b.Task.IsCompleted)) StatusChanged?.Invoke(Strings.Get(cfg.Lang, "loading"));
+            while (next == null && !ct.IsCancellationRequested && failures < BufferDepth(cfg.Interval) + 2)
             {
-                StatusChanged?.Invoke(Strings.Get(cfg.Lang, "loading"));
-                for (var i = 0; i < 3 && next == null && !ct.IsCancellationRequested; i++)
-                {
-                    try { next = await PrepareAsync(cfg, key, ct); }
-                    catch (Exception e) when (e is not OperationCanceledException) { _log("prepare error: " + e); }
-                }
+                var done = await Task.WhenAny(buffer.Select(b => b.Task));
+                var item = buffer.First(b => b.Task == done);
+                buffer.Remove(item);
+                item.Cts.Dispose();
+                next = done.IsCompletedSuccessfully ? done.Result : null;
+                if (next == null) failures++;
+                TopUp(cfg, key);
             }
+            ct.ThrowIfCancellationRequested();
+
             if (next != null && Enabled)
             {
                 Show(next, cfg);
                 shownAt = DateTime.UtcNow;
-                prefetchCts = CancellationTokenSource.CreateLinkedTokenSource(ct);
-                var pc = prefetchCts.Token; var pcfg = cfg; var pkey = key;
-                prefetch = Task.Run(() => PrepareAsync(pcfg, pkey, pc), pc);
+                TopUp(cfg, key);
             }
             else if (next != null) TryDelete(next.File);
             else
             {
                 _log("no image this round (offline?), retrying in 30 s");
+                DiscardAll();
                 shownAt = DateTime.UtcNow - TimeSpan.FromSeconds(Math.Max(0, cfg.Interval - 30));
             }
 
-            // wait for the interval, a command, or the next minute when the interval is long
-            forced = false; _skip = false; _reload = false;
+            // wait for the interval or a command
+            _skip = false; _reload = false;
             while (!ct.IsCancellationRequested)
             {
                 var left = shownAt + TimeSpan.FromSeconds(cfg.Interval) - DateTime.UtcNow;
                 if (left <= TimeSpan.Zero) break;
                 await _wake.WaitAsync(left, ct);
-                if (_skip || _reload || !Enabled) { forced = true; break; }
+                if (_skip || _reload || !Enabled) break;   // "next" uses a picture that is already prepared
             }
             while (_wake.CurrentCount > 0) _wake.Wait(0);
         }
-        Discard(prefetch, prefetchCts);
+        DiscardAll();
+    }
+
+    async Task<Prepared?> SafePrepareAsync(AppConfig cfg, string key, CancellationToken ct)
+    {
+        try { return await PrepareAsync(cfg, key, ct); }
+        catch (OperationCanceledException) when (ct.IsCancellationRequested) { return null; }
+        catch (Exception e) { _log("prepare error: " + e.Message); return null; }
     }
 
     /// <summary>Cancels a background preparation and removes its file if it finished anyway.</summary>
     static void Discard(Task<Prepared?>? task, CancellationTokenSource? cts)
     {
         cts?.Cancel();
-        task?.ContinueWith(t => { if (t.IsCompletedSuccessfully && t.Result is { } p) TryDelete(p.File); }, TaskScheduler.Default);
+        task?.ContinueWith(t => { if (t.IsCompletedSuccessfully && t.Result is { } p) TryDelete(p.File); cts?.Dispose(); }, TaskScheduler.Default);
     }
 
     async Task<Prepared?> PrepareAsync(AppConfig cfg, string key, CancellationToken ct)
     {
-        var t = await _picker.PickAsync(cfg, ct);
+        Target? t;
+        await _pickGate.WaitAsync(ct);   // the picker keeps a "recently shown" list and is not thread-safe
+        try { t = await _picker.PickAsync(cfg, ct); }
+        finally { _pickGate.Release(); }
         if (t == null) { _log("no target found"); return null; }
         var (w, h, work) = _sink.Screen;
         var night = cfg.Night.Enabled && AppConfig.IsInWindow(DateTime.Now.TimeOfDay, cfg.Night.Start, cfg.Night.End);
@@ -158,7 +187,7 @@ public sealed class RotatorEngine : IDisposable
             Style = style,
         });
         // PNG, not JPEG: Windows re-compresses JPEG wallpapers, which blurs the text and gradients
-        var file = Path.Combine(_dir, $"pf_{DateTime.UtcNow:yyyyMMddHHmmssfff}.png");
+        var file = Path.Combine(_dir, $"pf_{DateTime.UtcNow:yyyyMMddHHmmssfff}_{serial}.png");
         await File.WriteAllBytesAsync(file, OverlayRenderer.EncodePng(bmp), ct);
         return new Prepared(t with { ZoomKm = img.WidthKm }, file, facts, key, serial, img.Bytes, img.Source);
     }

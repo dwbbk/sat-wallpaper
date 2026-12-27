@@ -37,6 +37,19 @@ sealed class FakeImagery : IImagerySource
     }
 }
 
+/// <summary>Imagery that sometimes takes longer than the interval, like a slow server or a new district lookup.</summary>
+sealed class SlowImagery(int seed) : IImagerySource
+{
+    readonly FakeImagery _inner = new();
+    readonly Random _rng = new(seed);
+    public async Task<ImageryResult?> GetAsync(double lat, double lon, double widthKm, int width, int height, bool blackMarble, CancellationToken ct)
+    {
+        int ms; lock (_rng) ms = _rng.Next(4) == 0 ? 2600 : 300;
+        await Task.Delay(ms, ct);
+        return await _inner.GetAsync(lat, lon, widthKm, width, height, blackMarble, ct);
+    }
+}
+
 sealed class FakeSink : IWallpaperSink
 {
     public readonly List<string> Set = [];

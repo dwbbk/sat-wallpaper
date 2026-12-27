@@ -110,6 +110,32 @@ public class EngineTests
         finally { try { Directory.Delete(dir, true); } catch (IOException) { } }
     }
 
+    [Fact]
+    public async Task Each_picture_stays_up_for_the_interval_even_when_some_are_slow_to_prepare()
+    {
+        var dir = Path.Combine(Path.GetTempPath(), "satwp-test-" + Guid.NewGuid().ToString("N")[..8]);
+        try
+        {
+            var cfg = new AppConfig { Themes = ["volcanoes"], Interval = 1, Fact = false };
+            var sink = new FakeSink();
+            using var http = new HttpClient();
+            using var engine = new RotatorEngine(() => cfg, new PlacePicker(TestData.Data, new FakeGeocoder(TestData.Data), new Random(3)),
+                new PlaceInfoBuilder(TestData.Data, http), new SlowImagery(7), sink, dir);
+            var at = new List<DateTime>();
+            engine.WallpaperChanged += _ => { lock (at) at.Add(DateTime.UtcNow); };
+            using var cts = new CancellationTokenSource(TimeSpan.FromSeconds(60));
+            var run = engine.RunAsync(cts.Token);
+            await WaitFor(() => { lock (at) return at.Count >= 12; }, cts.Token);
+            cts.Cancel();
+            try { await run; } catch (OperationCanceledException) { }
+
+            // one in four pictures takes 2.6 s to prepare with a 1 s interval; prepared ahead, the gaps stay even
+            var gaps = at.Zip(at.Skip(1), (a, b) => (b - a).TotalSeconds).Skip(2).ToList();   // the first ones fill the buffer
+            Assert.All(gaps, g => Assert.InRange(g, 0.9, 1.6));
+        }
+        finally { try { Directory.Delete(dir, true); } catch (IOException) { } }
+    }
+
     static async Task WaitFor(Func<bool> cond, CancellationToken ct)
     {
         while (!cond()) await Task.Delay(50, ct);
