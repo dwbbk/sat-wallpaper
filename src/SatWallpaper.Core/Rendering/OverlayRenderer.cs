@@ -98,8 +98,10 @@ public static class OverlayRenderer
         var factLines = facts.Fact.Length > 0 ? Wrap(facts.Fact, fFact, maxText, 2) : [];
 
         // ---- measure
-        var globeD = o.Globe ? (int)(150 * s) : 0;
-        var globeGap = o.Globe ? 40 * s : 0;
+        // district views always get the map of Poland (it was asked for); the globe setting covers the globe only
+        var showMap = o.Globe || (t.Theme == "districts" && PolandMap.Covers(t.Lat, t.Lon));
+        var globeD = showMap ? (int)(150 * s) : 0;
+        var globeGap = showMap ? 40 * s : 0;
         float headW = new[] { fName.MeasureText(name), fRegion.MeasureText(region), fCoord.MeasureText(coord) }.Max();
         float tagW = fTag.MeasureText(status + serial) + 18 * s + (clock.Length > 0 ? 40 * s + fTag.MeasureText(clock) : 0);
         float statsW = statRows.Count == 0 ? 0 : statRows.Max(r => r.Sum(x => x.w) + colGap * (r.Count - 1));
@@ -111,7 +113,7 @@ public static class OverlayRenderer
         var headH = tagH + nameH + regionH + coordH;
         var statsH = statRows.Count == 0 ? 0 : 22 * s + statRows.Count * 64 * s;
         var factH = factLines.Count == 0 ? 0 : 16 * s + factLines.Count * 26 * s;
-        var globeBlock = o.Globe ? Math.Max(0, globeD + 8 * s - (headH - tagH)) : 0;
+        var globeBlock = showMap ? Math.Max(0, globeD + 8 * s - (headH - tagH)) : 0;
         var cardH = pad * 0.85f + headH + globeBlock + statsH + factH + pad * 0.9f;
 
         var right = o.Corner is "br" or "tr";
@@ -169,7 +171,7 @@ public static class OverlayRenderer
         Text(coord, px, y + 16 * s, SKTextAlign.Left, fCoord, Txt(150));
         y += coordH;
 
-        if (o.Globe)
+        if (showMap)
         {
             var gx = card.Right - pad - globeD;
             var gy = card.Top + pad * 0.85f + tagH + 4 * s;
@@ -250,8 +252,12 @@ public static class OverlayRenderer
         var name = Ellipsize(t.Name, fName, max);
         var sub = Ellipsize(t.Region, fSub, max);
         float padX = 22 * s, padY = 16 * s;
-        var w = Math.Max(fName.MeasureText(name), sub.Length > 0 ? fSub.MeasureText(sub) : 0) + 2 * padX;
         var h = 2 * padY + 34 * s + (sub.Length > 0 ? 22 * s : 0);
+        // district views: a small map of Poland with a pin, left of the name
+        var map = t.Theme == "districts" && PolandMap.Covers(t.Lat, t.Lon);
+        var mapD = map ? h - 16 * s : 0;
+        var textX = map ? 12 * s + mapD + 14 * s : padX;
+        var w = Math.Max(fName.MeasureText(name), sub.Length > 0 ? fSub.MeasureText(sub) : 0) + textX + padX;
         var right = o.Corner is "br" or "tr";
         var top = o.Corner is "tl" or "tr";
         var card = SKRect.Create(right ? work.Right - margin - w : work.Left + margin, top ? work.Top + margin : work.Bottom - margin - h, w, h);
@@ -259,8 +265,11 @@ public static class OverlayRenderer
         DrawCard(canvas, bmp, card, shape, st, o, s);
         using var white = new SKPaint { Color = SKColors.White, IsAntialias = true };
         using var dim = new SKPaint { Color = new SKColor(255, 255, 255, 180), IsAntialias = true };
-        canvas.DrawText(name, card.Left + padX, card.Top + padY + 27 * s, SKTextAlign.Left, fName, white);
-        if (sub.Length > 0) canvas.DrawText(sub, card.Left + padX, card.Top + padY + 34 * s + 17 * s, SKTextAlign.Left, fSub, dim);
+        if (map)
+            PolandMap.Draw(canvas, SKRect.Create(card.Left + 12 * s, card.Top + 8 * s, mapD, mapD), t.Lat, t.Lon,
+                new SKColor(255, 255, 255, 34), SKColors.White, new SKColor(0xFF, 0x5A, 0x4D), s * 0.8f);
+        canvas.DrawText(name, card.Left + textX, card.Top + padY + 27 * s, SKTextAlign.Left, fName, white);
+        if (sub.Length > 0) canvas.DrawText(sub, card.Left + textX, card.Top + padY + 34 * s + 17 * s, SKTextAlign.Left, fSub, dim);
         using var fAttr = new SKFont(Fonts.Text, 11 * o.Height / 1080f);
         using var a = new SKPaint { Color = new SKColor(255, 255, 255, 100), IsAntialias = true };
         canvas.DrawText(o.Source.Contains("Black Marble") ? "NASA GIBS / Black Marble" : "© Esri, Maxar, Earthstar Geographics",
