@@ -2,7 +2,7 @@ using System.Runtime.InteropServices;
 
 namespace SatWallpaper.App;
 
-/// <summary>Global hotkeys: Ctrl+Alt+→ next, Ctrl+Alt+B on/off, Ctrl+Alt+P menu.</summary>
+/// <summary>Global hotkeys: Ctrl+Alt+→ next, ← previous, H keep, F favourite, B on/off, P menu.</summary>
 sealed class Hotkeys : NativeWindow, IDisposable
 {
     const int WM_HOTKEY = 0x0312;
@@ -16,12 +16,15 @@ sealed class Hotkeys : NativeWindow, IDisposable
 
     public Hotkeys() => CreateHandle(new CreateParams());
 
-    public void Enable(Action next, Action toggle, Action menu)
+    public void Enable(Action next, Action toggle, Action menu, Action prev, Action hold, Action fav)
     {
         if (_registered) return;
         Register(1, Keys.Right, next, "Ctrl+Alt+Right");
         Register(2, Keys.B, toggle, "Ctrl+Alt+B");
         Register(3, Keys.P, menu, "Ctrl+Alt+P");
+        Register(4, Keys.Left, prev, "Ctrl+Alt+Left");
+        Register(5, Keys.H, hold, "Ctrl+Alt+H");
+        Register(6, Keys.F, fav, "Ctrl+Alt+F");
         _registered = true;
     }
 

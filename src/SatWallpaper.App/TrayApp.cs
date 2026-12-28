@@ -15,7 +15,7 @@ sealed class TrayApp : ApplicationContext
 {
     readonly NotifyIcon _icon;
     readonly ContextMenuStrip _menu;
-    readonly ToolStripMenuItem _version, _title, _region, _next, _maps, _copy, _toggle, _presetMenu, _settings, _settingsFile, _folder, _quit;
+    readonly ToolStripMenuItem _version, _title, _region, _next, _maps, _copy, _toggle, _presetMenu, _settings, _settingsFile, _folder, _quit, _prev, _hold, _fav;
     readonly PlaceData _data;
     SettingsForm? _settingsForm;
     readonly RotatorEngine _engine;
@@ -53,6 +53,9 @@ sealed class TrayApp : ApplicationContext
         _title = new ToolStripMenuItem("Satellite Wallpaper") { Enabled = false, Font = new Font("Segoe UI Variable Display", 11f, FontStyle.Bold) };
         _region = new ToolStripMenuItem("") { Enabled = false };
         _next = new ToolStripMenuItem("", null, (_, _) => _engine.Next()) { ShortcutKeyDisplayString = "Ctrl+Alt+→" };
+        _prev = new ToolStripMenuItem("", null, (_, _) => _engine.Previous()) { ShortcutKeyDisplayString = "Ctrl+Alt+←" };
+        _hold = new ToolStripMenuItem("", null, (_, _) => { _engine.Held = !_engine.Held; RefreshMenu(); }) { ShortcutKeyDisplayString = "Ctrl+Alt+H" };
+        _fav = new ToolStripMenuItem("", null, (_, _) => SaveFavourite()) { ShortcutKeyDisplayString = "Ctrl+Alt+F" };
         _maps = new ToolStripMenuItem("", null, (_, _) => OpenMaps());
         _copy = new ToolStripMenuItem("", null, (_, _) => CopyCoords());
         _toggle = new ToolStripMenuItem("", null, (_, _) => Toggle()) { ShortcutKeyDisplayString = "Ctrl+Alt+B" };
@@ -66,7 +69,7 @@ sealed class TrayApp : ApplicationContext
         _version = new ToolStripMenuItem("v" + Paths.Version) { Enabled = false, Font = new Font("Consolas", 8f) };
         _menu = new ContextMenuStrip { Renderer = new DarkRenderer(), ShowImageMargin = false, Padding = new Padding(4, 8, 4, 8) };
         _presetMenu.DropDown.Renderer = _menu.Renderer;
-        _menu.Items.AddRange([_title, _region, new ToolStripSeparator(), _next, _maps, _copy, new ToolStripSeparator(), _toggle, _presetMenu, _settings, _settingsFile, _folder, new ToolStripSeparator(), _quit, _version]);
+        _menu.Items.AddRange([_title, _region, new ToolStripSeparator(), _next, _prev, _hold, _fav, new ToolStripSeparator(), _maps, _copy, new ToolStripSeparator(), _toggle, _presetMenu, _settings, _settingsFile, _folder, new ToolStripSeparator(), _quit, _version]);
         _menu.Opening += (_, _) => RefreshMenu();
 
         _icon = new NotifyIcon { Icon = LoadIcon(), Text = "Satellite Wallpaper", ContextMenuStrip = _menu, Visible = true };
@@ -94,6 +97,7 @@ sealed class TrayApp : ApplicationContext
         ThreadPool.RegisterWaitForSingleObject(_showEvent, (_, _) => _ui.Post(_ => ShowMenu(), null), null, -1, false);
 
         ApplyHotkeys();
+        _engine.Busy = () => _cfg.PauseFullscreen && Fullscreen.IsBusy();
         var on = !File.Exists(Paths.State) || File.ReadAllText(Paths.State).Trim() != "black";
         _engine.SetEnabled(on);
         if (!on) _wallpaper.SetBlack(Paths.AppDir);
@@ -148,12 +152,41 @@ sealed class TrayApp : ApplicationContext
         _title.Text = cur?.Target.Name ?? "Satellite Wallpaper";
         _region.Text = cur is null ? L("loading") : $"{cur.Target.Region}   ·   {cur.Facts.LocalTime} {cur.Facts.UtcOffset}".Trim(' ', '·');
         _region.Visible = _engine.Enabled;
+        _prev.Text = L("prev"); _hold.Text = L("hold"); _hold.Checked = _engine.Held; _fav.Text = L("fav");
+        _prev.Enabled = _hold.Enabled = _fav.Enabled = _engine.Enabled && cur is not null;
         _next.Text = L("next"); _maps.Text = L("openMaps"); _copy.Text = L("copyCoords");
         _toggle.Text = _engine.Enabled ? L("turnOff") : L("turnOn");
         _presetMenu.Text = _cfg.Lang == "pl" ? "Szablony miejsc" : "Place templates";
         _settings.Text = L("settings"); _settingsFile.Text = L("settingsFile"); _folder.Text = L("openFolder"); _quit.Text = L("quit");
         _next.Enabled = _maps.Enabled = _copy.Enabled = _engine.Enabled && cur is not null;
         if (cur is not null && _engine.Enabled) SetTooltip(cur.Target.Caption);
+    }
+
+    /// <summary>Keeps the picture on screen in Pictures\Satellite Wallpaper, with where it is in the file name and favourites.json.</summary>
+    void SaveFavourite()
+    {
+        if (_engine.Current is not { } cur) return;
+        try
+        {
+            var dir = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyPictures), "Satellite Wallpaper");
+            Directory.CreateDirectory(dir);
+            var safe = string.Concat(cur.Target.Caption.Select(ch => Path.GetInvalidFileNameChars().Contains(ch) ? '_' : ch)).Trim();
+            if (safe.Length > 80) safe = safe[..80];
+            var file = Path.Combine(dir, $"{safe} {DateTime.Now:yyyy-MM-dd HHmmss}.png");
+            File.Copy(cur.File, file, overwrite: false);
+            var list = Path.Combine(dir, "favourites.json");
+            var arr = File.Exists(list) ? (System.Text.Json.Nodes.JsonNode.Parse(File.ReadAllText(list)) as System.Text.Json.Nodes.JsonArray ?? []) : [];
+            arr.Add(new System.Text.Json.Nodes.JsonObject
+            {
+                ["file"] = Path.GetFileName(file), ["name"] = cur.Target.Name, ["region"] = cur.Target.Region,
+                ["lat"] = Math.Round(cur.Target.Lat, 5), ["lon"] = Math.Round(cur.Target.Lon, 5), ["zoomKm"] = Math.Round(cur.Target.ZoomKm, 2),
+                ["theme"] = cur.Target.Theme, ["saved"] = DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss"),
+            });
+            File.WriteAllText(list, arr.ToJsonString(new System.Text.Json.JsonSerializerOptions { WriteIndented = true }));
+            Log.Write("favourite saved: " + file);
+            _icon.ShowBalloonTip(2500, L("favSaved"), cur.Target.Caption, ToolTipIcon.None);
+        }
+        catch (Exception e) when (e is IOException or UnauthorizedAccessException or System.Text.Json.JsonException) { Log.Write("favourite failed: " + e.Message); }
     }
 
     void SetTooltip(string s) => _icon.Text = s.Length > 120 ? s[..119] + "…" : (s.Length == 0 ? "Satellite Wallpaper" : s);
@@ -186,7 +219,7 @@ sealed class TrayApp : ApplicationContext
 
     void ApplyHotkeys()
     {
-        if (_cfg.Hotkeys) _hotkeys.Enable(_engine.Next, Toggle, ShowMenu);
+        if (_cfg.Hotkeys) _hotkeys.Enable(_engine.Next, Toggle, ShowMenu, _engine.Previous, () => { _engine.Held = !_engine.Held; _ui.Post(_ => RefreshMenu(), null); }, SaveFavourite);
         else _hotkeys.Disable();
     }
 

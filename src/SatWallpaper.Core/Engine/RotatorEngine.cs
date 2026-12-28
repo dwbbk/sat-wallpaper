@@ -57,7 +57,21 @@ public sealed class RotatorEngine : IDisposable
         LoadHistory();
     }
 
-    public void Next() { _skip = true; _wake.Release(); }
+    public void Next() { _back = false; _skip = true; _wake.Release(); }
+
+    /// <summary>Goes back to the picture shown before this one (up to <see cref="KeepFiles"/> - 1 steps).</summary>
+    public void Previous() { _back = true; _skip = true; _wake.Release(); }
+
+    /// <summary>Keep the current picture until "next" or until this is turned off.</summary>
+    public bool Held { get => _held; set { _held = value; _wake.Release(); } }
+
+    /// <summary>When this returns true (a game or video is full screen), the picture is not changed.</summary>
+    public Func<bool>? Busy { get; set; }
+
+    const int KeepFiles = 6;
+    readonly List<Shown> _shown = [];   // newest last, for "previous"
+    int _backIndex = -1;
+    volatile bool _back, _held;
     public void ConfigChanged() { _reload = true; _wake.Release(); }
     public void SetEnabled(bool on) { Enabled = on; _wake.Release(); }
 
@@ -149,8 +163,14 @@ public sealed class RotatorEngine : IDisposable
             while (!ct.IsCancellationRequested)
             {
                 var left = shownAt + TimeSpan.FromSeconds(cfg.Interval) - DateTime.UtcNow;
-                if (left <= TimeSpan.Zero) break;
+                if (left <= TimeSpan.Zero)
+                {
+                    // time is up, but hold the picture while it is pinned or a game/video is full screen
+                    if (!_held && Busy?.Invoke() != true) break;
+                    left = TimeSpan.FromSeconds(5);
+                }
                 await _wake.WaitAsync(left, ct);
+                if (_skip && _back) { _skip = false; _back = false; ShowPrevious(); shownAt = DateTime.UtcNow; continue; }
                 if (_skip || !Enabled) break;   // "next" uses a picture that is already prepared
                 if (_reload)
                 {
@@ -231,11 +251,29 @@ public sealed class RotatorEngine : IDisposable
         var file = Path.Combine(_dir, $"wp_{DateTime.UtcNow:yyyyMMddHHmmssfff}.png");
         File.WriteAllBytes(file, png);
         _sink.SetWallpaper(file);
-        foreach (var old in Directory.EnumerateFiles(_dir, "wp_*.png").OrderDescending().Skip(2)) TryDelete(old);
+        foreach (var old in Directory.EnumerateFiles(_dir, "wp_*.png").OrderDescending().Skip(KeepFiles)) TryDelete(old);
         var shown = cur with { File = file };
         Current = shown;
+        lock (_lock) { var i = _shown.IndexOf(cur); if (i >= 0) _shown[i] = shown; }
         _log("redrawn with the new look");
         WallpaperChanged?.Invoke(shown);
+    }
+
+    void ShowPrevious()
+    {
+        Shown? prev;
+        lock (_lock)
+        {
+            var i = (_backIndex < 0 ? _shown.Count - 1 : _backIndex) - 1;
+            prev = i >= 0 && i < _shown.Count && File.Exists(_shown[i].File) ? _shown[i] : null;
+            if (prev != null) _backIndex = i;
+        }
+        if (prev == null) { _log("no earlier picture to go back to"); return; }
+        _sink.SetWallpaper(prev.File);
+        Current = prev;
+        _log($"back to {prev.Target.Caption}");
+        StatusChanged?.Invoke(prev.Target.Caption);
+        WallpaperChanged?.Invoke(prev);
     }
 
     /// <summary>Settings that decide which places come up. Changing anything else only changes how a picture looks.</summary>
@@ -248,9 +286,15 @@ public sealed class RotatorEngine : IDisposable
         var file = Path.Combine(_dir, $"wp_{DateTime.UtcNow:yyyyMMddHHmmssfff}.png");
         File.Move(p.File, file, overwrite: true);
         _sink.SetWallpaper(file);
-        foreach (var old in Directory.EnumerateFiles(_dir, "wp_*.png").OrderDescending().Skip(2)) TryDelete(old);
+        foreach (var old in Directory.EnumerateFiles(_dir, "wp_*.png").OrderDescending().Skip(KeepFiles)) TryDelete(old);
         var shown = new Shown(p.Target, file, p.Facts, DateTime.Now, p.Serial, p.Photo, p.Source);
         Current = shown;
+        lock (_lock)
+        {
+            _shown.Add(shown);
+            if (_shown.Count > KeepFiles) _shown.RemoveAt(0);
+            _backIndex = -1;
+        }
         WriteSerial();
         AddHistory(p.Target, cfg.History);
         _log($"OK [{p.Target.Theme}] {p.Target.Caption} | {OverlayRenderer.Coord(p.Target.Lat, p.Target.Lon)} | {p.Target.ZoomKm:F1} km{(p.Target.Note.Length > 0 ? " | " + p.Target.Note : "")}");

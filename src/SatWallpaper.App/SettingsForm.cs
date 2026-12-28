@@ -69,7 +69,7 @@ sealed class SettingsForm : Form
     readonly CheckBox _schedOn, _hourly;
     readonly Dictionary<string, ComboBox> _days = new();
     // system
-    readonly CheckBox _hotkeys, _autostart, _lockScreen;
+    readonly CheckBox _hotkeys, _autostart, _lockScreen, _pauseFs;
 
     static readonly int[] PopSteps = [15_000, 25_000, 50_000, 100_000, 250_000, 500_000, 1_000_000, 5_000_000];
     const string RunKey = @"Software\Microsoft\Windows\CurrentVersion\Run";
@@ -133,7 +133,8 @@ sealed class SettingsForm : Form
         SelectTime(_nightStart, cfg.Night.Start); SelectTime(_nightEnd, cfg.Night.End);
         _schedOn = Check(T("Use a weekly schedule", "Używaj harmonogramu tygodniowego"), cfg.Schedule.Enabled);
         _hourly = Check(T("A different country every hour", "Co godzinę inny kraj"), cfg.Schedule.HourlyCountry);
-        _hotkeys = Check(T("Keyboard shortcuts: Ctrl+Alt+→ next, Ctrl+Alt+B on/off, Ctrl+Alt+P menu", "Skróty: Ctrl+Alt+→ następne, Ctrl+Alt+B wł./wył., Ctrl+Alt+P menu"), cfg.Hotkeys);
+        _hotkeys = Check(T("Keyboard shortcuts: Ctrl+Alt+→ next, ← previous, H keep, F favourite, B on/off, P menu", "Skróty: Ctrl+Alt+→ następne, ← poprzednie, H zostaw, F ulubione, B wł./wył., P menu"), cfg.Hotkeys);
+        _pauseFs = Check(T("Don't change it while a game or video is full screen", "Nie zmieniaj podczas gry lub filmu na pełnym ekranie"), cfg.PauseFullscreen);
         _autostart = Check(T("Start with Windows", "Uruchamiaj razem z Windows"), IsAutostart());
         _lockScreen = Check(T("Also show it on the lock screen", "Pokazuj też na ekranie blokady"), cfg.LockScreen);
 
@@ -284,6 +285,7 @@ sealed class SettingsForm : Form
         var p = Page();
         p.Controls.Add(Header(T("Timing & night", "Czas i noc"), T("How often the wallpaper changes, and what happens at night.", "Jak często zmienia się tapeta i co dzieje się w nocy.")));
         p.Controls.Add(Row(Lbl(T("Change every", "Zmieniaj co"), 110), _interval, Lbl(T("seconds", "sekund"), 80)));
+        p.Controls.Add(_pauseFs);
         p.Controls.Add(Section(T("NIGHT", "NOC")));
         p.Controls.Add(_nightOn);
         p.Controls.Add(Row(Lbl(T("From", "Od"), 110), _nightStart, Lbl(T("to", "do"), 30), _nightEnd));
@@ -430,6 +432,7 @@ sealed class SettingsForm : Form
         c.Schedule.Enabled = _schedOn.Checked; c.Schedule.HourlyCountry = _hourly.Checked;
         foreach (var (k, cb) in _days) c.Schedule.Days[k] = cb.SelectedIndex <= 0 ? "" : ThemeCatalog.All[cb.SelectedIndex - 1].Key;
         c.Hotkeys = _hotkeys.Checked;
+        c.PauseFullscreen = _pauseFs.Checked;
         c.LockScreen = _lockScreen.Checked;
         try
         {

@@ -29,6 +29,11 @@ public static class Strings
         ["bc"] = ("BC", "p.n.e."),
         // tray
         ["next"] = ("Next place", "Następne miejsce"),
+        ["prev"] = ("Previous place", "Poprzednie miejsce"),
+        ["hold"] = ("Keep this one", "Zostaw to zdjęcie"),
+        ["fav"] = ("Save to favourites ♥", "Zapisz w ulubionych ♥"),
+        ["favSaved"] = ("Saved to favourites", "Zapisano w ulubionych"),
+        ["favFolder"] = ("Open favourites", "Otwórz ulubione"),
         ["openMaps"] = ("Open in Google Maps", "Otwórz w Mapach Google"),
         ["copyCoords"] = ("Copy coordinates", "Kopiuj współrzędne"),
         ["turnOff"] = ("Turn off (black wallpaper)", "Wyłącz (czarna tapeta)"),

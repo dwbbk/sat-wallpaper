@@ -25,6 +25,8 @@ public sealed class AppConfig
     public int MinPop { get; set; } = 100_000;
     /// <summary>District views only in these cities (names, any spelling of diacritics). Empty = all big enough.</summary>
     public List<string> DistrictCities { get; set; } = [];
+    /// <summary>Don't change the picture while a game or video runs full screen.</summary>
+    public bool PauseFullscreen { get; set; } = true;
     public bool AutoUpdate { get; set; } = true;
     /// <summary>Also put the image on the Windows lock screen.</summary>
     public bool LockScreen { get; set; }
@@ -111,6 +113,7 @@ public sealed class AppConfig
         c.Hotkeys = Bool(o["hotkeys"]) ?? c.Hotkeys;
         c.AutoUpdate = Bool(o["autoUpdate"]) ?? c.AutoUpdate;
         c.LockScreen = Bool(o["lockScreen"]) ?? c.LockScreen;
+        if (o["pauseFullscreen"] is JsonValue pf && pf.TryGetValue<bool>(out var pfb)) c.PauseFullscreen = pfb;
         c.DistrictCities = Strings(o["districtCities"]).Select(x => x.Trim()).Where(x => x.Length is > 0 and < 80).Distinct().Take(50).ToList();
         if (Int(o["minPop"]) is { } mp && mp is >= 1000 and <= 100_000_000) c.MinPop = mp;
 
@@ -171,6 +174,7 @@ public sealed class AppConfig
             },
             ["caption"] = new JsonObject { ["corner"] = Caption.Corner, ["size"] = Caption.Size, ["opacity"] = Caption.Opacity, ["polish"] = Caption.Polish, ["style"] = Caption.Style },
             ["minPop"] = MinPop,
+            ["pauseFullscreen"] = PauseFullscreen,
             ["districtCities"] = new JsonArray(DistrictCities.Select(x => (JsonNode)x!).ToArray()),
             ["autoUpdate"] = AutoUpdate,
             ["lockScreen"] = LockScreen,

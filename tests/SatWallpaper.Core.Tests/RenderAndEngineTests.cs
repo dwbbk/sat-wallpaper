@@ -196,6 +196,46 @@ public class EngineTests
         finally { try { Directory.Delete(dir, true); } catch (IOException) { } }
     }
 
+    [Fact]
+    public async Task Goes_back_holds_and_waits_while_busy()
+    {
+        var dir = Path.Combine(Path.GetTempPath(), "satwp-test-" + Guid.NewGuid().ToString("N")[..8]);
+        try
+        {
+            var cfg = new AppConfig { Themes = ["volcanoes"], Interval = 1, Fact = false };
+            var sink = new FakeSink();
+            using var http = new HttpClient();
+            using var engine = new RotatorEngine(() => cfg, new PlacePicker(TestData.Data, new FakeGeocoder(TestData.Data), new Random(8)),
+                new PlaceInfoBuilder(TestData.Data, http), new FakeImagery(), sink, dir);
+            using var cts = new CancellationTokenSource(TimeSpan.FromSeconds(60));
+            var run = engine.RunAsync(cts.Token);
+            await WaitFor(() => engine.History.Count >= 3, cts.Token);
+
+            engine.Held = true;
+            var held = engine.Current!.Target.Name;
+            await Task.Delay(2500, cts.Token);
+            Assert.Equal(held, engine.Current!.Target.Name);              // kept past the 1 s interval
+
+            var before = sink.Set.Count;
+            engine.Previous();
+            await WaitFor(() => sink.Set.Count > before, cts.Token);
+            Assert.NotEqual(held, engine.Current!.Target.Name);           // the one before it
+
+            engine.Held = false;
+            var busy = true;
+            engine.Busy = () => busy;
+            await Task.Delay(300, cts.Token);
+            var duringBusy = sink.Set.Count;
+            await Task.Delay(2500, cts.Token);
+            Assert.Equal(duringBusy, sink.Set.Count);                     // nothing changes while a game is full screen
+            busy = false;
+            await WaitFor(() => sink.Set.Count > duringBusy, cts.Token);
+            cts.Cancel();
+            try { await run; } catch (OperationCanceledException) { }
+        }
+        finally { try { Directory.Delete(dir, true); } catch (IOException) { } }
+    }
+
     static async Task WaitFor(Func<bool> cond, CancellationToken ct)
     {
         while (!cond()) await Task.Delay(50, ct);
