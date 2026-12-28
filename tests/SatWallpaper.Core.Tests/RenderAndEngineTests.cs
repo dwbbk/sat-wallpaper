@@ -92,7 +92,7 @@ public class EngineTests
 
             await WaitFor(() => sink.Set.Count >= 1 && img.Calls >= 2, cts.Token); // first image shown, next one being prepared
             engine.Next();
-            await WaitFor(() => sink.Set.Count >= 2, cts.Token);
+            await WaitFor(() => sink.Set.Count >= 2 && engine.History.Count >= 2, cts.Token);
             Assert.All(sink.Set, f => Assert.EndsWith(".png", f));
             Assert.Equal(2, engine.History.Count);
             Assert.True(shown[1].Serial > shown[0].Serial);
@@ -132,6 +132,66 @@ public class EngineTests
             // one in four pictures takes 2.6 s to prepare with a 1 s interval; prepared ahead, the gaps stay even
             var gaps = at.Zip(at.Skip(1), (a, b) => (b - a).TotalSeconds).Skip(2).ToList();   // the first ones fill the buffer
             Assert.All(gaps, g => Assert.InRange(g, 0.9, 1.6));
+        }
+        finally { try { Directory.Delete(dir, true); } catch (IOException) { } }
+    }
+
+    [Fact]
+    public async Task Keeps_running_when_another_program_deletes_its_files()
+    {
+        var dir = Path.Combine(Path.GetTempPath(), "satwp-test-" + Guid.NewGuid().ToString("N")[..8]);
+        try
+        {
+            var cfg = new AppConfig { Themes = ["volcanoes"], Interval = 1, Fact = false };
+            var sink = new FakeSink();
+            using var http = new HttpClient();
+            using var engine = new RotatorEngine(() => cfg, new PlacePicker(TestData.Data, new FakeGeocoder(TestData.Data), new Random(4)),
+                new PlaceInfoBuilder(TestData.Data, http), new SlowImagery(2), sink, dir);
+            using var cts = new CancellationTokenSource(TimeSpan.FromSeconds(60));
+            var run = engine.RunAsync(cts.Token);
+            // like the old PowerShell version did: remove prepared pictures now and then
+            var sweeps = 0;
+            while (sink.Set.Count < 6 && !cts.IsCancellationRequested)
+            {
+                if (sweeps++ % 3 == 0) foreach (var f in Directory.GetFiles(dir, "pf_*")) try { File.Delete(f); } catch (IOException) { }
+                await Task.Delay(300, cts.Token);
+            }
+            Assert.False(run.IsFaulted);
+            Assert.True(sink.Set.Count >= 6);
+            cts.Cancel();
+            try { await run; } catch (OperationCanceledException) { }
+        }
+        finally { try { Directory.Delete(dir, true); } catch (IOException) { } }
+    }
+
+    [Fact]
+    public async Task Look_changes_redraw_the_current_picture_and_place_changes_show_a_new_one_right_away()
+    {
+        var dir = Path.Combine(Path.GetTempPath(), "satwp-test-" + Guid.NewGuid().ToString("N")[..8]);
+        try
+        {
+            var cfg = new AppConfig { Themes = ["volcanoes"], Interval = 3600, Fact = false };
+            var sink = new FakeSink();
+            var img = new FakeImagery();
+            using var http = new HttpClient();
+            using var engine = new RotatorEngine(() => cfg, new PlacePicker(TestData.Data, new FakeGeocoder(TestData.Data), new Random(6)),
+                new PlaceInfoBuilder(TestData.Data, http), img, sink, dir);
+            using var cts = new CancellationTokenSource(TimeSpan.FromSeconds(60));
+            var run = engine.RunAsync(cts.Token);
+            await WaitFor(() => sink.Set.Count >= 1, cts.Token);
+            var first = engine.Current!;
+
+            cfg = AppConfig.Parse(cfg.ToJson()); cfg.Caption.Style = "cyber"; cfg.Caption.Corner = "tr";
+            engine.ConfigChanged();
+            await WaitFor(() => sink.Set.Count >= 2, cts.Token);
+            Assert.Equal(first.Target.Name, engine.Current!.Target.Name);    // same place, new look
+            Assert.Single(engine.History);
+
+            cfg = AppConfig.Parse(cfg.ToJson()); cfg.Themes = ["mountains"];
+            engine.ConfigChanged();
+            await WaitFor(() => engine.Current?.Target.Theme == "mountains", cts.Token);   // no waiting for the hour-long interval
+            cts.Cancel();
+            try { await run; } catch (OperationCanceledException) { }
         }
         finally { try { Directory.Delete(dir, true); } catch (IOException) { } }
     }

@@ -45,8 +45,9 @@ sealed class TrayApp : ApplicationContext
         var data = _data = new PlaceData(Paths.DataDir);
         var picker = new PlacePicker(data, new NominatimGeocoder(_http, Log.Write),
             districts: new OverpassDistricts(_http, Path.Combine(Paths.AppDir, "districts"), Log.Write));
+        MigrateWorkDir();
         _engine = new RotatorEngine(() => _cfg, picker, new PlaceInfoBuilder(data, _http, Log.Write), new ImageryClient(_http, Log.Write),
-            _wallpaper, Paths.AppDir, Log.Write);
+            _wallpaper, Paths.WorkDir, Log.Write);
 
         // ---- menu
         _title = new ToolStripMenuItem("Satellite Wallpaper") { Enabled = false, Font = new Font("Segoe UI Variable Display", 11f, FontStyle.Bold) };
@@ -99,12 +100,44 @@ sealed class TrayApp : ApplicationContext
         RefreshMenu();
         if (!File.Exists(Paths.Config)) _ui.Post(_ => ShowSettings(), null); // first run: say hello with the settings
         Log.Write($"app started, v{Application.ProductVersion}, data in {Paths.DataDir}");
+        // the rotation must never stay dead: restart it after any unexpected error
         _ = Task.Run(async () =>
         {
-            try { await _engine.RunAsync(_cts.Token); }
-            catch (OperationCanceledException) { }
-            catch (Exception e) { Log.Write("engine crashed: " + e); }
+            while (!_cts.IsCancellationRequested)
+            {
+                try { await _engine.RunAsync(_cts.Token); }
+                catch (OperationCanceledException) when (_cts.IsCancellationRequested) { break; }
+                catch (Exception e) { Log.Write("engine error, restarting in 3 s: " + e); }
+                try { await Task.Delay(3000, _cts.Token); } catch (OperationCanceledException) { break; }
+            }
         });
+        // the old version may be started again by something we don't know about; keep it off
+        _ = Task.Run(async () =>
+        {
+            while (!_cts.IsCancellationRequested)
+            {
+                try { await Task.Delay(TimeSpan.FromSeconds(30), _cts.Token); } catch (OperationCanceledException) { break; }
+                if (Legacy.StopScripts() > 0) Legacy.Disable();
+            }
+        });
+    }
+
+    /// <summary>Earlier v2 builds kept pictures and history in the shared folder; move history and serial over once.</summary>
+    static void MigrateWorkDir()
+    {
+        try
+        {
+            Directory.CreateDirectory(Paths.WorkDir);
+            foreach (var f in new[] { "history.json", "serial.txt" })
+            {
+                var src = Path.Combine(Paths.AppDir, f);
+                var dst = Path.Combine(Paths.WorkDir, f);
+                if (File.Exists(src) && !File.Exists(dst)) File.Copy(src, dst);
+            }
+            foreach (var old in Directory.EnumerateFiles(Paths.AppDir, "*.png").Where(f => Path.GetFileName(f) is var n && (n.StartsWith("wp_") || n.StartsWith("pf_"))))
+                try { File.Delete(old); } catch (IOException) { }
+        }
+        catch (Exception e) when (e is IOException or UnauthorizedAccessException) { Log.Write("work folder setup: " + e.Message); }
     }
 
     string L(string key) => Strings.Get(_cfg.Lang, key);

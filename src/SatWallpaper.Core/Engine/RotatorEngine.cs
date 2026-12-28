@@ -122,8 +122,18 @@ public sealed class RotatorEngine : IDisposable
 
             if (next != null && Enabled)
             {
-                Show(next, cfg);
-                shownAt = DateTime.UtcNow;
+                try
+                {
+                    Show(next, cfg);
+                    shownAt = DateTime.UtcNow;
+                }
+                catch (Exception e) when (e is IOException or UnauthorizedAccessException)
+                {
+                    // e.g. the prepared file was removed by something else: skip it and take the next one
+                    _log("could not show a prepared picture: " + e.Message);
+                    TopUp(cfg, key);
+                    continue;
+                }
                 TopUp(cfg, key);
             }
             else if (next != null) TryDelete(next.File);
@@ -141,7 +151,18 @@ public sealed class RotatorEngine : IDisposable
                 var left = shownAt + TimeSpan.FromSeconds(cfg.Interval) - DateTime.UtcNow;
                 if (left <= TimeSpan.Zero) break;
                 await _wake.WaitAsync(left, ct);
-                if (_skip || _reload || !Enabled) break;   // "next" uses a picture that is already prepared
+                if (_skip || !Enabled) break;   // "next" uses a picture that is already prepared
+                if (_reload)
+                {
+                    _reload = false;
+                    var nc = _config();
+                    if (PlaceKey(nc) != PlaceKey(cfg) || Current is not { } cur) break;   // different places: show a matching one now
+                    try { Rerender(cur, nc); }
+                    catch (Exception e) when (e is IOException or UnauthorizedAccessException) { _log("redraw failed: " + e.Message); }
+                    cfg = nc;   // the new interval applies to the picture on screen too
+                    var nk = PrepKey(nc);
+                    if (nk != bufferKey) { DiscardAll(); bufferKey = nk; TopUp(nc, nk); }
+                }
             }
             while (_wake.CurrentCount > 0) _wake.Wait(0);
         }
@@ -177,20 +198,50 @@ public sealed class RotatorEngine : IDisposable
         var style = CardStyles.Get(cfg.Caption.Style);
         // the Simple style shows only the name, so skip the lookups for numbers and facts
         var facts = style.Simple ? new PlaceFacts([], null, "", "", "") : await _info.BuildAsync(t, cfg, ct);
-        using var photo = SKBitmap.Decode(img.Bytes);
-        if (photo == null) { _log("could not decode imagery"); return null; }
         var serial = Interlocked.Increment(ref _serial);
+        var shownT = t with { ZoomKm = img.WidthKm };
+        var png = RenderPng(img.Bytes, t, facts, cfg, img.Source, serial);
+        if (png == null) { _log("could not decode imagery"); return null; }
+        var file = Path.Combine(_dir, $"pf_{DateTime.UtcNow:yyyyMMddHHmmssfff}_{serial}.png");
+        await File.WriteAllBytesAsync(file, png, ct);
+        return new Prepared(shownT, file, facts, key, serial, img.Bytes, img.Source);
+    }
+
+    /// <summary>Draws the caption on a photo. PNG, not JPEG: Windows re-compresses JPEG wallpapers, which blurs the text.</summary>
+    byte[]? RenderPng(byte[] photoBytes, Target t, PlaceFacts facts, AppConfig cfg, string source, int serial)
+    {
+        var (w, h, work) = _sink.Screen;
+        var night = cfg.Night.Enabled && AppConfig.IsInWindow(DateTime.Now.TimeOfDay, cfg.Night.Start, cfg.Night.End);
+        using var photo = SKBitmap.Decode(photoBytes);
+        if (photo == null) return null;
         using var bmp = OverlayRenderer.Render(photo, t, facts, new RenderOptions
         {
             Width = w, Height = h, WorkArea = work, Corner = cfg.Caption.Corner, Size = cfg.Caption.Size, Opacity = cfg.Caption.Opacity,
-            Globe = cfg.Minimap, NightDim = night && !img.Source.Contains("Black Marble"), Lang = cfg.Lang, Source = img.Source, Serial = serial,
-            Style = style,
+            Globe = cfg.Minimap, NightDim = night && !source.Contains("Black Marble"), Lang = cfg.Lang, Source = source, Serial = serial,
+            Style = CardStyles.Get(cfg.Caption.Style),
         });
-        // PNG, not JPEG: Windows re-compresses JPEG wallpapers, which blurs the text and gradients
-        var file = Path.Combine(_dir, $"pf_{DateTime.UtcNow:yyyyMMddHHmmssfff}_{serial}.png");
-        await File.WriteAllBytesAsync(file, OverlayRenderer.EncodePng(bmp), ct);
-        return new Prepared(t with { ZoomKm = img.WidthKm }, file, facts, key, serial, img.Bytes, img.Source);
+        return OverlayRenderer.EncodePng(bmp);
     }
+
+    /// <summary>Look-only change (style, corner, size, language…): redraw the picture on screen now instead of waiting for the next one.</summary>
+    void Rerender(Shown cur, AppConfig cfg)
+    {
+        var png = RenderPng(cur.Photo, cur.Target, cur.Facts, cfg, cur.Source, cur.Serial);
+        if (png == null) return;
+        var file = Path.Combine(_dir, $"wp_{DateTime.UtcNow:yyyyMMddHHmmssfff}.png");
+        File.WriteAllBytes(file, png);
+        _sink.SetWallpaper(file);
+        foreach (var old in Directory.EnumerateFiles(_dir, "wp_*.png").OrderDescending().Skip(2)) TryDelete(old);
+        var shown = cur with { File = file };
+        Current = shown;
+        _log("redrawn with the new look");
+        WallpaperChanged?.Invoke(shown);
+    }
+
+    /// <summary>Settings that decide which places come up. Changing anything else only changes how a picture looks.</summary>
+    static string PlaceKey(AppConfig c) => string.Join("|", string.Join(",", c.Themes), string.Join(",", c.Countries), string.Join(",", c.Continents),
+        c.MinPop, string.Join(",", c.DistrictCities), c.Schedule.Enabled, c.Schedule.HourlyCountry, string.Join(",", c.Schedule.Days.Select(kv => kv.Key + kv.Value)),
+        c.Night.Enabled, c.Night.Mode, c.Night.Start, c.Night.End, c.Caption.Polish);
 
     void Show(Prepared p, AppConfig cfg)
     {

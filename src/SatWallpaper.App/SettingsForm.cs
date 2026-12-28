@@ -31,6 +31,9 @@ sealed class SettingsForm : Form
     readonly Panel _content = new() { Dock = DockStyle.Fill, BackColor = Bg, Padding = new Padding(28, 22, 28, 12) };
     readonly Label _status = new() { AutoSize = true, ForeColor = Muted, Anchor = AnchorStyles.Left | AnchorStyles.Bottom };
     readonly System.Windows.Forms.Timer _previewTimer = new() { Interval = 120 };
+    // every change is saved and applied by itself shortly after the last click or keystroke
+    readonly System.Windows.Forms.Timer _applyTimer = new() { Interval = 600 };
+    bool _ready;
     readonly SKBitmap _photo;
     readonly Target _target;
     readonly PlaceFacts _facts;
@@ -144,10 +147,13 @@ sealed class SettingsForm : Form
         ShowPage("look");
 
         _previewTimer.Tick += (_, _) => { _previewTimer.Stop(); RenderPreview(); };
+        _applyTimer.Tick += (_, _) => { _applyTimer.Stop(); Save(); };
+        HookAutoApply(_content);
+        FormClosing += (_, _) => { if (_applyTimer.Enabled) { _applyTimer.Stop(); Save(); } };
         _opacity.ValueChanged += (_, _) => Preview();
         _globe.CheckedChanged += (_, _) => Preview();
         _infoOn.CheckedChanged += (_, _) => Preview();
-        Shown += (_, _) => { RenderStyleTiles(); RenderPreview(); };
+        Shown += (_, _) => { RenderStyleTiles(); RenderPreview(); _ready = true; };
         FormClosed += (_, _) => { _photo.Dispose(); _preview.Image?.Dispose(); foreach (var t in _styleTiles.Values) t.Image?.Dispose(); };
     }
 
@@ -325,7 +331,34 @@ sealed class SettingsForm : Form
 
     // ================= preview =================
 
-    void Preview() { _previewTimer.Stop(); _previewTimer.Start(); }
+    void Preview() { _previewTimer.Stop(); _previewTimer.Start(); AutoApply(); }
+
+    void AutoApply()
+    {
+        if (!_ready) return;
+        _applyTimer.Stop(); _applyTimer.Start();
+        _status.ForeColor = Muted; _status.Text = T("Applying…", "Stosuję…");
+    }
+
+    /// <summary>Saves on any change of any setting control, so there is no Save step to forget.</summary>
+    void HookAutoApply(Control root)
+    {
+        foreach (Control c in root.Controls)
+        {
+            if (c == _presetPick || c == _presetName || c == _countrySearch) continue;   // these don't change settings by themselves
+            switch (c)
+            {
+                case CheckBox cb: cb.CheckedChanged += (_, _) => AutoApply(); break;
+                case CheckedListBox lb: lb.ItemCheck += (_, _) => AutoApply(); break;
+                case ComboBox co: co.SelectedIndexChanged += (_, _) => AutoApply(); break;
+                case NumericUpDown n: n.ValueChanged += (_, _) => AutoApply(); break;
+                case TrackBar tb: tb.ValueChanged += (_, _) => AutoApply(); break;
+                case TextBox tx when tx == _districtCities: tx.TextChanged += (_, _) => AutoApply(); break;
+                case Button b when b.Parent is Segmented: b.Click += (_, _) => AutoApply(); break;
+            }
+            HookAutoApply(c);
+        }
+    }
 
     RenderOptions Options(string style, int w, int h) => new()
     {
@@ -403,7 +436,7 @@ sealed class SettingsForm : Form
             c.Save(Paths.Config);
             SetAutostart(_autostart.Checked);
             _status.ForeColor = Color.FromArgb(110, 220, 150);
-            _status.Text = T("Saved. The next wallpaper uses the new settings.", "Zapisano. Następna tapeta użyje nowych ustawień.");
+            _status.Text = T("Applied ✓", "Zastosowano ✓");
             Log.Write("settings saved from the settings window");
         }
         catch (Exception e) when (e is IOException or UnauthorizedAccessException)

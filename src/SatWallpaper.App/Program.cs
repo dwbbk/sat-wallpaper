@@ -26,7 +26,7 @@ static class Program
         try
         {
             Paths.UnpackData();
-            StopLegacyScripts();
+            Legacy.Disable();
             Application.Run(new TrayApp());
         }
         catch (Exception e)
@@ -35,29 +35,6 @@ static class Program
             MessageBox.Show("Satellite Wallpaper could not start:\n\n" + e.Message + "\n\nDetails are in " + Paths.LogFile,
                 "Satellite Wallpaper", MessageBoxButtons.OK, MessageBoxIcon.Error);
         }
-    }
-
-    /// <summary>
-    /// v1 ran as hidden PowerShell scripts; if they are still running they would fight over
-    /// the wallpaper. Stop them once at startup (they are not started again by this app).
-    /// </summary>
-    static void StopLegacyScripts()
-    {
-        try
-        {
-            using var q = new ManagementObjectSearcher("SELECT ProcessId, CommandLine FROM Win32_Process WHERE Name='powershell.exe'");
-            foreach (ManagementObject p in q.Get())
-            {
-                var cmd = p["CommandLine"] as string ?? "";
-                if (cmd.Contains("SatWallpaper", StringComparison.OrdinalIgnoreCase) &&
-                    (cmd.Contains("rotator.ps1", StringComparison.OrdinalIgnoreCase) || cmd.Contains("hotkeys.ps1", StringComparison.OrdinalIgnoreCase)))
-                {
-                    try { Process.GetProcessById(Convert.ToInt32(p["ProcessId"])).Kill(); Log.Write("stopped legacy script " + p["ProcessId"]); }
-                    catch (Exception e) when (e is ArgumentException or InvalidOperationException or System.ComponentModel.Win32Exception) { }
-                }
-            }
-        }
-        catch (ManagementException e) { Log.Write("legacy check failed: " + e.Message); }
     }
 }
 
@@ -71,6 +48,8 @@ static class Paths
     public static string LogFile => Path.Combine(AppDir, "log.txt");
 
     public static string DataDir => Path.Combine(AppDir, "data-v2");
+    /// <summary>Pictures, history and serial of this version, apart from v1's files so its clean-ups can't touch them.</summary>
+    public static string WorkDir => Path.Combine(AppDir, "v2");
     public static string Version => Application.ProductVersion is { } v && v.Contains('+') && v.Length > v.IndexOf('+') + 8
         ? v[..(v.IndexOf('+') + 8)] : Application.ProductVersion;
 
