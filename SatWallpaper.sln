@@ -1,0 +1,52 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{9ABA25FC-53E9-463C-A56C-90BC66FD8768}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SatWallpaper.Core", "src\SatWallpaper.Core\SatWallpaper.Core.csproj", "{359895B9-91DF-42ED-B507-B33EE85775E6}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{649F9B79-DD4B-4536-9CE7-5AA2DA73FE38}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SatWallpaper.Core.Tests", "tests\SatWallpaper.Core.Tests\SatWallpaper.Core.Tests.csproj", "{231B8F88-4578-45C6-9AED-9A302042E7A3}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tools", "tools", "{0E47048A-E291-4836-9FEF-A3105A506B17}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SatWallpaper.Preview", "tools\SatWallpaper.Preview\SatWallpaper.Preview.csproj", "{1156A461-1F94-445A-A627-638CD8A71D6B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SatWallpaper.App", "src\SatWallpaper.App\SatWallpaper.App.csproj", "{68848F52-550A-4722-941B-6E9A39508288}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{359895B9-91DF-42ED-B507-B33EE85775E6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{359895B9-91DF-42ED-B507-B33EE85775E6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{359895B9-91DF-42ED-B507-B33EE85775E6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{359895B9-91DF-42ED-B507-B33EE85775E6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{231B8F88-4578-45C6-9AED-9A302042E7A3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{231B8F88-4578-45C6-9AED-9A302042E7A3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{231B8F88-4578-45C6-9AED-9A302042E7A3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{231B8F88-4578-45C6-9AED-9A302042E7A3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1156A461-1F94-445A-A627-638CD8A71D6B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1156A461-1F94-445A-A627-638CD8A71D6B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1156A461-1F94-445A-A627-638CD8A71D6B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1156A461-1F94-445A-A627-638CD8A71D6B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{68848F52-550A-4722-941B-6E9A39508288}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{68848F52-550A-4722-941B-6E9A39508288}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{68848F52-550A-4722-941B-6E9A39508288}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{68848F52-550A-4722-941B-6E9A39508288}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{359895B9-91DF-42ED-B507-B33EE85775E6} = {9ABA25FC-53E9-463C-A56C-90BC66FD8768}
+		{231B8F88-4578-45C6-9AED-9A302042E7A3} = {649F9B79-DD4B-4536-9CE7-5AA2DA73FE38}
+		{1156A461-1F94-445A-A627-638CD8A71D6B} = {0E47048A-E291-4836-9FEF-A3105A506B17}
+		{68848F52-550A-4722-941B-6E9A39508288} = {9ABA25FC-53E9-463C-A56C-90BC66FD8768}
+	EndGlobalSection
+EndGlobal

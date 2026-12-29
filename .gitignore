@@ -5,3 +5,8 @@ config.json
 state.txt
 history.json
 log.txt*
+bin/
+obj/
+*.user
+.vs/
+TestResults/

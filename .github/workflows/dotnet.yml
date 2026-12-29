@@ -1,0 +1,25 @@
+name: .NET app
+
+on:
+  push:
+    branches: [main]
+    paths: ['src/**', 'tests/**', 'tools/SatWallpaper.Preview/**', 'app/data/**', '*.sln', 'Directory.Build.props', 'global.json', '.github/workflows/dotnet.yml']
+  pull_request:
+    paths: ['src/**', 'tests/**', 'tools/SatWallpaper.Preview/**', 'app/data/**', '*.sln', 'Directory.Build.props', 'global.json', '.github/workflows/dotnet.yml']
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+      - name: Test
+        run: dotnet test tests/SatWallpaper.Core.Tests -c Release
+      - name: Publish (self-contained, win-x64)
+        run: dotnet publish src/SatWallpaper.App -c Release -r win-x64 -o out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SatWallpaper-win-x64
+          path: out/

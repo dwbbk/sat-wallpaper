@@ -15,6 +15,37 @@ Co kilkanaście sekund Twoja tapeta zmienia się na **zdjęcie satelitarne losow
 - Skrót do przełączania **tapeta satelitarna ⇄ czarna tapeta**, autostart, opcjonalne skróty klawiszowe: `Ctrl+Alt+→` następne zdjęcie, `Ctrl+Alt+B` włącz/wyłącz, `Ctrl+Alt+P` panel.
 - **Wbudowany aktualizator** — nowe wersje instalują się same (można wyłączyć).
 
+## Wersja 2 (w budowie)
+
+Na gałęzi `dotnet-rebuild` powstaje nowa wersja aplikacji: jeden program .NET 8 w zasobniku systemowym zamiast skryptów PowerShell. Nowy wygląd podpisu: karta z efektem matowego szkła, duża nazwa miejsca, współrzędne, pasek najważniejszych liczb i mały globus z aktualną granicą dnia i nocy.
+
+![Podgląd wersji 2](docs/v2-preview-mountain.jpg)
+
+Osiem stylów karty do wyboru w oknie ustawień: Orbita, Północ, Neon, Cyber, Synthwave, Terminal, Prosty (tylko nazwa i kraj) i Minimalny.
+
+![Style karty](docs/v2-styles.jpg)
+
+Okno ustawień (menu w zasobniku → Ustawienia…) ma podgląd na żywo na aktualnym zdjęciu oraz zakładki: Wygląd, Miejsca, Informacje, Czas i noc, Harmonogram, System (autostart, skróty klawiszowe).
+
+Najważniejsze zmiany pod maską:
+
+- jeden proces: następne zdjęcie przygotowuje się w tle, bez uruchamiania nowego PowerShella co kilkanaście sekund; dane są wczytywane raz,
+- tryb „losowe miejsce” losuje punkty na lądzie (`pool.txt`), więc wystarcza jedno zapytanie do Nominatim zamiast nawet ośmiu,
+- tapeta zapisywana jako PNG (Windows ponownie kompresuje tapety JPEG, co rozmywa tekst),
+- polecenia (następne zdjęcie, zmiana ustawień, wyłączenie) działają od razu, bez odpytywania plików,
+- te same ustawienia (`config.json`), stan i historia co w wersji 1,
+- motyw „Dzielnice i osiedla”: zbliżenia na nazwane dzielnice i osiedla polskich miast (np. Bielsko-Biała: Osiedle Kopernika, Karpackie, Kamienica), z OpenStreetMap przez Overpass API, zapisywane w `districts\` na 30 dni; w ustawieniach można ograniczyć go do wybranych miast; zamiast globusa karta pokazuje mini-mapkę Polski z pinezką (granice województw: GUGiK PRG, przez github.com/ppatrzyk/polska-geojson),
+- szablony miejsc: wybór rodzajów miejsc, kontynentów i krajów można zapisać pod nazwą (Ustawienia → Miejsca) i przełączać w menu w zasobniku; zapisywane w `presets.json`. Przy pierwszym uruchomieniu obecny wybór krajów zapisuje się sam jako „Moja selekcja”.
+
+Budowanie i testy (wymaga .NET 8 SDK):
+
+```
+dotnet test tests/SatWallpaper.Core.Tests
+dotnet publish src/SatWallpaper.App -c Release -r win-x64 -o out
+```
+
+`tools/SatWallpaper.Preview` renderuje podpis na dowolnym zdjęciu, bez internetu (przydatne przy zmianach wyglądu).
+
 ## Instalacja
 
 1. Pobierz **[SatWallpaper-Setup.exe](https://github.com/dwbbk/sat-wallpaper/releases/latest/download/SatWallpaper-Setup.exe)** (najnowsza wersja z zakładki [Releases](https://github.com/dwbbk/sat-wallpaper/releases)).
